@@ -1,0 +1,11 @@
+{
+  "id": "jug",
+  "kind": "gear",
+  "name": "Jug",
+  "edition": "2024",
+  "cost": "2 CP",
+  "weight": "4 lb.",
+  "weightLb": 4,
+  "text": "A Jug holds up to 1 gallon.",
+  "book": "srd"
+}

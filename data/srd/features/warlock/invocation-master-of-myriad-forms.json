@@ -1,0 +1,32 @@
+{
+  "id": "invocation-master-of-myriad-forms",
+  "kind": "feature",
+  "name": "Master of Myriad Forms",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 5,
+  "localId": "master-of-myriad-forms",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 5+ Warlock",
+    "level": 5
+  },
+  "grants": {
+    "castingAbility": {
+      "fixed": "CHA"
+    },
+    "spells": [
+      {
+        "ids": [
+          "alter-self"
+        ],
+        "classId": "warlock",
+        "alwaysPrepared": true,
+        "atWill": true
+      }
+    ]
+  },
+  "excerpt": "Cast Alter Self without expending a spell slot.",
+  "text": "You can cast Alter Self without expending a spell slot.",
+  "book": "srd"
+}

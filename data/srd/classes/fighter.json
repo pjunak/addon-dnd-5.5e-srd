@@ -1,0 +1,266 @@
+{
+  "id": "fighter",
+  "kind": "class",
+  "name": "Fighter",
+  "edition": "2024",
+  "hitDie": "d10",
+  "primaryAbility": [
+    "STR",
+    "DEX"
+  ],
+  "savingThrows": [
+    "STR",
+    "CON"
+  ],
+  "startingProficiencies": {
+    "armor": [
+      "light",
+      "medium",
+      "heavy",
+      "shield"
+    ],
+    "weapons": [
+      "simple",
+      "martial"
+    ],
+    "tools": [],
+    "skills": {
+      "choose": 2,
+      "from": [
+        "acrobatics",
+        "animalHandling",
+        "athletics",
+        "history",
+        "insight",
+        "intimidation",
+        "persuasion",
+        "perception",
+        "survival"
+      ]
+    }
+  },
+  "multiclassProficiencies": {
+    "armor": [
+      "light",
+      "medium",
+      "shield"
+    ],
+    "weapons": [
+      "martial"
+    ],
+    "tools": []
+  },
+  "weaponMastery": {
+    "count": 3,
+    "progression": [
+      {
+        "level": 4,
+        "count": 4
+      },
+      {
+        "level": 10,
+        "count": 5
+      },
+      {
+        "level": 16,
+        "count": 6
+      }
+    ]
+  },
+  "subclassLevel": 3,
+  "abilityScoreImprovementLevels": [
+    6,
+    14
+  ],
+  "spellcasting": null,
+  "acFormulas": [],
+  "classResources": [
+    {
+      "key": "second-wind",
+      "name": "Second Wind",
+      "recharge": [
+        {
+          "on": "short",
+          "amount": 1
+        },
+        {
+          "on": "long",
+          "amount": "full"
+        }
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "max": 2
+        },
+        {
+          "level": 4,
+          "max": 3
+        },
+        {
+          "level": 10,
+          "max": 4
+        }
+      ]
+    },
+    {
+      "key": "action-surge",
+      "name": "Action Surge",
+      "recharge": [
+        {
+          "on": "short",
+          "amount": "full"
+        }
+      ],
+      "minLevel": 2,
+      "progression": [
+        {
+          "level": 2,
+          "max": 1
+        },
+        {
+          "level": 17,
+          "max": 2
+        }
+      ]
+    }
+  ],
+  "progression": [
+    {
+      "level": 1,
+      "features": [
+        "Fighting Style",
+        "Second Wind",
+        "Weapon Mastery"
+      ]
+    },
+    {
+      "level": 2,
+      "features": [
+        "Action Surge",
+        "Tactical Mind"
+      ]
+    },
+    {
+      "level": 3,
+      "features": [
+        "Fighter Subclass"
+      ]
+    },
+    {
+      "level": 4,
+      "features": [
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 5,
+      "features": [
+        "Extra Attack",
+        "Tactical Shift"
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 7,
+      "features": [
+        "Subclass Feature"
+      ]
+    },
+    {
+      "level": 8,
+      "features": [
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 9,
+      "features": [
+        "Indomitable",
+        "Tactical Master"
+      ]
+    },
+    {
+      "level": 10,
+      "features": [
+        "Subclass Feature"
+      ]
+    },
+    {
+      "level": 11,
+      "features": [
+        "Two Extra Attacks"
+      ]
+    },
+    {
+      "level": 12,
+      "features": [
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 13,
+      "features": [
+        "Indomitable (2 uses)",
+        "Studied Attacks"
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 15,
+      "features": [
+        "Subclass Feature"
+      ]
+    },
+    {
+      "level": 16,
+      "features": [
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 17,
+      "features": [
+        "Action Surge (2 uses)",
+        "Indomitable (3 uses)"
+      ]
+    },
+    {
+      "level": 18,
+      "features": [
+        "Subclass Feature"
+      ]
+    },
+    {
+      "level": 19,
+      "features": [
+        "Epic Boon"
+      ]
+    },
+    {
+      "level": 20,
+      "features": [
+        "Three Extra Attacks"
+      ]
+    }
+  ],
+  "multiclassRequirements": {
+    "STR|DEX": 13
+  },
+  "management": null,
+  "grants": {
+    "choices": []
+  },
+  "text": "## Core Fighter Traits\n\n| Trait | Details |\n| --- | --- |\n| Primary Ability | Strength or Dexterity |\n| Hit Point Die | D10 per Fighter level |\n| Saving Throw Proficiencies | Strength and Constitution |\n| Skill Proficiencies | Choose 2: Acrobatics, Animal Handling, Athletics, History, Insight, Intimidation, Persuasion, Perception, or Survival |\n| Weapon Proficiencies | Simple and Martial weapons |\n| Armor Training | Light, Medium, and Heavy armor and Shields |\n| Starting Equipment | Choose A, B, or C: (A) Chain Mail, Greatsword, Flail, 8 Javelins, Dungeoneer's Pack, and 4 GP; (B) Studded Leather Armor, Scimitar, Shortsword, Longbow, 20 Arrows, Quiver, Dungeoneer's Pack, and 11 GP; or (C) 155 GP |\n\n## Becoming a Fighter\n\n### As a Level 1 Character\n\n- Gain all the traits in the Core Fighter Traits table.\n- Gain the Fighter's level 1 features, which are listed in the Fighter Features table.\n\n### As a Multiclass Character\n\n- Gain the following traits from the Core Fighter Traits table: Hit Point Die, proficiency with Martial weapons, and training with Light and Medium armor and Shields.\n- Gain the Fighter's level 1 features, which are listed in the Fighter Features table.\n\n## Fighter Class Features\n\nAs a Fighter, you gain the following class features when you reach the specified Fighter levels. These features are listed on the Fighter Features table.\n\n### Fighter Features\n\n| Level | Proficiency Bonus | Class Features | Second Wind | Weapon Mastery |\n| --- | --- | --- | --- | --- |\n| 1 | +2 | Fighting Style, Second Wind, Weapon Mastery | 2 | 3 |\n| 2 | +2 | Action Surge (one use), Tactical Mind | 2 | 3 |\n| 3 | +2 | Fighter Subclass | 2 | 3 |\n| 4 | +2 | Ability Score Improvement | 3 | 4 |\n| 5 | +3 | Extra Attack, Tactical Shift | 3 | 4 |\n| 6 | +3 | Ability Score Improvement | 3 | 4 |\n| 7 | +3 | Subclass feature | 3 | 4 |\n| 8 | +3 | Ability Score Improvement | 3 | 4 |\n| 9 | +4 | Indomitable (one use), Tactical Master | 3 | 4 |\n| 10 | +4 | Subclass feature | 4 | 5 |\n| 11 | +4 | Two Extra Attacks | 4 | 5 |\n| 12 | +4 | Ability Score Improvement | 4 | 5 |\n| 13 | +5 | Indomitable (two uses), Studied Attacks | 4 | 5 |\n| 14 | +5 | Ability Score Improvement | 4 | 5 |\n| 15 | +5 | Subclass feature | 4 | 5 |\n| 16 | +5 | Ability Score Improvement | 4 | 6 |\n| 17 | +6 | Action Surge (two uses), Indomitable (three uses) | 4 | 6 |\n| 18 | +6 | Subclass feature | 4 | 6 |\n| 19 | +6 | Epic Boon | 4 | 6 |\n| 20 | +6 | Three Extra Attacks | 4 | 6 |",
+  "book": "srd"
+}

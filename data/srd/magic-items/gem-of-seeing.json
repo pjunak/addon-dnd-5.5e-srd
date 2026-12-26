@@ -1,0 +1,14 @@
+{
+  "id": "gem-of-seeing",
+  "kind": "magic-item",
+  "name": "Gem of Seeing",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Rare",
+  "attunement": true,
+  "tags": [
+    "wondrous-item"
+  ],
+  "text": "This gem has 3 charges. As a Magic action, you can expend 1 charge. For the next 10 minutes, you have Truesight out to 120 feet when you peer through the gem.",
+  "book": "srd"
+}

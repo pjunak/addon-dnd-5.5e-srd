@@ -1,0 +1,22 @@
+{
+  "id": "monk-uncanny-metabolism",
+  "kind": "feature",
+  "name": "Uncanny Metabolism",
+  "edition": "2024",
+  "classId": "monk",
+  "level": 2,
+  "localId": "uncanny-metabolism",
+  "grants": {
+    "resources": [
+      {
+        "key": "uncanny-metabolism",
+        "name": "Uncanny Metabolism",
+        "fixed": 1,
+        "recharge": "long"
+      }
+    ]
+  },
+  "excerpt": "When you roll Initiative, regain all expended Focus Points and heal Hit Points equal to your Monk level + a Martial Arts die roll. Once per Long Rest.",
+  "text": "When you roll Initiative, you can regain all expended Focus Points. When you do so, roll your Martial Arts die, and regain a number of Hit Points equal to your Monk level plus the number rolled.\n\nOnce you use this feature, you can’t use it again until you finish a Long Rest.",
+  "book": "srd"
+}

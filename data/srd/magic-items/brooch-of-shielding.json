@@ -1,0 +1,18 @@
+{
+  "id": "brooch-of-shielding",
+  "kind": "magic-item",
+  "name": "Brooch of Shielding",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Uncommon",
+  "attunement": true,
+  "tags": [
+    "shield",
+    "wondrous-item"
+  ],
+  "bodyPlacements": [
+    "other"
+  ],
+  "text": "While wearing this brooch, you have Resistance to Force damage, and you have Immunity to damage from the [[Magic Missile|spell]] spell.",
+  "book": "srd"
+}

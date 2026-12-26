@@ -1,0 +1,12 @@
+{
+  "id": "barbarian-reckless-attack",
+  "kind": "feature",
+  "name": "Reckless Attack",
+  "edition": "2024",
+  "classId": "barbarian",
+  "level": 2,
+  "localId": "reckless-attack",
+  "excerpt": "Decide on your first attack roll each turn: Advantage on Strength-based attack rolls until your next turn, but attack rolls against you also have Advantage.",
+  "text": "You can throw aside all concern for defense to attack with increased ferocity. When you make your first attack roll on your turn, you can decide to attack recklessly. Doing so gives you Advantage on attack rolls using Strength until the start of your next turn, but attack rolls against you have Advantage during that time.",
+  "book": "srd"
+}

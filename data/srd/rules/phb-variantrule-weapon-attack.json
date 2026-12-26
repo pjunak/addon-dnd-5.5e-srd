@@ -1,0 +1,13 @@
+{
+  "id": "phb-variantrule-weapon-attack",
+  "kind": "rule",
+  "name": "Weapon Attack",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "A weapon attack is an attack roll made with a weapon."
+}

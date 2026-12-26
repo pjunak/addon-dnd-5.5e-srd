@@ -1,0 +1,14 @@
+{
+  "id": "potion-of-water-breathing",
+  "kind": "magic-item",
+  "name": "Potion of Water Breathing",
+  "edition": "2024",
+  "itemType": "Potion",
+  "rarity": "Uncommon",
+  "attunement": false,
+  "tags": [
+    "potion"
+  ],
+  "text": "You can breathe underwater for 24 hours after drinking this potion.\n\nThis potion’s cloudy green fluid smells of the sea and has a jellyfish-like bubble floating in it.",
+  "book": "srd"
+}

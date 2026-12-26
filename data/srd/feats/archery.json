@@ -1,0 +1,36 @@
+{
+  "id": "archery",
+  "kind": "feat",
+  "name": "Archery",
+  "edition": "2024",
+  "category": "fightingStyle",
+  "prerequisites": {
+    "any": [
+      {
+        "feature": "fighter-fighting-style"
+      },
+      {
+        "feature": "paladin-fighting-style"
+      },
+      {
+        "feature": "ranger-fighting-style"
+      }
+    ]
+  },
+  "repeatable": false,
+  "grants": {
+    "attackModifiers": [
+      {
+        "attackBonus": 2,
+        "match": [
+          {
+            "range": "ranged"
+          }
+        ]
+      }
+    ]
+  },
+  "excerpt": "Gain a +2 bonus to attack rolls you make with Ranged weapons.",
+  "text": "*Prerequisite: Fighting Style Feature*\n\nYou gain a +2 bonus to attack rolls you make with Ranged weapons.",
+  "book": "srd"
+}

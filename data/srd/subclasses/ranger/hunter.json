@@ -1,0 +1,41 @@
+{
+  "id": "hunter",
+  "kind": "subclass",
+  "name": "Hunter",
+  "classId": "ranger",
+  "subclassLevel": 3,
+  "spells": [],
+  "spellcasting": null,
+  "features": [
+    {
+      "level": 3,
+      "id": "hunters-prey",
+      "name": "Hunter's Prey"
+    },
+    {
+      "level": 3,
+      "id": "hunters-lore",
+      "name": "Hunter's Lore"
+    },
+    {
+      "level": 7,
+      "id": "defensive-tactics",
+      "name": "Defensive Tactics"
+    },
+    {
+      "level": 11,
+      "id": "superior-hunters-prey",
+      "name": "Superior Hunter's Prey"
+    },
+    {
+      "level": 15,
+      "id": "superior-hunters-defense",
+      "name": "Superior Hunter's Defense"
+    }
+  ],
+  "grants": {},
+  "excerpt": "Swappable Colossus Slayer or Horde Breaker damage, insight into marked targets' defenses, a choice of defensive tactics, spreading mark damage to a second foe and a Reaction to resist damage.",
+  "lore": "*Protect Nature and People from Destruction*\n\nYou stalk prey in the wilds and elsewhere, using your abilities as a Hunter to protect nature and people everywhere from forces that would destroy them.",
+  "text": "",
+  "book": "srd"
+}

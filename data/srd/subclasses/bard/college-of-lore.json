@@ -1,0 +1,36 @@
+{
+  "id": "college-of-lore",
+  "kind": "subclass",
+  "name": "College of Lore",
+  "classId": "bard",
+  "subclassLevel": 3,
+  "spells": [],
+  "spellcasting": null,
+  "features": [
+    {
+      "level": 3,
+      "id": "bonus-proficiencies",
+      "name": "Bonus Proficiencies"
+    },
+    {
+      "level": 3,
+      "id": "cutting-words",
+      "name": "Cutting Words"
+    },
+    {
+      "level": 6,
+      "id": "magical-discoveries",
+      "name": "Magical Discoveries"
+    },
+    {
+      "level": 14,
+      "id": "peerless-skill",
+      "name": "Peerless Skill"
+    }
+  ],
+  "grants": {},
+  "excerpt": "Three bonus skills, a Bardic Inspiration reaction that subtracts from enemy rolls, two spells from the Cleric, Druid or Wizard lists, and a die to rescue a failed check or attack.",
+  "lore": "*Plumb the Depths of Magical Knowledge*\n\nBards of the College of Lore collect spells and secrets from diverse sources, such as scholarly tomes, mystical rites, and peasant tales. The college's members gather in libraries and universities to share their lore with one another. They also meet at festivals or affairs of state, where they can expose corruption, unravel lies, and poke fun at self-important figures of authority.",
+  "text": "",
+  "book": "srd"
+}

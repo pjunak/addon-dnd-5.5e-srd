@@ -1,0 +1,12 @@
+{
+  "id": "monk-perfect-focus",
+  "kind": "feature",
+  "name": "Perfect Focus",
+  "edition": "2024",
+  "classId": "monk",
+  "level": 15,
+  "localId": "perfect-focus",
+  "excerpt": "When you roll Initiative without using Uncanny Metabolism, regain Focus Points up to 4 if you have 3 or fewer.",
+  "text": "When you roll Initiative and don’t use Uncanny Metabolism, you regain expended Focus Points until you have 4 if you have 3 or fewer.",
+  "book": "srd"
+}

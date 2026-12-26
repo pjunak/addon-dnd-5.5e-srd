@@ -1,0 +1,28 @@
+{
+  "id": "invocation-armor-of-shadows",
+  "kind": "feature",
+  "name": "Armor of Shadows",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 1,
+  "localId": "armor-of-shadows",
+  "category": "invocation",
+  "grants": {
+    "castingAbility": {
+      "fixed": "CHA"
+    },
+    "spells": [
+      {
+        "ids": [
+          "mage-armor"
+        ],
+        "classId": "warlock",
+        "alwaysPrepared": true,
+        "atWill": true
+      }
+    ]
+  },
+  "excerpt": "Cast Mage Armor on yourself without expending a spell slot.",
+  "text": "You can cast Mage Armor on yourself without expending a spell slot.",
+  "book": "srd"
+}

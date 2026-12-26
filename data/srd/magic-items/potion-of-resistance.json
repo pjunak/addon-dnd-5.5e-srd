@@ -1,0 +1,14 @@
+{
+  "id": "potion-of-resistance",
+  "kind": "magic-item",
+  "name": "Potion of Resistance",
+  "edition": "2024",
+  "itemType": "Potion",
+  "rarity": "Uncommon",
+  "attunement": false,
+  "tags": [
+    "potion"
+  ],
+  "text": "When you drink this potion, you have Resistance to one type of damage for 1 hour. The DM chooses the type or determines it randomly by rolling on the following table.\n\n| 1d10 | Damage Type | 1d10 | Damage Type |\n| --- | --- | --- | --- |\n| 1 | Acid | 6 | Necrotic |\n| 2 | Cold | 7 | Poison |\n| 3 | Fire | 8 | Psychic |\n| 4 | Force | 9 | Radiant |\n| 5 | Lightning | 10 | Thunder |",
+  "book": "srd"
+}

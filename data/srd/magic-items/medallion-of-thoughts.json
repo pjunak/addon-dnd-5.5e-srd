@@ -1,0 +1,19 @@
+{
+  "id": "medallion-of-thoughts",
+  "kind": "magic-item",
+  "name": "Medallion of Thoughts",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Uncommon",
+  "attunement": true,
+  "tags": [
+    "neck",
+    "jewelry",
+    "wondrous-item"
+  ],
+  "text": "The medallion has 5 charges. While wearing it, you can expend 1 charge to cast [[Detect Thoughts|spell]] (save DC 13) from it. The medallion regains 1d4 expended charges daily at dawn.",
+  "book": "srd",
+  "bodyPlacements": [
+    "neck"
+  ]
+}

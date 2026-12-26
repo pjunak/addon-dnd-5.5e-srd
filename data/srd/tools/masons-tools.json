@@ -1,0 +1,13 @@
+{
+  "id": "masons-tools",
+  "kind": "tool",
+  "name": "Mason's Tools",
+  "edition": "2024",
+  "cost": "10 GP",
+  "type": "Artisan's Tools",
+  "ability": "Strength",
+  "weight": "8 lb.",
+  "weightLb": 8,
+  "text": "**Utilize:** Chisel a symbol or hole in stone (DC 10)\n\n**Craft:** Block and Tackle",
+  "book": "srd"
+}

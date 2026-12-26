@@ -1,0 +1,13 @@
+{
+  "id": "the-fiend-fiend-spells",
+  "kind": "feature",
+  "name": "Fiend Spells",
+  "edition": "2024",
+  "classId": "warlock",
+  "subclassId": "the-fiend",
+  "level": 3,
+  "localId": "fiend-spells",
+  "excerpt": "Always-prepared subclass spells, gained at Warlock levels 3, 5, 7 and 9.",
+  "text": "The magic of your patron ensures you always have certain spells ready; when you reach a Warlock level specified in the Fiend Spells table, you thereafter always have the listed spells prepared.\n\n### Fiend Spells\n\n| Warlock Level | Spells |\n| --- | --- |\n\n| 3 | Burning Hands, Command, Scorching Ray, Suggestion |\n| --- | --- |\n\n| 5 | Fireball, Stinking Cloud |\n| --- | --- |\n\n| 7 | Fire Shield, Wall of Fire |\n| --- | --- |\n\n| 9 | Geas, Insect Plague |\n| --- | --- |",
+  "book": "srd"
+}

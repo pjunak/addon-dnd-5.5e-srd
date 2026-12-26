@@ -1,0 +1,10 @@
+{
+  "id": "antitoxin",
+  "kind": "gear",
+  "name": "Antitoxin",
+  "edition": "2024",
+  "cost": "50 GP",
+  "weightLb": 0,
+  "text": "As a Bonus Action, you can drink a vial of Antitoxin to gain Advantage on saving throws to avoid or end the Poisoned condition for 1 hour.",
+  "book": "srd"
+}

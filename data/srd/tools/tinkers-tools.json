@@ -1,0 +1,13 @@
+{
+  "id": "tinkers-tools",
+  "kind": "tool",
+  "name": "Tinker’s Tools",
+  "edition": "2024",
+  "cost": "50 GP",
+  "type": "Artisan's Tools",
+  "ability": "Dexterity",
+  "weight": "10 lb.",
+  "weightLb": 10,
+  "text": "**Utilize:** Assemble a Tiny item composed of scrap, which falls apart in 1 minute (DC 20)\n\n**Craft:** Musket, Pistol, Bell, Bullseye Lantern, Flask, Hooded Lantern, Hunting Trap, Lock, Manacles, Mirror, Shovel, Signal Whistle, Tinderbox",
+  "book": "srd"
+}

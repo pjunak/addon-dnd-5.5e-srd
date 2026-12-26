@@ -1,0 +1,11 @@
+{
+  "id": "ladder",
+  "kind": "gear",
+  "name": "Ladder",
+  "edition": "2024",
+  "cost": "1 SP",
+  "weight": "25 lb.",
+  "weightLb": 25,
+  "text": "A Ladder is 10 feet tall. You must climb to move up or down it.",
+  "book": "srd"
+}

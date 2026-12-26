@@ -1,0 +1,27 @@
+{
+  "id": "stoneskin",
+  "kind": "spell",
+  "name": "Stoneskin",
+  "edition": "2024",
+  "level": 4,
+  "school": "Transmutation",
+  "classes": [
+    "druid",
+    "ranger",
+    "sorcerer",
+    "wizard"
+  ],
+  "ritual": false,
+  "concentration": true,
+  "castingTime": "Action",
+  "range": "Touch",
+  "components": [
+    "V",
+    "S",
+    "M"
+  ],
+  "material": "diamond dust worth 100+ GP, which the spell consumes",
+  "duration": "Concentration, up to 1 hour",
+  "text": "Until the spell ends, one willing creature you touch has Resistance to Bludgeoning, Piercing, and Slashing damage.",
+  "book": "srd"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "cloud-giant",
+  "kind": "monster",
+  "name": "Cloud Giant",
+  "edition": "2024",
+  "cr": "9 (XP 5,000; PB +4)",
+  "crValue": 9,
+  "creatureType": "Giant",
+  "size": "Huge",
+  "type": "Huge Giant",
+  "alignment": "Neutral",
+  "ac": 14,
+  "hp": "200 (16d12 + 96)",
+  "speed": "40 ft., Fly 20 ft. (hover)",
+  "stats": {
+    "STR": 27,
+    "DEX": 10,
+    "CON": 22,
+    "INT": 12,
+    "WIS": 16,
+    "CHA": 16
+  },
+  "traits": [
+    {
+      "name": "Saving Throws",
+      "text": "Con +10, Wis +7"
+    },
+    {
+      "name": "Skills",
+      "text": "Insight +7, Perception +11"
+    },
+    {
+      "name": "Senses",
+      "text": "Passive Perception 21"
+    },
+    {
+      "name": "Languages",
+      "text": "Common, Giant"
+    }
+  ],
+  "text": "### Actions\n\n**Thunderous Mace.** Melee Attack Roll: +12, reach 10 ft. Hit: 21 (3d8 + 8) Bludgeoning damage plus 7 (2d6) Thunder damage.\n\n**Thundercloud.** Ranged Attack Roll: +12, range 240 ft. Hit: 18 (3d6 + 8) Thunder damage, and the target has the Incapacitated condition until the end of its next turn.",
+  "book": "srd"
+}

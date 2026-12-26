@@ -1,0 +1,13 @@
+{
+  "id": "phb-variantrule-death-saving-throw",
+  "kind": "rule",
+  "name": "Death Saving Throw",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "A player character must make a Death Saving Throw (also called a Death Save) if they start their turn with 0 Hit Points."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "warlock-magical-cunning",
+  "kind": "feature",
+  "name": "Magical Cunning",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 2,
+  "localId": "magical-cunning",
+  "grants": {
+    "resources": [
+      {
+        "key": "magical-cunning",
+        "name": "Magical Cunning",
+        "fixed": 1,
+        "recharge": "long"
+      }
+    ]
+  },
+  "excerpt": "1-minute rite: regain expended Pact Magic slots up to half your maximum (round up). Once per Long Rest.",
+  "text": "You can perform an esoteric rite for 1 minute. At the end of it, you regain expended Pact Magic spell slots but no more than a number equal to half your maximum (round up). Once you use this feature, you can’t do so again until you finish a Long Rest.",
+  "book": "srd"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rogue-slippery-mind",
+  "kind": "feature",
+  "name": "Slippery Mind",
+  "edition": "2024",
+  "classId": "rogue",
+  "level": 15,
+  "localId": "slippery-mind",
+  "grants": {
+    "savingThrows": [
+      "WIS",
+      "CHA"
+    ]
+  },
+  "excerpt": "Gain proficiency in Wisdom and Charisma saving throws.",
+  "text": "Your cunning mind is exceptionally difficult to control. You gain proficiency in Wisdom and Charisma saving throws.",
+  "book": "srd"
+}

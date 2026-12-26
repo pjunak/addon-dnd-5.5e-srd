@@ -1,0 +1,12 @@
+{
+  "id": "monk-self-restoration",
+  "kind": "feature",
+  "name": "Self-Restoration",
+  "edition": "2024",
+  "classId": "monk",
+  "level": 10,
+  "localId": "self-restoration",
+  "excerpt": "At the end of each of your turns, remove one of Charmed, Frightened or Poisoned from yourself. Forgoing food and drink gives you no Exhaustion levels.",
+  "text": "Through sheer force of will, you can remove one of the following conditions from yourself at the end of each of your turns: Charmed, Frightened, or Poisoned.\n\nIn addition, forgoing food and drink doesn’t give you levels of Exhaustion.",
+  "book": "srd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "paladin-radiant-strikes",
+  "kind": "feature",
+  "name": "Radiant Strikes",
+  "edition": "2024",
+  "classId": "paladin",
+  "level": 11,
+  "localId": "radiant-strikes",
+  "excerpt": "Whenever you hit a creature with a melee weapon, it takes an extra 1d8 Radiant damage.",
+  "text": "Your strikes now carry supernatural power. When you hit a target with an attack roll using a Melee weapon or an Unarmed Strike, the target takes an extra 1d8 Radiant damage.",
+  "book": "srd"
+}

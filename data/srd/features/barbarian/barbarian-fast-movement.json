@@ -1,0 +1,24 @@
+{
+  "id": "barbarian-fast-movement",
+  "kind": "feature",
+  "name": "Fast Movement",
+  "edition": "2024",
+  "classId": "barbarian",
+  "level": 5,
+  "localId": "fast-movement",
+  "grants": {
+    "speedBonuses": [
+      {
+        "add": 10,
+        "requires": {
+          "notArmorTypes": [
+            "heavy"
+          ]
+        }
+      }
+    ]
+  },
+  "excerpt": "Your Speed is 10 feet higher while you are not wearing Heavy armor.",
+  "text": "Your speed increases by 10 feet while you aren't wearing Heavy armor.",
+  "book": "srd"
+}

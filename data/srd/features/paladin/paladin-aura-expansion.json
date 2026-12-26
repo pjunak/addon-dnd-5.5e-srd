@@ -1,0 +1,12 @@
+{
+  "id": "paladin-aura-expansion",
+  "kind": "feature",
+  "name": "Aura Expansion",
+  "edition": "2024",
+  "classId": "paladin",
+  "level": 18,
+  "localId": "aura-expansion",
+  "excerpt": "The range of all your Auras increases to 30 feet.",
+  "text": "Your Aura of Protection is now a 30-foot Emanation.",
+  "book": "srd"
+}

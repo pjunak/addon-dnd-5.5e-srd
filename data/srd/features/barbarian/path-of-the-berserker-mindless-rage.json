@@ -1,0 +1,29 @@
+{
+  "id": "path-of-the-berserker-mindless-rage",
+  "kind": "feature",
+  "name": "Mindless Rage",
+  "edition": "2024",
+  "classId": "barbarian",
+  "subclassId": "path-of-the-berserker",
+  "level": 6,
+  "localId": "mindless-rage",
+  "activations": [
+    {
+      "extends": "rage",
+      "name": "Mindless Rage",
+      "modifiers": [
+        {
+          "target": "conditionImmunity",
+          "value": "charmed"
+        },
+        {
+          "target": "conditionImmunity",
+          "value": "frightened"
+        }
+      ]
+    }
+  ],
+  "excerpt": "Immunity to the Charmed and Frightened conditions while your Rage is active.",
+  "text": "You have Immunity to the Charmed and Frightened conditions while your Rage is active.",
+  "book": "srd"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "padded-armor",
+  "kind": "armor",
+  "name": "Padded Armor",
+  "edition": "2024",
+  "armorType": "light",
+  "baseAC": 11,
+  "dexCap": null,
+  "acBonus": 0,
+  "strReq": 0,
+  "stealthDisadvantage": true,
+  "weight": "8 lb.",
+  "weightLb": 8,
+  "cost": "5 GP",
+  "_acSource": "11 + Dex modifier",
+  "text": "Takes 1 minute to don or doff.",
+  "book": "srd",
+  "bodyPlacements": [
+    "body"
+  ]
+}

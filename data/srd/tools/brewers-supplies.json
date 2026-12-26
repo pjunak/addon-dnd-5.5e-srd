@@ -1,0 +1,13 @@
+{
+  "id": "brewers-supplies",
+  "kind": "tool",
+  "name": "Brewer's Supplies",
+  "edition": "2024",
+  "cost": "20 GP",
+  "type": "Artisan's Tools",
+  "ability": "Intelligence",
+  "weight": "9 lb.",
+  "weightLb": 9,
+  "text": "**Utilize:** Detect poisoned drink (DC 15), or identify alcohol (DC 10)\n\n**Craft:** Antitoxin",
+  "book": "srd"
+}

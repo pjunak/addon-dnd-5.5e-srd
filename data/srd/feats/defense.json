@@ -1,0 +1,38 @@
+{
+  "id": "defense",
+  "kind": "feat",
+  "name": "Defense",
+  "edition": "2024",
+  "category": "fightingStyle",
+  "prerequisites": {
+    "any": [
+      {
+        "feature": "fighter-fighting-style"
+      },
+      {
+        "feature": "paladin-fighting-style"
+      },
+      {
+        "feature": "ranger-fighting-style"
+      }
+    ]
+  },
+  "repeatable": false,
+  "grants": {
+    "acBonuses": [
+      {
+        "add": 1,
+        "requires": {
+          "armorTypes": [
+            "light",
+            "medium",
+            "heavy"
+          ]
+        }
+      }
+    ]
+  },
+  "excerpt": "While wearing Light, Medium or Heavy armor, you gain a +1 bonus to Armor Class.",
+  "text": "*Prerequisite: Fighting Style Feature*\n\nWhile you're wearing Light, Medium, or Heavy armor, you gain a +1 bonus to Armor Class.",
+  "book": "srd"
+}

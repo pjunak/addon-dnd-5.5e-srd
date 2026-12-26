@@ -1,0 +1,12 @@
+{
+  "id": "barbarian-improved-brutal-strike-17",
+  "kind": "feature",
+  "name": "Improved Brutal Strike",
+  "edition": "2024",
+  "classId": "barbarian",
+  "level": 17,
+  "localId": "improved-brutal-strike-17",
+  "excerpt": "Brutal Strike extra damage rises to 2d10, and each Brutal Strike can apply two different effects instead of one.",
+  "text": "The extra damage of your Brutal Strike increases to 2d10. In addition, you can use two different Brutal Strike effects whenever you use your Brutal Strike feature.",
+  "book": "srd"
+}

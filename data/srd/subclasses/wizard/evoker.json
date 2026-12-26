@@ -1,0 +1,41 @@
+{
+  "id": "evoker",
+  "kind": "subclass",
+  "name": "Evoker",
+  "classId": "wizard",
+  "subclassLevel": 3,
+  "spells": [],
+  "spellcasting": null,
+  "features": [
+    {
+      "level": 3,
+      "id": "evocation-savant",
+      "name": "Evocation Savant"
+    },
+    {
+      "level": 3,
+      "id": "potent-cantrip",
+      "name": "Potent Cantrip"
+    },
+    {
+      "level": 6,
+      "id": "sculpt-spells",
+      "name": "Sculpt Spells"
+    },
+    {
+      "level": 10,
+      "id": "empowered-evocation",
+      "name": "Empowered Evocation"
+    },
+    {
+      "level": 14,
+      "id": "overchannel",
+      "name": "Overchannel"
+    }
+  ],
+  "grants": {},
+  "excerpt": "Free Evocation spells, cantrips that deal half damage on misses, Sculpt Spells to shield allies, Intelligence added to Evocation damage, and Overchannel for maximum spell damage.",
+  "lore": "*Create Explosive Elemental Effects*\n\nYour studies focus on magic that creates powerful elemental effects such as bitter cold, searing flame, rolling thunder, crackling lightning, and burning acid. Some Evokers find employment in military forces, serving as artillery to blast armies from afar. Others use their power to protect others, while some seek their own gain.",
+  "text": "",
+  "book": "srd"
+}

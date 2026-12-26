@@ -1,0 +1,13 @@
+{
+  "id": "phb-variantrule-ability-score-and-modifier",
+  "kind": "rule",
+  "name": "Ability Score and Modifier",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "A creature has six ability scores—Strength, Dexterity, Constitution, Intelligence, Wisdom, and Charisma—each of which has a corresponding modifier. Add the modifier when you make a D20 Test with the corresponding ability or when a rule asks you to do so."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "warhammer",
+  "kind": "weapon",
+  "name": "Warhammer",
+  "edition": "2024",
+  "category": "martial",
+  "range": "melee",
+  "damage": "1d8",
+  "damageType": "bludgeoning",
+  "properties": [
+    "versatile"
+  ],
+  "versatileDamage": "1d10",
+  "thrownRange": null,
+  "rangeNormalLong": null,
+  "mastery": "Push",
+  "weight": "5 lb.",
+  "weightLb": 5,
+  "cost": "15 GP",
+  "text": "",
+  "book": "srd"
+}

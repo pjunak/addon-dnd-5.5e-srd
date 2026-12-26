@@ -1,0 +1,20 @@
+{
+  "id": "mace",
+  "kind": "weapon",
+  "name": "Mace",
+  "edition": "2024",
+  "category": "simple",
+  "range": "melee",
+  "damage": "1d6",
+  "damageType": "bludgeoning",
+  "properties": [],
+  "versatileDamage": null,
+  "thrownRange": null,
+  "rangeNormalLong": null,
+  "mastery": "Sap",
+  "weight": "4 lb.",
+  "weightLb": 4,
+  "cost": "5 GP",
+  "text": "",
+  "book": "srd"
+}

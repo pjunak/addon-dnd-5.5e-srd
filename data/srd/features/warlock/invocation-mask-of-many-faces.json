@@ -1,0 +1,32 @@
+{
+  "id": "invocation-mask-of-many-faces",
+  "kind": "feature",
+  "name": "Mask of Many Faces",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 2,
+  "localId": "mask-of-many-faces",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 2+ Warlock",
+    "level": 2
+  },
+  "grants": {
+    "castingAbility": {
+      "fixed": "CHA"
+    },
+    "spells": [
+      {
+        "ids": [
+          "disguise-self"
+        ],
+        "classId": "warlock",
+        "alwaysPrepared": true,
+        "atWill": true
+      }
+    ]
+  },
+  "excerpt": "Cast Disguise Self without expending a spell slot.",
+  "text": "You can cast Disguise Self without expending a spell slot.",
+  "book": "srd"
+}

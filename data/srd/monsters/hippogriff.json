@@ -1,0 +1,43 @@
+{
+  "id": "hippogriff",
+  "kind": "monster",
+  "name": "Hippogriff",
+  "edition": "2024",
+  "cr": "1 (XP 200; PB +2)",
+  "crValue": 1,
+  "creatureType": "Monstrosity",
+  "size": "Large",
+  "type": "Large Monstrosity",
+  "alignment": "Unaligned",
+  "ac": 11,
+  "hp": "26 (4d10 + 4)",
+  "speed": "40 ft., Fly 60 ft.",
+  "stats": {
+    "STR": 17,
+    "DEX": 13,
+    "CON": 13,
+    "INT": 2,
+    "WIS": 12,
+    "CHA": 8
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Perception +5"
+    },
+    {
+      "name": "Senses",
+      "text": "Passive Perception 15"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    },
+    {
+      "name": "Flyby",
+      "text": "The hippogriff doesn't provoke an Opportunity Attack when it flies out of an enemy's reach."
+    }
+  ],
+  "text": "### Actions\n\n**Multiattack.** The hippogriff makes two Rend attacks.\n\n**Rend.** _Melee Attack Roll:_ +5, reach 5 ft. _Hit:_ 7 (1d8 + 3) Slashing damage.",
+  "book": "srd"
+}

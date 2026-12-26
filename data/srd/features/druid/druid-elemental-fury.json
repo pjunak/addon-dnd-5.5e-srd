@@ -1,0 +1,26 @@
+{
+  "id": "druid-elemental-fury",
+  "kind": "feature",
+  "name": "Elemental Fury",
+  "edition": "2024",
+  "classId": "druid",
+  "level": 7,
+  "localId": "elemental-fury",
+  "grants": {
+    "choices": [
+      {
+        "id": "druid-elemental-fury",
+        "type": "enumerated",
+        "count": 1,
+        "prompt": "Elemental Fury",
+        "from": [
+          "potent-spellcasting",
+          "primal-strike"
+        ]
+      }
+    ]
+  },
+  "excerpt": "Choose one option. Potent Spellcasting: add your Wisdom modifier to Druid cantrip damage. Primal Strike: once per turn on a weapon or Beast-form attack hit, extra 1d8 Cold, Fire, Lightning or Thunder damage.",
+  "text": "The might of the elements flows through you. You gain one of the following options of your choice.\n\n**Potent Spellcasting.** Add your Wisdom modifier to the damage you deal with any Druid cantrip.\n\n**Primal Strike.** Once on each of your turns when you hit a creature with an attack roll using a weapon or a Beast form’s attack in Wild Shape, you can cause the target to take an extra 1d8 Cold, Fire, Lightning, or Thunder damage (choose when you hit).",
+  "book": "srd"
+}

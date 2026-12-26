@@ -1,0 +1,13 @@
+{
+  "id": "disguise-kit",
+  "kind": "tool",
+  "name": "Disguise Kit",
+  "edition": "2024",
+  "cost": "25 GP",
+  "type": "Other Tools",
+  "ability": "Charisma",
+  "text": "**Utilize:** Apply makeup (DC 10)\n\n**Craft:** Costume",
+  "book": "srd",
+  "weight": "3 lb.",
+  "weightLb": 3
+}

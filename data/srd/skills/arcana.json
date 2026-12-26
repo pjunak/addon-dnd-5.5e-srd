@@ -1,0 +1,7 @@
+{
+  "id": "arcana",
+  "kind": "skill",
+  "name": "Arcana",
+  "ability": "INT",
+  "book": "srd"
+}

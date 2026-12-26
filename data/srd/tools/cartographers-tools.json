@@ -1,0 +1,13 @@
+{
+  "id": "cartographers-tools",
+  "kind": "tool",
+  "name": "Cartographer's Tools",
+  "edition": "2024",
+  "cost": "15 GP",
+  "type": "Artisan's Tools",
+  "ability": "Wisdom",
+  "weight": "6 lb.",
+  "weightLb": 6,
+  "text": "**Utilize:** Draft a map of a small area (DC 15)\n\n**Craft:** Map",
+  "book": "srd"
+}

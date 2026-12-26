@@ -1,0 +1,13 @@
+{
+  "id": "carpenters-tools",
+  "kind": "tool",
+  "name": "Carpenter's Tools",
+  "edition": "2024",
+  "cost": "8 GP",
+  "type": "Artisan's Tools",
+  "ability": "Strength",
+  "weight": "6 lb.",
+  "weightLb": 6,
+  "text": "**Utilize:** Seal or pry open a door or container (DC 20)\n\n**Craft:** Club, Greatclub, Quarterstaff, Barrel, Chest, Ladder, Pole, Portable Ram, Torch",
+  "book": "srd"
+}

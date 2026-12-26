@@ -1,0 +1,13 @@
+{
+  "id": "warship",
+  "kind": "mount",
+  "name": "Warship",
+  "edition": "2024",
+  "category": "Vehicle",
+  "cost": "25000 GP",
+  "tags": [
+    "vehicle"
+  ],
+  "text": "**Speed:** 2 1/2 mph\n**Crew:** 60\n**Passengers:** 60\n**Cargo:** 200 tons\n**AC:** 15\n**HP:** 500\n**Damage Threshold:** 20",
+  "book": "srd"
+}

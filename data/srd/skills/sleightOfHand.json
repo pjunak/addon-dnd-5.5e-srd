@@ -1,0 +1,7 @@
+{
+  "id": "sleightOfHand",
+  "kind": "skill",
+  "name": "Sleight of Hand",
+  "ability": "DEX",
+  "book": "srd"
+}

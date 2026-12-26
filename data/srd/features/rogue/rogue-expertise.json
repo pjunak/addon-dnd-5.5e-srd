@@ -1,0 +1,21 @@
+{
+  "id": "rogue-expertise",
+  "kind": "feature",
+  "name": "Expertise",
+  "edition": "2024",
+  "classId": "rogue",
+  "level": 1,
+  "localId": "expertise",
+  "excerpt": "Choose two of your Skill Proficiencies and gain Expertise in them.",
+  "text": "You gain Expertise in two of your Skill Proficiencies of your choice.",
+  "grants": {
+    "choices": [
+      {
+        "id": "rogue-expertise",
+        "type": "expertise",
+        "count": 2
+      }
+    ]
+  },
+  "book": "srd"
+}

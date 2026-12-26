@@ -1,0 +1,12 @@
+{
+  "id": "cleric-sear-undead",
+  "kind": "feature",
+  "name": "Sear Undead",
+  "edition": "2024",
+  "classId": "cleric",
+  "level": 5,
+  "localId": "sear-undead",
+  "excerpt": "When you use Turn Undead, roll d8s equal to your Wis modifier (minimum 1) and deal the total as Radiant damage to each Undead that fails its save; this damage does not end the turn effect.",
+  "text": "Whenever you use Turn Undead, you can roll a number of d8s equal to your Wisdom modifier (minimum of 1d8) and add the rolls together. Each Undead that fails its saving throw against that use of Turn Undead takes Radiant damage equal to the roll’s total. This damage doesn’t end the turn effect.",
+  "book": "srd"
+}

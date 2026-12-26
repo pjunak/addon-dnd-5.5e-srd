@@ -1,0 +1,28 @@
+{
+  "id": "soldier",
+  "kind": "background",
+  "name": "Soldier",
+  "edition": "2024",
+  "abilityScores": [
+    "STR",
+    "DEX",
+    "CON"
+  ],
+  "originFeat": "savage-attacker",
+  "skillProficiencies": [
+    "athletics",
+    "intimidation"
+  ],
+  "toolProficiency": "Choose one kind of Gaming Set",
+  "text": "**Equipment:** Choose A or B: (A) Spear, Shortbow, 20 Arrows, Gaming Set (same as above), Healer's Kit, Quiver, Traveler’s Clothes, 14 GP; or (B) 50 GP",
+  "book": "srd",
+  "toolProficiencyChoice": {
+    "count": 1,
+    "from": [
+      "dice",
+      "dragonchess",
+      "playing-cards",
+      "three-dragon-ante"
+    ]
+  }
+}

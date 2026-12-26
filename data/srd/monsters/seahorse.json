@@ -1,0 +1,47 @@
+{
+  "id": "seahorse",
+  "kind": "monster",
+  "name": "Seahorse",
+  "edition": "2024",
+  "cr": "0 (XP 0; PB +2)",
+  "crValue": 0,
+  "creatureType": "Beast",
+  "size": "Tiny",
+  "type": "Tiny Beast",
+  "alignment": "Unaligned",
+  "ac": 12,
+  "hp": "1 (1d4 − 1)",
+  "speed": "5 ft., Swim 20 ft.",
+  "speeds": {
+    "walk": 5,
+    "swim": 20
+  },
+  "stats": {
+    "STR": 1,
+    "DEX": 12,
+    "CON": 8,
+    "INT": 1,
+    "WIS": 10,
+    "CHA": 2
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Perception +2, Stealth +5"
+    },
+    {
+      "name": "Senses",
+      "text": "Passive Perception 12"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    },
+    {
+      "name": "Water Breathing",
+      "text": "The seahorse can breathe only underwater."
+    }
+  ],
+  "text": "",
+  "book": "srd"
+}

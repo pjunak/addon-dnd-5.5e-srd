@@ -1,0 +1,21 @@
+{
+  "id": "monk-body-and-mind",
+  "kind": "feature",
+  "name": "Body and Mind",
+  "edition": "2024",
+  "classId": "monk",
+  "level": 20,
+  "localId": "body-and-mind",
+  "grants": {
+    "abilityScoreBonus": {
+      "assign": {
+        "DEX": 4,
+        "WIS": 4
+      },
+      "cap": 25
+    }
+  },
+  "excerpt": "Dexterity and Wisdom scores each increase by 4, to a maximum of 25.",
+  "text": "You have developed your body and mind to new heights. Your Dexterity and Wisdom scores increase by 4, to a maximum of 25.",
+  "book": "srd"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "smiths-tools",
+  "kind": "tool",
+  "name": "Smith’s Tools",
+  "edition": "2024",
+  "cost": "20 GP",
+  "type": "Artisan's Tools",
+  "ability": "Strength",
+  "weight": "8 lb.",
+  "weightLb": 8,
+  "text": "**Utilize:** Pry open a door or container (DC 20)\n\n**Craft:** Any Melee weapon (except Club, Greatclub, Quarterstaff, and Whip), Medium armor (except Hide), Heavy armor, Ball Bearings, Bucket, Caltrops, Chain, Crowbar, Firearm Bullets, Grappling Hook, Iron Pot, Iron Spikes, Sling Bullets",
+  "book": "srd"
+}

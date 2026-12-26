@@ -1,0 +1,12 @@
+{
+  "id": "rogue-uncanny-dodge",
+  "kind": "feature",
+  "name": "Uncanny Dodge",
+  "edition": "2024",
+  "classId": "rogue",
+  "level": 5,
+  "localId": "uncanny-dodge",
+  "excerpt": "Reaction when an attacker you can see hits you with an Attack: halve the attack's damage against you.",
+  "text": "When an attacker that you can see hits you with an attack roll, you can take a Reaction to halve the attack's damage against you (round down).",
+  "book": "srd"
+}

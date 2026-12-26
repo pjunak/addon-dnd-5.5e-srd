@@ -1,0 +1,17 @@
+{
+  "id": "adamantine-armor",
+  "kind": "magic-item",
+  "name": "Adamantine Armor",
+  "edition": "2024",
+  "itemType": "Armor (Any Medium or Heavy, Except Hide Armor)",
+  "rarity": "Uncommon",
+  "attunement": false,
+  "tags": [
+    "armor"
+  ],
+  "text": "This suit of armor is reinforced with adamantine, one of the hardest substances in existence. While you’re wearing it, any Critical Hit against you becomes a normal hit.",
+  "book": "srd",
+  "bodyPlacements": [
+    "body"
+  ]
+}

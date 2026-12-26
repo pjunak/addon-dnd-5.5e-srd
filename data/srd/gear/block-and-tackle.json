@@ -1,0 +1,11 @@
+{
+  "id": "block-and-tackle",
+  "kind": "gear",
+  "name": "Block and Tackle",
+  "edition": "2024",
+  "cost": "1 GP",
+  "weight": "5 lb.",
+  "weightLb": 5,
+  "text": "A Block and Tackle allows you to hoist up to four times the weight you can normally lift.",
+  "book": "srd"
+}

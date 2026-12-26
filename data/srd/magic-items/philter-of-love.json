@@ -1,0 +1,14 @@
+{
+  "id": "philter-of-love",
+  "kind": "magic-item",
+  "name": "Philter of Love",
+  "edition": "2024",
+  "itemType": "Potion",
+  "rarity": "Uncommon",
+  "attunement": false,
+  "tags": [
+    "potion"
+  ],
+  "text": "The next time you see a creature within 10 minutes after drinking this philter, you are charmed by that creature and have the Charmed condition for 1 hour.",
+  "book": "srd"
+}

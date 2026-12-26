@@ -1,0 +1,42 @@
+{
+  "id": "giant-hyena",
+  "kind": "monster",
+  "name": "Giant Hyena",
+  "edition": "2024",
+  "cr": "1 (XP 200; PB +2)",
+  "crValue": 1,
+  "creatureType": "Beast",
+  "size": "Large",
+  "type": "Large Beast",
+  "alignment": "Unaligned",
+  "ac": 12,
+  "hp": "45 (6d10 + 12)",
+  "speed": "50 ft.",
+  "speeds": {
+    "walk": 50
+  },
+  "stats": {
+    "STR": 16,
+    "DEX": 14,
+    "CON": 14,
+    "INT": 2,
+    "WIS": 12,
+    "CHA": 7
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Perception +3"
+    },
+    {
+      "name": "Senses",
+      "text": "Darkvision 60 ft.; Passive Perception 13"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    }
+  ],
+  "text": "### Actions\n\n**Bite.** Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Piercing damage.",
+  "book": "srd"
+}

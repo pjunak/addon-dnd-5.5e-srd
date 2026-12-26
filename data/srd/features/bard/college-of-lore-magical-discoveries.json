@@ -1,0 +1,32 @@
+{
+  "id": "college-of-lore-magical-discoveries",
+  "kind": "feature",
+  "name": "Magical Discoveries",
+  "edition": "2024",
+  "classId": "bard",
+  "subclassId": "college-of-lore",
+  "level": 6,
+  "localId": "magical-discoveries",
+  "grants": {
+    "spells": [
+      {
+        "id": "magical-discoveries",
+        "choose": 2,
+        "maxSpellLevel": "class",
+        "from": {
+          "class": [
+            "cleric",
+            "druid",
+            "wizard"
+          ]
+        },
+        "classId": "bard",
+        "alwaysPrepared": true,
+        "levelReplacements": 1
+      }
+    ]
+  },
+  "excerpt": "Learn two spells from the Cleric, Druid or Wizard lists (cantrips or levels you have slots for). They are always prepared, and you can replace one whenever you gain a Bard level.",
+  "text": "You learn two spells of your choice. These spells can come from the Cleric, Druid, or Wizard spell list or any combination thereof (see a class’s section for its spell list). A spell you choose must be a cantrip or a spell for which you have spell slots, as shown in the Bard Features table.\n\nYou always have the chosen spells prepared, and whenever you gain a Bard level, you can replace one of the spells with another spell that meets these requirements.",
+  "book": "srd"
+}

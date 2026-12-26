@@ -1,0 +1,43 @@
+{
+  "id": "hawk",
+  "kind": "monster",
+  "name": "Hawk",
+  "edition": "2024",
+  "cr": "0 (XP 10; PB +2)",
+  "crValue": 0,
+  "creatureType": "Beast",
+  "size": "Tiny",
+  "type": "Tiny Beast",
+  "alignment": "Unaligned",
+  "ac": 13,
+  "hp": "1 (1d4 − 1)",
+  "speed": "10 ft., Fly 60 ft.",
+  "speeds": {
+    "walk": 10,
+    "fly": 60
+  },
+  "stats": {
+    "STR": 5,
+    "DEX": 16,
+    "CON": 8,
+    "INT": 2,
+    "WIS": 14,
+    "CHA": 6
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Perception +6"
+    },
+    {
+      "name": "Senses",
+      "text": "Passive Perception 16"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    }
+  ],
+  "text": "",
+  "book": "srd"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "gloves-of-thievery",
+  "kind": "magic-item",
+  "name": "Gloves of Thievery",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Uncommon",
+  "attunement": false,
+  "tags": [
+    "clothing",
+    "wondrous-item",
+    "hands"
+  ],
+  "text": "These gloves are imperceptible while worn. While wearing them, you gain a +5 bonus to Dexterity (Sleight of Hand) checks.",
+  "book": "srd",
+  "bodyPlacements": [
+    "gloves"
+  ]
+}

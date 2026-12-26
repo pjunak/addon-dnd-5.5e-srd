@@ -1,0 +1,18 @@
+{
+  "id": "invocation-thirsting-blade",
+  "kind": "feature",
+  "name": "Thirsting Blade",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 5,
+  "localId": "thirsting-blade",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 5+ Warlock, Pact of the Blade Invocation",
+    "level": 5,
+    "feature": "invocation-pact-of-the-blade"
+  },
+  "excerpt": "Extra Attack for your pact weapon only: attack twice instead of once when you take the Attack action.",
+  "text": "You gain the Extra Attack feature for your pact weapon only. With that feature, you can attack twice with the weapon instead of once when you take the Attack action on your turn.",
+  "book": "srd"
+}

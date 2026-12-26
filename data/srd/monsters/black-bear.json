@@ -1,0 +1,44 @@
+{
+  "id": "black-bear",
+  "kind": "monster",
+  "name": "Black Bear",
+  "edition": "2024",
+  "cr": "1/2 (XP 100; PB +2)",
+  "crValue": 0.5,
+  "creatureType": "Beast",
+  "size": "Medium",
+  "type": "Medium Beast",
+  "alignment": "Unaligned",
+  "ac": 11,
+  "hp": "19 (3d8 + 6)",
+  "speed": "30 ft., Climb 30 ft., Swim 30 ft.",
+  "speeds": {
+    "walk": 30,
+    "climb": 30,
+    "swim": 30
+  },
+  "stats": {
+    "STR": 15,
+    "DEX": 12,
+    "CON": 14,
+    "INT": 2,
+    "WIS": 12,
+    "CHA": 7
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Perception +5"
+    },
+    {
+      "name": "Senses",
+      "text": "Darkvision 60 ft.; Passive Perception 15"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    }
+  ],
+  "text": "### Actions\n\n**Rend.** Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Slashing damage.",
+  "book": "srd"
+}

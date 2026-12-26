@@ -1,0 +1,29 @@
+{
+  "id": "boon-of-the-night-spirit",
+  "kind": "feat",
+  "name": "Boon of the Night Spirit",
+  "edition": "2024",
+  "category": "epicBoon",
+  "prerequisites": {
+    "level": 19
+  },
+  "repeatable": false,
+  "grants": {
+    "abilityScoreIncrease": {
+      "choose": 1,
+      "amount": 1,
+      "from": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "cap": 30
+    }
+  },
+  "excerpt": "One ability score +1 (max 30). In Dim Light or Darkness: Bonus Action to become Invisible (ends after you take an action, Bonus Action or Reaction), and Resistance to all damage except Psychic and Radiant.",
+  "text": "*Prerequisite: Level 19+*\n\nYou gain the following benefits.\n\n**Ability Score Increase.** Increase one ability score of your choice by 1, to a maximum of 30.\n\n**Merge with Shadows.** While within Dim Light or Darkness, you can give yourself the Invisible condition as a Bonus Action. The condition ends on you immediately after you take an action, a Bonus Action, or a Reaction.\n\n**Shadowy Form.** While within Dim Light or Darkness, you have Resistance to all damage except Psychic and Radiant.",
+  "book": "srd"
+}

@@ -1,0 +1,294 @@
+{
+  "id": "monk",
+  "kind": "class",
+  "name": "Monk",
+  "edition": "2024",
+  "hitDie": "d8",
+  "primaryAbility": [
+    "DEX",
+    "WIS"
+  ],
+  "savingThrows": [
+    "STR",
+    "DEX"
+  ],
+  "startingProficiencies": {
+    "armor": [],
+    "weapons": [
+      "simple",
+      "martial-light"
+    ],
+    "tools": [],
+    "skills": {
+      "choose": 2,
+      "from": [
+        "acrobatics",
+        "athletics",
+        "history",
+        "insight",
+        "religion",
+        "stealth"
+      ]
+    },
+    "toolChoice": {
+      "count": 1,
+      "from": [
+        "alchemists-supplies",
+        "brewers-supplies",
+        "calligraphers-supplies",
+        "carpenters-tools",
+        "cartographers-tools",
+        "cobblers-tools",
+        "cooks-utensils",
+        "glassblowers-tools",
+        "jewelers-tools",
+        "leatherworkers-tools",
+        "masons-tools",
+        "painters-supplies",
+        "potters-tools",
+        "smiths-tools",
+        "tinkers-tools",
+        "weavers-tools",
+        "woodcarvers-tools",
+        "bagpipes",
+        "drum",
+        "dulcimer",
+        "flute",
+        "horn",
+        "lute",
+        "lyre",
+        "pan-flute",
+        "shawm",
+        "viol"
+      ]
+    }
+  },
+  "multiclassProficiencies": {
+    "armor": [],
+    "weapons": [],
+    "tools": []
+  },
+  "weaponMastery": {
+    "count": 0
+  },
+  "subclassLevel": 3,
+  "spellcasting": null,
+  "acFormulas": [
+    {
+      "id": "unarmored-defense-monk",
+      "base": 10,
+      "addAbilities": [
+        "DEX",
+        "WIS"
+      ],
+      "requires": {
+        "noArmor": true,
+        "noShield": true
+      }
+    }
+  ],
+  "classResources": [
+    {
+      "key": "focus-points",
+      "name": "Focus Points",
+      "recharge": [
+        {
+          "on": "short",
+          "amount": "full"
+        }
+      ],
+      "minLevel": 2,
+      "perLevel": 1
+    }
+  ],
+  "progression": [
+    {
+      "level": 1,
+      "features": [
+        "Martial Arts",
+        "Unarmored Defense"
+      ]
+    },
+    {
+      "level": 2,
+      "features": [
+        "Monk’s Focus",
+        "Unarmored Movement",
+        "Uncanny Metabolism"
+      ]
+    },
+    {
+      "level": 3,
+      "features": [
+        "Deflect Attacks",
+        "Monk Subclass"
+      ]
+    },
+    {
+      "level": 4,
+      "features": [
+        "Slow Fall",
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 5,
+      "features": [
+        "Extra Attack",
+        "Stunning Strike"
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Empowered Strikes",
+        "Subclass Feature"
+      ]
+    },
+    {
+      "level": 7,
+      "features": [
+        "Evasion"
+      ]
+    },
+    {
+      "level": 8,
+      "features": [
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 9,
+      "features": [
+        "Acrobatic Movement"
+      ]
+    },
+    {
+      "level": 10,
+      "features": [
+        "Heightened Focus",
+        "Self-Restoration"
+      ]
+    },
+    {
+      "level": 11,
+      "features": [
+        "Subclass Feature"
+      ]
+    },
+    {
+      "level": 12,
+      "features": [
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 13,
+      "features": [
+        "Deflect Energy"
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Disciplined Survivor"
+      ]
+    },
+    {
+      "level": 15,
+      "features": [
+        "Perfect Focus"
+      ]
+    },
+    {
+      "level": 16,
+      "features": [
+        "Ability Score Improvement"
+      ]
+    },
+    {
+      "level": 17,
+      "features": [
+        "Subclass Feature"
+      ]
+    },
+    {
+      "level": 18,
+      "features": [
+        "Superior Defense"
+      ]
+    },
+    {
+      "level": 19,
+      "features": [
+        "Epic Boon"
+      ]
+    },
+    {
+      "level": 20,
+      "features": [
+        "Body and Mind"
+      ]
+    }
+  ],
+  "multiclassRequirements": {
+    "DEX": 13,
+    "WIS": 13
+  },
+  "management": null,
+  "grants": {
+    "choices": []
+  },
+  "tableColumns": [
+    {
+      "key": "martial-arts",
+      "name": "Martial Arts",
+      "progression": [
+        {
+          "level": 1,
+          "value": "1d6"
+        },
+        {
+          "level": 5,
+          "value": "1d8"
+        },
+        {
+          "level": 11,
+          "value": "1d10"
+        },
+        {
+          "level": 17,
+          "value": "1d12"
+        }
+      ]
+    },
+    {
+      "key": "unarmored-movement",
+      "name": "Unarmored Movement",
+      "progression": [
+        {
+          "level": 2,
+          "value": 10
+        },
+        {
+          "level": 6,
+          "value": 15
+        },
+        {
+          "level": 10,
+          "value": 20
+        },
+        {
+          "level": 14,
+          "value": 25
+        },
+        {
+          "level": 18,
+          "value": 30
+        }
+      ]
+    }
+  ],
+  "text": "## Core Monk Traits\n\n| Trait | Details |\n| --- | --- |\n| Primary Ability | Dexterity and Wisdom |\n| Hit Point Die | D8 per Monk level |\n| Saving Throw Proficiencies | Strength and Dexterity |\n| Skill Proficiencies | Choose 2: Acrobatics, Athletics, History, Insight, Religion, or Stealth |\n| Weapon Proficiencies | Simple weapons and Martial weapons that have the Light property |\n| Tool Proficiencies | Choose one type of Artisan's Tools or Musical Instrument (see Equipment) |\n| Armor Training | None |\n| Starting Equipment | Choose A or B: (A) Spear, 5 Daggers, Artisan's Tools or Musical Instrument chosen for the tool proficiency above, Explorer's Pack, and 11 GP; or (B) 50 GP |\n\n## Becoming a Monk\n\n### As a Level 1 Character\n\n- Gain all the traits in the Core Monk Traits table.\n- Gain the Monk's level 1 features, which are listed in the Monk Features table.\n\n### As a Multiclass Character\n\n- Gain the Hit Point Die trait from the Core Monk Traits table.\n- Gain the Monk's level 1 features, which are listed in the Monk Features table.\n\n## Monk Class Features\n\nAs a Monk, you gain the following class features when you reach the specified Monk levels. These features are listed in the Monk Features table.\n\n### Monk Features\n\n| Level | Proficiency Bonus | Class Features | Martial Arts | Focus Points | Unarmored Movement |\n| --- | --- | --- | --- | --- | --- |\n| 1 | +2 | Martial Arts, Unarmored Defense | 1d6 | — | — |\n| 2 | +2 | Monk's Focus, Unarmored Movement, Uncanny Metabolism | 1d6 | 2 | +10 ft. |\n| 3 | +2 | Deflect Attacks, Monk Subclass | 1d6 | 3 | +10 ft. |\n| 4 | +2 | Ability Score Improvement, Slow Fall | 1d6 | 4 | +10 ft. |\n| 5 | +3 | Extra Attack, Stunning Strike | 1d8 | 5 | +10 ft. |\n| 6 | +3 | Empowered Strikes, Subclass feature | 1d8 | 6 | +15 ft. |\n| 7 | +3 | Evasion | 1d8 | 7 | +15 ft. |\n| 8 | +3 | Ability Score Improvement | 1d8 | 8 | +15 ft. |\n| 9 | +4 | Acrobatic Movement | 1d8 | 9 | +15 ft. |\n| 10 | +4 | Heightened Focus, Self-Restoration | 1d8 | 10 | +20 ft. |\n| 11 | +4 | Subclass feature | 1d10 | 11 | +20 ft. |\n| 12 | +4 | Ability Score Improvement | 1d10 | 12 | +20 ft. |\n| 13 | +5 | Deflect Energy | 1d10 | 13 | +20 ft. |\n| 14 | +5 | Disciplined Survivor | 1d10 | 14 | +25 ft. |\n| 15 | +5 | Perfect Focus | 1d10 | 15 | +25 ft. |\n| 16 | +5 | Ability Score Improvement | 1d10 | 16 | +25 ft. |\n| 17 | +6 | Subclass feature | 1d12 | 17 | +25 ft. |\n| 18 | +6 | Superior Defense | 1d12 | 18 | +30 ft. |\n| 19 | +6 | Epic Boon | 1d12 | 19 | +30 ft. |\n| 20 | +6 | Body and Mind | 1d12 | 20 | +30 ft. |",
+  "book": "srd"
+}

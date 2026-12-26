@@ -1,0 +1,29 @@
+{
+  "id": "circle-of-the-land-natural-recovery",
+  "kind": "feature",
+  "name": "Natural Recovery",
+  "edition": "2024",
+  "classId": "druid",
+  "subclassId": "circle-of-the-land",
+  "level": 6,
+  "localId": "natural-recovery",
+  "grants": {
+    "resources": [
+      {
+        "key": "natural-recovery-spell",
+        "name": "Natural Recovery (Circle spell)",
+        "fixed": 1,
+        "recharge": "long"
+      },
+      {
+        "key": "natural-recovery-slots",
+        "name": "Natural Recovery (spell slots)",
+        "fixed": 1,
+        "recharge": "long"
+      }
+    ]
+  },
+  "excerpt": "Once per Long Rest, cast a prepared level 1+ Circle spell without a slot. Once per Long Rest, after a Short Rest recover slots totaling up to half your Druid level (round up), none level 6+.",
+  "text": "You can cast one of the level 1+ spells that you have prepared from your Circle Spells feature without expending a spell slot, and you must finish a Long Rest before you do so again.\n\nIn addition, when you finish a Short Rest, you can choose expended spell slots to recover. The spell slots can have a combined level that is equal to or less than half your Druid level (round up), and none of them can be level 6+. For example, if you’re a level 6 Druid, you can recover up to three levels’ worth of spell slots. You can recover a level 3 spell slot, a level 2 and a level 1 spell slot, or three level 1 spell slots. Once you recover spell slots with this feature, you can’t do so again until you finish a Long Rest.",
+  "book": "srd"
+}

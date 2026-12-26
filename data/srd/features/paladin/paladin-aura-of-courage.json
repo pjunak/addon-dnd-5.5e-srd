@@ -1,0 +1,17 @@
+{
+  "id": "paladin-aura-of-courage",
+  "kind": "feature",
+  "name": "Aura of Courage",
+  "edition": "2024",
+  "classId": "paladin",
+  "level": 10,
+  "localId": "aura-of-courage",
+  "grants": {
+    "conditionImmunities": [
+      "frightened"
+    ]
+  },
+  "excerpt": "You and friendly creatures within 10 feet can't be Frightened while you are conscious.",
+  "text": "You and your allies have Immunity to the Frightened condition while in your Aura of Protection. If a Frightened ally enters the aura, that condition has no effect on that ally while there.",
+  "book": "srd"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "animated-armor",
+  "kind": "monster",
+  "name": "Animated Armor",
+  "edition": "2024",
+  "cr": "1 (XP 200; PB +2)",
+  "crValue": 1,
+  "creatureType": "Construct",
+  "size": "Medium",
+  "type": "Medium Construct",
+  "alignment": "Unaligned",
+  "ac": 18,
+  "hp": "33 (6d8 + 6)",
+  "speed": "25 ft.",
+  "stats": {
+    "STR": 14,
+    "DEX": 11,
+    "CON": 13,
+    "INT": 1,
+    "WIS": 3,
+    "CHA": 1
+  },
+  "traits": [
+    {
+      "name": "Immunities",
+      "text": "Poison, Psychic; Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned"
+    },
+    {
+      "name": "Senses",
+      "text": "Blindsight 60 ft.; Passive Perception 6"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    }
+  ],
+  "text": "### Actions\n\n**Slam.** Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Bludgeoning damage.",
+  "book": "srd"
+}

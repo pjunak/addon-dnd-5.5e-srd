@@ -1,0 +1,15 @@
+{
+  "id": "carriage",
+  "kind": "mount",
+  "name": "Carriage",
+  "edition": "2024",
+  "category": "Vehicle",
+  "cost": "100 GP",
+  "weight": "600 lb.",
+  "weightLb": 600,
+  "tags": [
+    "vehicle"
+  ],
+  "text": "An animal pulling a carriage, cart, chariot, sled, or wagon can move weight up to five times its base carrying capacity, including the weight of the vehicle. If multiple animals pull the same vehicle, add their carrying capacities together.",
+  "book": "srd"
+}

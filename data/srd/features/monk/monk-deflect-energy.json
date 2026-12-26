@@ -1,0 +1,12 @@
+{
+  "id": "monk-deflect-energy",
+  "kind": "feature",
+  "name": "Deflect Energy",
+  "edition": "2024",
+  "classId": "monk",
+  "level": 13,
+  "localId": "deflect-energy",
+  "excerpt": "Deflect Attacks now works against attacks that deal any damage type.",
+  "text": "You can now use your Deflect Attacks feature against attacks that deal any damage type, not just Bludgeoning, Piercing, or Slashing.",
+  "book": "srd"
+}

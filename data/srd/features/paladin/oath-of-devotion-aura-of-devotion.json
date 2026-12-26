@@ -1,0 +1,18 @@
+{
+  "id": "oath-of-devotion-aura-of-devotion",
+  "kind": "feature",
+  "name": "Aura of Devotion",
+  "edition": "2024",
+  "classId": "paladin",
+  "subclassId": "oath-of-devotion",
+  "level": 7,
+  "localId": "aura-of-devotion",
+  "grants": {
+    "conditionImmunities": [
+      "charmed"
+    ]
+  },
+  "excerpt": "You and friendly creatures within 10 feet can't be Charmed while you are conscious.",
+  "text": "You and your allies have Immunity to the Charmed condition while in your Aura of Protection. If a Charmed ally enters the aura, that condition has no effect on that ally while there.",
+  "book": "srd"
+}

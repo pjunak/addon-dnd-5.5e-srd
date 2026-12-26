@@ -1,0 +1,9 @@
+{
+  "id": "wretched",
+  "kind": "gear",
+  "name": "Wretched",
+  "edition": "2024",
+  "cost": "0 GP",
+  "text": "You survive via chance and charity. You're often exposed to natural dangers as a result of sleeping outside.",
+  "book": "srd"
+}

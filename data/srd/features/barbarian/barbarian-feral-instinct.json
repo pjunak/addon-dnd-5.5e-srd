@@ -1,0 +1,19 @@
+{
+  "id": "barbarian-feral-instinct",
+  "kind": "feature",
+  "name": "Feral Instinct",
+  "edition": "2024",
+  "classId": "barbarian",
+  "level": 7,
+  "localId": "feral-instinct",
+  "grants": {
+    "advantages": [
+      {
+        "on": "initiative"
+      }
+    ]
+  },
+  "excerpt": "Advantage on Initiative rolls.",
+  "text": "Your instincts are so honed that you have Advantage on Initiative rolls.",
+  "book": "srd"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "priests-pack",
+  "kind": "pack",
+  "name": "Priest's Pack",
+  "edition": "2024",
+  "cost": "33 GP",
+  "text": "A Priest's Pack contains the following items: Backpack, Blanket, Holy Water, Lamp, 7 days of Rations, Robe, and Tinderbox.",
+  "book": "srd"
+}

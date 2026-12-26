@@ -1,0 +1,23 @@
+{
+  "id": "druid-wild-companion",
+  "kind": "feature",
+  "name": "Wild Companion",
+  "edition": "2024",
+  "classId": "druid",
+  "level": 2,
+  "localId": "wild-companion",
+  "grants": {
+    "spells": [
+      {
+        "ids": [
+          "find-familiar"
+        ],
+        "classId": "druid",
+        "alwaysPrepared": true
+      }
+    ]
+  },
+  "excerpt": "Magic action: spend a spell slot or a Wild Shape use to cast Find Familiar without Material components; the familiar is Fey and disappears when you finish a Long Rest.",
+  "text": "You can summon a nature spirit that assumes an animal form to aid you. As a Magic action, you can expend a spell slot or a use of Wild Shape to cast the Find Familiar spell without Material components.\n\nWhen you cast the spell in this way, the familiar is Fey and disappears when you finish a Long Rest.",
+  "book": "srd"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "shield-of-faith",
+  "kind": "spell",
+  "name": "Shield of Faith",
+  "edition": "2024",
+  "level": 1,
+  "school": "Abjuration",
+  "classes": [
+    "cleric",
+    "paladin"
+  ],
+  "ritual": false,
+  "concentration": true,
+  "castingTime": "Bonus Action",
+  "range": "60 feet",
+  "components": [
+    "V",
+    "S",
+    "M"
+  ],
+  "material": "a prayer scroll",
+  "duration": "Concentration, up to 10 minutes",
+  "text": "A shimmering field surrounds a creature of your choice within range, granting it a +2 bonus to AC for the duration.",
+  "book": "srd"
+}

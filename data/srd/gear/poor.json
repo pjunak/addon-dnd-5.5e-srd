@@ -1,0 +1,9 @@
+{
+  "id": "poor",
+  "kind": "gear",
+  "name": "Poor",
+  "edition": "2024",
+  "cost": "0.20 GP",
+  "text": "You spend frugally for your necessities.",
+  "book": "srd"
+}

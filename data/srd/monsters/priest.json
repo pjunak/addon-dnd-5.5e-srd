@@ -1,0 +1,39 @@
+{
+  "id": "priest",
+  "kind": "monster",
+  "name": "Priest",
+  "edition": "2024",
+  "cr": "2 (XP 450; PB +2)",
+  "crValue": 2,
+  "creatureType": "Humanoid (Cleric)",
+  "size": "Medium or Small",
+  "type": "Medium or Small Humanoid (Cleric)",
+  "alignment": "Neutral",
+  "ac": 13,
+  "hp": "38 (7d8 + 7)",
+  "speed": "30 ft.",
+  "stats": {
+    "STR": 16,
+    "DEX": 10,
+    "CON": 12,
+    "INT": 13,
+    "WIS": 16,
+    "CHA": 13
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Medicine +7, Perception +5, Religion +5"
+    },
+    {
+      "name": "Senses",
+      "text": "Passive Perception 15"
+    },
+    {
+      "name": "Languages",
+      "text": "Common plus one other language"
+    }
+  ],
+  "text": "### Actions\n\n**Mace.** Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Bludgeoning damage plus 5 (2d4) Radiant damage.\n\n**Radiant Flame.** Ranged Attack Roll: +5, range 60 ft. Hit: 11 (2d10) Radiant damage.",
+  "book": "srd"
+}

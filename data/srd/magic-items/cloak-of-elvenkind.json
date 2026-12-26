@@ -1,0 +1,19 @@
+{
+  "id": "cloak-of-elvenkind",
+  "kind": "magic-item",
+  "name": "Cloak of Elvenkind",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Uncommon",
+  "attunement": true,
+  "tags": [
+    "clothing",
+    "wondrous-item",
+    "outerwear"
+  ],
+  "text": "While you wear this cloak, Wisdom (Perception) checks made to perceive you have Disadvantage, and you have Advantage on Dexterity (Stealth) checks.",
+  "book": "srd",
+  "bodyPlacements": [
+    "shoulders"
+  ]
+}

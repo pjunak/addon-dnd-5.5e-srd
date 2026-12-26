@@ -1,0 +1,25 @@
+{
+  "id": "javelin",
+  "kind": "weapon",
+  "name": "Javelin",
+  "edition": "2024",
+  "category": "simple",
+  "range": "melee",
+  "damage": "1d6",
+  "damageType": "piercing",
+  "properties": [
+    "thrown"
+  ],
+  "versatileDamage": null,
+  "thrownRange": {
+    "normal": 30,
+    "long": 120
+  },
+  "rangeNormalLong": null,
+  "mastery": "Slow",
+  "weight": "2 lb.",
+  "weightLb": 2,
+  "cost": "5 SP",
+  "text": "",
+  "book": "srd"
+}

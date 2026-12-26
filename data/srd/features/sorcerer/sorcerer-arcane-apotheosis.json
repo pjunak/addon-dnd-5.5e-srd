@@ -1,0 +1,12 @@
+{
+  "id": "sorcerer-arcane-apotheosis",
+  "kind": "feature",
+  "name": "Arcane Apotheosis",
+  "edition": "2024",
+  "classId": "sorcerer",
+  "level": 20,
+  "localId": "arcane-apotheosis",
+  "excerpt": "While Innate Sorcery is active, use one Metamagic option on each of your turns without spending Sorcery Points on it.",
+  "text": "While your Innate Sorcery feature is active, you can use one Metamagic option on each of your turns without spending Sorcery Points on it.",
+  "book": "srd"
+}

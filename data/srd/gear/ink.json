@@ -1,0 +1,10 @@
+{
+  "id": "ink",
+  "kind": "gear",
+  "name": "Ink",
+  "edition": "2024",
+  "cost": "10 GP",
+  "weightLb": 0,
+  "text": "Ink comes in a 1-ounce bottle, which provides enough ink to write about 500 pages.",
+  "book": "srd"
+}

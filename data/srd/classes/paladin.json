@@ -1,0 +1,267 @@
+{
+  "id": "paladin",
+  "kind": "class",
+  "name": "Paladin",
+  "edition": "2024",
+  "hitDie": "d10",
+  "primaryAbility": [
+    "STR",
+    "CHA"
+  ],
+  "savingThrows": [
+    "WIS",
+    "CHA"
+  ],
+  "startingProficiencies": {
+    "armor": [
+      "light",
+      "medium",
+      "heavy",
+      "shield"
+    ],
+    "weapons": [
+      "simple",
+      "martial"
+    ],
+    "tools": [],
+    "skills": {
+      "choose": 2,
+      "from": [
+        "athletics",
+        "insight",
+        "intimidation",
+        "medicine",
+        "persuasion",
+        "religion"
+      ]
+    }
+  },
+  "multiclassProficiencies": {
+    "armor": [
+      "light",
+      "medium",
+      "shield"
+    ],
+    "weapons": [
+      "martial"
+    ],
+    "tools": []
+  },
+  "weaponMastery": {
+    "count": 2
+  },
+  "subclassLevel": 3,
+  "spellcasting": {
+    "ability": "CHA",
+    "type": "half",
+    "prepares": "list",
+    "prepared": false,
+    "ritual": false,
+    "startLevel": 1,
+    "preparationChange": {
+      "on": "longRest",
+      "count": 1
+    }
+  },
+  "acFormulas": [],
+  "classResources": [
+    {
+      "key": "lay-on-hands",
+      "name": "Lay on Hands",
+      "recharge": [
+        {
+          "on": "long",
+          "amount": "full"
+        }
+      ],
+      "perLevel": 5
+    },
+    {
+      "key": "channel-divinity",
+      "name": "Channel Divinity",
+      "recharge": [
+        {
+          "on": "short",
+          "amount": 1
+        },
+        {
+          "on": "long",
+          "amount": "full"
+        }
+      ],
+      "minLevel": 3,
+      "progression": [
+        {
+          "level": 3,
+          "max": 2
+        },
+        {
+          "level": 11,
+          "max": 3
+        }
+      ]
+    }
+  ],
+  "progression": [
+    {
+      "level": 1,
+      "features": [
+        "Lay on Hands",
+        "Spellcasting",
+        "Weapon Mastery"
+      ],
+      "preparedSpells": 2
+    },
+    {
+      "level": 2,
+      "features": [
+        "Fighting Style",
+        "Paladin's Smite"
+      ],
+      "preparedSpells": 3
+    },
+    {
+      "level": 3,
+      "features": [
+        "Channel Divinity",
+        "Paladin Subclass"
+      ],
+      "preparedSpells": 4
+    },
+    {
+      "level": 4,
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "preparedSpells": 5
+    },
+    {
+      "level": 5,
+      "features": [
+        "Extra Attack",
+        "Faithful Steed"
+      ],
+      "preparedSpells": 6
+    },
+    {
+      "level": 6,
+      "features": [
+        "Aura of Protection"
+      ],
+      "preparedSpells": 6
+    },
+    {
+      "level": 7,
+      "features": [
+        "Subclass Feature"
+      ],
+      "preparedSpells": 7
+    },
+    {
+      "level": 8,
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "preparedSpells": 7
+    },
+    {
+      "level": 9,
+      "features": [
+        "Abjure Foes"
+      ],
+      "preparedSpells": 9
+    },
+    {
+      "level": 10,
+      "features": [
+        "Aura of Courage"
+      ],
+      "preparedSpells": 9
+    },
+    {
+      "level": 11,
+      "features": [
+        "Radiant Strikes"
+      ],
+      "preparedSpells": 10
+    },
+    {
+      "level": 12,
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "preparedSpells": 10
+    },
+    {
+      "level": 13,
+      "features": [],
+      "preparedSpells": 11
+    },
+    {
+      "level": 14,
+      "features": [
+        "Restoring Touch"
+      ],
+      "preparedSpells": 11
+    },
+    {
+      "level": 15,
+      "features": [
+        "Subclass Feature"
+      ],
+      "preparedSpells": 12
+    },
+    {
+      "level": 16,
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "preparedSpells": 12
+    },
+    {
+      "level": 17,
+      "features": [],
+      "preparedSpells": 14
+    },
+    {
+      "level": 18,
+      "features": [
+        "Aura Expansion"
+      ],
+      "preparedSpells": 14
+    },
+    {
+      "level": 19,
+      "features": [
+        "Epic Boon"
+      ],
+      "preparedSpells": 15
+    },
+    {
+      "level": 20,
+      "features": [
+        "Subclass Feature"
+      ],
+      "preparedSpells": 15
+    }
+  ],
+  "multiclassRequirements": {
+    "STR": 13,
+    "CHA": 13
+  },
+  "management": [
+    {
+      "id": "prepared",
+      "label": "Prepared Spells",
+      "type": "spell_preparation",
+      "source": "class_spell_list",
+      "max_formula": "CHA + level",
+      "changeable_on": "long_rest"
+    }
+  ],
+  "grants": {
+    "choices": []
+  },
+  "text": "## Core Paladin Traits\n\n| Trait | Details |\n| --- | --- |\n| Primary Ability | Strength and Charisma |\n| Hit Point Die | D10 per Paladin level |\n| Saving Throw Proficiencies | Wisdom and Charisma |\n| Skill Proficiencies | Choose 2: Athletics, Insight, Intimidation, Medicine, Persuasion, or Religion |\n| Weapon Proficiencies | Simple and Martial weapons |\n| Armor Training | Light, Medium, and Heavy armor and Shields |\n| Starting Equipment | Choose A or B: (A) Chain Mail, Shield, Longsword, 6 Javelins, Holy Symbol, Priest's Pack, and 9 GP; or (B) 150 GP |\n\n## Becoming a Paladin\n\n### As a Level 1 Character\n\n- Gain all the traits in the Core Paladin Traits table.\n- Gain the Paladin's level 1 features, which are listed in the Paladin Features table.\n\n### As a Multiclass Character\n\n- Gain the following traits from the Core Paladin Traits table: Hit Point Die, proficiency with Martial weapons, and training with Light and Medium armor and Shields.\n- Gain the Paladin's level 1 features, which are listed in the Paladin Features table. See the multiclassing rules in \"Character Creation\" to determine your available spell slots.\n\n## Paladin Class Features\n\nAs a Paladin, you gain the following class features when you reach the specified Paladin levels. These features are listed in the Paladin Features table.\n\n### Paladin Features\n\n| Level | Proficiency Bonus | Class Features | Channel Divinity | Prepared Spells | 1st | 2nd | 3rd | 4th | 5th |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 | +2 | Lay On Hands, Spellcasting, Weapon Mastery | — | 2 | 2 | — | — | — | — |\n| 2 | +2 | Fighting Style, Paladin's Smite | — | 3 | 2 | — | — | — | — |\n| 3 | +2 | Channel Divinity, Paladin Subclass | 2 | 4 | 3 | — | — | — | — |\n| 4 | +2 | Ability Score Improvement | 2 | 5 | 3 | — | — | — | — |\n| 5 | +3 | Extra Attack, Faithful Steed | 2 | 6 | 4 | 2 | — | — | — |\n| 6 | +3 | Aura of Protection | 2 | 6 | 4 | 2 | — | — | — |\n| 7 | +3 | Subclass feature | 2 | 7 | 4 | 3 | — | — | — |\n| 8 | +3 | Ability Score Improvement | 2 | 7 | 4 | 3 | — | — | — |\n| 9 | +4 | Abjure Foes | 2 | 9 | 4 | 3 | 2 | — | — |\n| 10 | +4 | Aura of Courage | 2 | 9 | 4 | 3 | 2 | — | — |\n| 11 | +4 | Radiant Strikes | 3 | 10 | 4 | 3 | 3 | — | — |\n| 12 | +4 | Ability Score Improvement | 3 | 10 | 4 | 3 | 3 | — | — |\n| 13 | +5 | — | 3 | 11 | 4 | 3 | 3 | 1 | — |\n| 14 | +5 | Restoring Touch | 3 | 11 | 4 | 3 | 3 | 1 | — |\n| 15 | +5 | Subclass feature | 3 | 12 | 4 | 3 | 3 | 2 | — |\n| 16 | +5 | Ability Score Improvement | 3 | 12 | 4 | 3 | 3 | 2 | — |\n| 17 | +6 | — | 3 | 14 | 4 | 3 | 3 | 3 | 1 |\n| 18 | +6 | Aura Expansion | 3 | 14 | 4 | 3 | 3 | 3 | 1 |\n| 19 | +6 | Epic Boon | 3 | 15 | 4 | 3 | 3 | 3 | 2 |\n| 20 | +6 | Subclass feature | 3 | 15 | 4 | 3 | 3 | 3 | 2 |",
+  "book": "srd"
+}

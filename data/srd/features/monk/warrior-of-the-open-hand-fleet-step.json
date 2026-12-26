@@ -1,0 +1,13 @@
+{
+  "id": "warrior-of-the-open-hand-fleet-step",
+  "kind": "feature",
+  "name": "Fleet Step",
+  "edition": "2024",
+  "classId": "monk",
+  "subclassId": "warrior-of-the-open-hand",
+  "level": 11,
+  "localId": "fleet-step",
+  "excerpt": "After taking a Bonus Action other than Step of the Wind, you can use Step of the Wind immediately.",
+  "text": "When you take a Bonus Action other than Step of the Wind, you can also use Step of the Wind immediately after that Bonus Action.",
+  "book": "srd"
+}

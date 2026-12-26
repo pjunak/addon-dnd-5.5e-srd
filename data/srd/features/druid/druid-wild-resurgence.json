@@ -1,0 +1,22 @@
+{
+  "id": "druid-wild-resurgence",
+  "kind": "feature",
+  "name": "Wild Resurgence",
+  "edition": "2024",
+  "classId": "druid",
+  "level": 5,
+  "localId": "wild-resurgence",
+  "grants": {
+    "resources": [
+      {
+        "key": "wild-resurgence",
+        "name": "Wild Resurgence (spell slot)",
+        "fixed": 1,
+        "recharge": "long"
+      }
+    ]
+  },
+  "excerpt": "Once per turn with no Wild Shape uses left, spend a spell slot (no action) to gain one use. Once per Long Rest, spend a Wild Shape use (no action) to gain a level 1 spell slot.",
+  "text": "Once on each of your turns, if you have no uses of Wild Shape left, you can give yourself one use by expending a spell slot (no action required).\n\nIn addition, you can expend one use of Wild Shape (no action required) to give yourself a level 1 spell slot, but you can’t do so again until you finish a Long Rest.",
+  "book": "srd"
+}

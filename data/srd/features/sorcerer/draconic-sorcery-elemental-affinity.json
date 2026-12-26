@@ -1,0 +1,30 @@
+{
+  "id": "draconic-sorcery-elemental-affinity",
+  "kind": "feature",
+  "name": "Elemental Affinity",
+  "edition": "2024",
+  "classId": "sorcerer",
+  "subclassId": "draconic-sorcery",
+  "level": 6,
+  "localId": "elemental-affinity",
+  "grants": {
+    "choices": [
+      {
+        "id": "draconic-elemental-affinity",
+        "type": "damageResistance",
+        "count": 1,
+        "prompt": "Elemental Affinity",
+        "from": [
+          "acid",
+          "cold",
+          "fire",
+          "lightning",
+          "poison"
+        ]
+      }
+    ]
+  },
+  "excerpt": "Choose a dragon damage type: you gain Resistance to it and can add your Charisma modifier to one damage roll of a spell that deals that type.",
+  "text": "Your draconic magic has an affinity with a damage type associated with dragons. Choose one of those types: Acid, Cold, Fire, Lightning, or Poison.\n\nYou have Resistance to that damage type, and when you cast a spell that deals damage of that type, you can add your Charisma modifier to one damage roll of that spell.",
+  "book": "srd"
+}

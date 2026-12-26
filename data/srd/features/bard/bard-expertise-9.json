@@ -1,0 +1,21 @@
+{
+  "id": "bard-expertise-9",
+  "kind": "feature",
+  "name": "Expertise",
+  "edition": "2024",
+  "classId": "bard",
+  "level": 9,
+  "localId": "expertise-9",
+  "excerpt": "Gain Expertise in two more of your skill proficiencies.",
+  "text": "You gain Expertise in two more of your skill proficiencies of your choice.",
+  "grants": {
+    "choices": [
+      {
+        "id": "bard-expertise-9",
+        "type": "expertise",
+        "count": 2
+      }
+    ]
+  },
+  "book": "srd"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "sorcerer-innate-sorcery",
+  "kind": "feature",
+  "name": "Innate Sorcery",
+  "edition": "2024",
+  "classId": "sorcerer",
+  "level": 1,
+  "localId": "innate-sorcery",
+  "grants": {
+    "resources": [
+      {
+        "key": "innate-sorcery",
+        "name": "Innate Sorcery",
+        "fixed": 2,
+        "recharge": "long"
+      }
+    ]
+  },
+  "activations": [
+    {
+      "id": "innate-sorcery",
+      "name": "Innate Sorcery",
+      "resource": "innate-sorcery",
+      "modifiers": [
+        {
+          "target": "spellSaveDC",
+          "add": 1
+        }
+      ]
+    }
+  ],
+  "excerpt": "Bonus Action, 1 minute: Sorcerer spell save DC +1 and Advantage on attack rolls of Sorcerer spells. Two uses, regained on a Long Rest.",
+  "text": "An event in your past left an indelible mark on you, infusing you with simmering magic. As a Bonus Action, you can unleash that magic for 1 minute, during which you gain the following benefits:\n\n- The spell save DC of your Sorcerer spells increases by 1.\n\n- You have Advantage on the attack rolls of Sorcerer spells you cast.\n\nYou can use this feature twice, and you regain all expended uses of it when you finish a Long Rest.",
+  "book": "srd"
+}

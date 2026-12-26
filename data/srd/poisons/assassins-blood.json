@@ -1,0 +1,15 @@
+{
+  "id": "assassins-blood",
+  "kind": "poison",
+  "name": "Assassin’s Blood",
+  "edition": "2024",
+  "rarity": "Rare",
+  "delivery": "Ingested",
+  "cost": "150 GP",
+  "tags": [
+    "Poison",
+    "Consumable"
+  ],
+  "text": "A creature subjected to Assassin’s Blood makes a DC 10 Constitution saving throw. On a failed save, the creature takes 6 (1d12) Poison damage and has the Poisoned condition for 24 hours. On a successful save, the creature takes half as much damage only.",
+  "book": "srd"
+}

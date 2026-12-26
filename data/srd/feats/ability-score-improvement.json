@@ -1,0 +1,23 @@
+{
+  "id": "ability-score-improvement",
+  "kind": "feat",
+  "name": "Ability Score Improvement",
+  "edition": "2024",
+  "category": "general",
+  "prerequisites": {
+    "level": 4
+  },
+  "repeatable": true,
+  "grants": {
+    "abilityScoreIncrease": {
+      "choose": 1,
+      "amount": 1,
+      "from": [
+        "ANY"
+      ]
+    }
+  },
+  "excerpt": "Increase one ability score by 2, or two ability scores by 1 each; none can go above 20. Can be taken more than once.",
+  "text": "*Prerequisite: Level 4+*\n\nIncrease one ability score of your choice by 2, or increase two ability scores of your choice by 1. This feat can't increase an ability score above 20.\n\n**Repeatable.** You can take this feat more than once.",
+  "book": "srd"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "barding",
+  "kind": "mount",
+  "name": "Barding",
+  "edition": "2024",
+  "category": "Tack and Harness",
+  "cost": "0 GP",
+  "tags": [
+    "mount"
+  ],
+  "text": "Barding is armor designed for a mount. Any type of armor on the Armor table in “Equipment” can be purchased as Barding. The cost is four times the equivalent armor’s cost, and the weight is twice as much.",
+  "book": "srd"
+}

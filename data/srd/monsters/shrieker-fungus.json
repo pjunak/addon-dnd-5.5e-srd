@@ -1,0 +1,39 @@
+{
+  "id": "shrieker-fungus",
+  "kind": "monster",
+  "name": "Shrieker Fungus",
+  "edition": "2024",
+  "cr": "0 (XP 0; PB +2)",
+  "crValue": 0,
+  "creatureType": "Plant",
+  "size": "Medium",
+  "type": "Medium Plant",
+  "alignment": "Unaligned",
+  "ac": 5,
+  "hp": "13 (3d8)",
+  "speed": "5 ft.",
+  "stats": {
+    "STR": 1,
+    "DEX": 1,
+    "CON": 10,
+    "INT": 1,
+    "WIS": 3,
+    "CHA": 1
+  },
+  "traits": [
+    {
+      "name": "Immunities",
+      "text": "Blinded, Charmed, Deafened, Frightened"
+    },
+    {
+      "name": "Senses",
+      "text": "Blindsight 30 ft.; Passive Perception 6"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    }
+  ],
+  "text": "### Reactions\n\n**Shriek.** _Trigger:_ A creature or a source of Bright Light moves within 30 feet of the shrieker. _Response:_ The shrieker emits a shriek audible within 300 feet of itself for 1 minute or until the shrieker dies.",
+  "book": "srd"
+}

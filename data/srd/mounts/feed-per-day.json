@@ -1,0 +1,12 @@
+{
+  "id": "feed-per-day",
+  "kind": "mount",
+  "name": "Feed (per day)",
+  "edition": "2024",
+  "category": "Tack and Harness",
+  "cost": "0.05 GP",
+  "weight": "10 lb.",
+  "weightLb": 10,
+  "text": "Feed for a mount.",
+  "book": "srd"
+}

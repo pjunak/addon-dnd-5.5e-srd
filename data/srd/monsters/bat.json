@@ -1,0 +1,39 @@
+{
+  "id": "bat",
+  "kind": "monster",
+  "name": "Bat",
+  "edition": "2024",
+  "cr": "0 (XP 10; PB +2)",
+  "crValue": 0,
+  "creatureType": "Beast",
+  "size": "Tiny",
+  "type": "Tiny Beast",
+  "alignment": "Unaligned",
+  "ac": 12,
+  "hp": "1 (1d4 − 1)",
+  "speed": "5 ft., Fly 30 ft.",
+  "speeds": {
+    "walk": 5,
+    "fly": 30
+  },
+  "stats": {
+    "STR": 2,
+    "DEX": 15,
+    "CON": 8,
+    "INT": 2,
+    "WIS": 12,
+    "CHA": 4
+  },
+  "traits": [
+    {
+      "name": "Senses",
+      "text": "Blindsight 60 ft.; Passive Perception 11"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    }
+  ],
+  "text": "",
+  "book": "srd"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "grimlock",
+  "kind": "monster",
+  "name": "Grimlock",
+  "edition": "2024",
+  "cr": "1/4 (XP 50; PB +2)",
+  "crValue": 0.25,
+  "creatureType": "Aberration",
+  "size": "Medium",
+  "type": "Medium Aberration",
+  "alignment": "Neutral Evil",
+  "ac": 11,
+  "hp": "11 (2d8 + 2)",
+  "speed": "30 ft., Climb 30 ft.",
+  "stats": {
+    "STR": 16,
+    "DEX": 12,
+    "CON": 12,
+    "INT": 9,
+    "WIS": 8,
+    "CHA": 6
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Athletics +5, Perception +3, Stealth +5"
+    },
+    {
+      "name": "Senses",
+      "text": "Blindsight 30 ft.; Passive Perception 13"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    }
+  ],
+  "text": "### Actions\n\n**Bone Cudgel.** Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Bludgeoning damage plus 2 (1d4) Psychic damage.",
+  "book": "srd"
+}

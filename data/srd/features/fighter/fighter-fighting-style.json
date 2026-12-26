@@ -1,0 +1,24 @@
+{
+  "id": "fighter-fighting-style",
+  "kind": "feature",
+  "name": "Fighting Style",
+  "edition": "2024",
+  "classId": "fighter",
+  "level": 1,
+  "localId": "fighting-style",
+  "excerpt": "Choose a Fighting Style feat; whenever you gain a Fighter level you can swap it for a different Fighting Style feat.",
+  "text": "You have honed your martial prowess and gain a Fighting Style feat of your choice (see \"Feats\"). Defense is recommended.\n\nWhenever you gain a Fighter level, you can replace the feat you chose with a different Fighting Style feat.",
+  "book": "srd",
+  "grants": {
+    "choices": [
+      {
+        "id": "fighter-fighting-style-feat",
+        "type": "feat",
+        "count": 1,
+        "category": "fightingStyle",
+        "changeOn": "classLevel",
+        "levelReplacements": 1
+      }
+    ]
+  }
+}

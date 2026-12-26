@@ -1,0 +1,13 @@
+{
+  "id": "warhorse",
+  "kind": "mount",
+  "name": "Warhorse",
+  "edition": "2024",
+  "category": "Mount",
+  "cost": "400 GP",
+  "tags": [
+    "mount"
+  ],
+  "text": "**Carrying Capacity:** 540 lb.\n**Speed:** 60 ft.",
+  "book": "srd"
+}

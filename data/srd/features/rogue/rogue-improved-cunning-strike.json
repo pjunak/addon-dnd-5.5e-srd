@@ -1,0 +1,12 @@
+{
+  "id": "rogue-improved-cunning-strike",
+  "kind": "feature",
+  "name": "Improved Cunning Strike",
+  "edition": "2024",
+  "classId": "rogue",
+  "level": 11,
+  "localId": "improved-cunning-strike",
+  "excerpt": "Use up to two Cunning Strike effects when you deal Sneak Attack damage, paying the die cost of each.",
+  "text": "You can use up to two Cunning Strike effects when you deal Sneak Attack damage, paying the die cost for each.",
+  "book": "srd"
+}

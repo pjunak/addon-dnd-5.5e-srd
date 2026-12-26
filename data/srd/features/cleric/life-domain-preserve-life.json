@@ -1,0 +1,13 @@
+{
+  "id": "life-domain-preserve-life",
+  "kind": "feature",
+  "name": "Preserve Life",
+  "edition": "2024",
+  "classId": "cleric",
+  "subclassId": "life-domain",
+  "level": 3,
+  "localId": "preserve-life",
+  "excerpt": "Magic action, spend a Channel Divinity use: divide Hit Points equal to 5 times your Cleric level among Bloodied creatures within 30 ft, healing none above half their Hit Point maximum.",
+  "text": "As a Magic action, you present your Holy Symbol and expend a use of your Channel Divinity to evoke healing energy that can restore a number of Hit Points equal to five times your Cleric level. Choose Bloodied creatures within 30 feet of yourself (which can include you), and divide those Hit Points among them. This feature can restore a creature to no more than half its Hit Point maximum.",
+  "book": "srd"
+}

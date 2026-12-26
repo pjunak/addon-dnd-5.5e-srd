@@ -1,0 +1,13 @@
+{
+  "id": "painters-supplies",
+  "kind": "tool",
+  "name": "Painter's Supplies",
+  "edition": "2024",
+  "cost": "10 GP",
+  "type": "Artisan's Tools",
+  "ability": "Wisdom",
+  "weight": "5 lb.",
+  "weightLb": 5,
+  "text": "**Utilize:** Paint a recognizable image of something you've seen (DC 10)\n\n**Craft:** Druidic Focus, Holy Symbol",
+  "book": "srd"
+}

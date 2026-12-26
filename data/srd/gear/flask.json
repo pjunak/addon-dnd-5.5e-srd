@@ -1,0 +1,11 @@
+{
+  "id": "flask",
+  "kind": "gear",
+  "name": "Flask",
+  "edition": "2024",
+  "cost": "2 CP",
+  "weight": "1 lb.",
+  "weightLb": 1,
+  "text": "A Flask holds up to 1 pint.",
+  "book": "srd"
+}

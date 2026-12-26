@@ -1,0 +1,10 @@
+{
+  "id": "parchment",
+  "kind": "gear",
+  "name": "Parchment",
+  "edition": "2024",
+  "cost": "1 SP",
+  "weightLb": 0,
+  "text": "One sheet of Parchment can hold about 250 handwritten words.",
+  "book": "srd"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "case-crossbow-bolt",
+  "kind": "gear",
+  "name": "Case, Crossbow Bolt",
+  "edition": "2024",
+  "cost": "1 GP",
+  "weight": "1 lb.",
+  "weightLb": 1,
+  "tags": [
+    "bow",
+    "crossbow"
+  ],
+  "text": "A Crossbow Bolt Case holds up to 20 Bolts.",
+  "book": "srd"
+}

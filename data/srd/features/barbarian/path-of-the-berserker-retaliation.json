@@ -1,0 +1,13 @@
+{
+  "id": "path-of-the-berserker-retaliation",
+  "kind": "feature",
+  "name": "Retaliation",
+  "edition": "2024",
+  "classId": "barbarian",
+  "subclassId": "path-of-the-berserker",
+  "level": 10,
+  "localId": "retaliation",
+  "excerpt": "Reaction: when a creature within 5 ft damages you, make one melee attack against it with a weapon or Unarmed Strike.",
+  "text": "When you take damage from a creature that is within 5 feet of you, you can take a Reaction to make one melee attack against that creature, using a weapon or an Unarmed Strike.",
+  "book": "srd"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "weavers-tools",
+  "kind": "tool",
+  "name": "Weaver’s Tools",
+  "edition": "2024",
+  "cost": "1 GP",
+  "type": "Artisan's Tools",
+  "ability": "Dexterity",
+  "weight": "5 lb.",
+  "weightLb": 5,
+  "text": "**Utilize:** Mend a tear in clothing (DC 10), or sew a Tiny design (DC 10)\n\n**Craft:** Padded Armor, Basket, Bedroll, Blanket, Fine Clothes, Net, Robe, Rope, Sack, String, Tent, Traveler's Clothes",
+  "book": "srd"
+}

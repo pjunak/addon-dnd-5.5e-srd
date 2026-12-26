@@ -1,0 +1,14 @@
+{
+  "id": "travelers-clothes",
+  "kind": "gear",
+  "name": "Traveler's Clothes",
+  "edition": "2024",
+  "cost": "2 GP",
+  "weight": "4 lb.",
+  "weightLb": 4,
+  "bodyPlacements": [
+    "body"
+  ],
+  "text": "Traveler's Clothes are resilient garments designed for travel in various environments.",
+  "book": "srd"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "history",
+  "kind": "skill",
+  "name": "History",
+  "ability": "INT",
+  "book": "srd"
+}

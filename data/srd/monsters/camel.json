@@ -1,0 +1,42 @@
+{
+  "id": "camel",
+  "kind": "monster",
+  "name": "Camel",
+  "edition": "2024",
+  "cr": "1/8 (XP 25; PB +2)",
+  "crValue": 0.125,
+  "creatureType": "Beast",
+  "size": "Large",
+  "type": "Large Beast",
+  "alignment": "Unaligned",
+  "ac": 10,
+  "hp": "17 (2d10 + 6)",
+  "speed": "50 ft.",
+  "speeds": {
+    "walk": 50
+  },
+  "stats": {
+    "STR": 15,
+    "DEX": 8,
+    "CON": 17,
+    "INT": 2,
+    "WIS": 11,
+    "CHA": 5
+  },
+  "traits": [
+    {
+      "name": "Saving Throws",
+      "text": "Con +5"
+    },
+    {
+      "name": "Senses",
+      "text": "Darkvision 60 ft.; Passive Perception 10"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    }
+  ],
+  "text": "### Actions\n\n**Bite.** Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Bludgeoning damage.",
+  "book": "srd"
+}

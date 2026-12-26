@@ -1,0 +1,12 @@
+{
+  "id": "cleric-greater-divine-intervention",
+  "kind": "feature",
+  "name": "Greater Divine Intervention",
+  "edition": "2024",
+  "classId": "cleric",
+  "level": 20,
+  "localId": "greater-divine-intervention",
+  "excerpt": "Divine Intervention can cast Wish, but then you cannot use it again until you finish 2d4 Long Rests.",
+  "text": "You can call on even more powerful divine intervention. When you use your Divine Intervention feature, you can choose Wish when you select a spell. If you do so, you can’t use Divine Intervention again until you finish 2d4 Long Rests.",
+  "book": "srd"
+}

@@ -1,0 +1,170 @@
+{
+  "id": "tiefling",
+  "kind": "species",
+  "name": "Tiefling",
+  "edition": "2024",
+  "size": "Medium or Small",
+  "speeds": {
+    "walk": 30
+  },
+  "senses": {
+    "darkvision": 60
+  },
+  "resistances": [],
+  "lineages": [
+    {
+      "id": "abyssal",
+      "name": "Abyssal",
+      "grants": {
+        "resistances": [
+          "poison"
+        ],
+        "castingAbility": {
+          "id": "abyssal-casting",
+          "choose": [
+            "INT",
+            "WIS",
+            "CHA"
+          ]
+        },
+        "spells": [
+          {
+            "level": 1,
+            "ids": [
+              "thaumaturgy"
+            ],
+            "alwaysPrepared": true
+          },
+          {
+            "level": 1,
+            "ids": [
+              "poison-spray"
+            ],
+            "alwaysPrepared": true
+          },
+          {
+            "level": 3,
+            "ids": [
+              "ray-of-sickness"
+            ],
+            "alwaysPrepared": true,
+            "free": "1/long"
+          },
+          {
+            "level": 5,
+            "ids": [
+              "hold-person"
+            ],
+            "alwaysPrepared": true,
+            "free": "1/long"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chthonic",
+      "name": "Chthonic",
+      "grants": {
+        "resistances": [
+          "necrotic"
+        ],
+        "castingAbility": {
+          "id": "chthonic-casting",
+          "choose": [
+            "INT",
+            "WIS",
+            "CHA"
+          ]
+        },
+        "spells": [
+          {
+            "level": 1,
+            "ids": [
+              "thaumaturgy"
+            ],
+            "alwaysPrepared": true
+          },
+          {
+            "level": 1,
+            "ids": [
+              "chill-touch"
+            ],
+            "alwaysPrepared": true
+          },
+          {
+            "level": 3,
+            "ids": [
+              "false-life"
+            ],
+            "alwaysPrepared": true,
+            "free": "1/long"
+          },
+          {
+            "level": 5,
+            "ids": [
+              "ray-of-enfeeblement"
+            ],
+            "alwaysPrepared": true,
+            "free": "1/long"
+          }
+        ]
+      }
+    },
+    {
+      "id": "infernal",
+      "name": "Infernal",
+      "grants": {
+        "resistances": [
+          "fire"
+        ],
+        "castingAbility": {
+          "id": "infernal-casting",
+          "choose": [
+            "INT",
+            "WIS",
+            "CHA"
+          ]
+        },
+        "spells": [
+          {
+            "level": 1,
+            "ids": [
+              "thaumaturgy"
+            ],
+            "alwaysPrepared": true
+          },
+          {
+            "level": 1,
+            "ids": [
+              "fire-bolt"
+            ],
+            "alwaysPrepared": true
+          },
+          {
+            "level": 3,
+            "ids": [
+              "hellish-rebuke"
+            ],
+            "alwaysPrepared": true,
+            "free": "1/long"
+          },
+          {
+            "level": 5,
+            "ids": [
+              "darkness"
+            ],
+            "alwaysPrepared": true,
+            "free": "1/long"
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [],
+  "text": "**Darkvision.** You have Darkvision with a range of 60 feet.\n\n**Fiendish Legacy.** You are the recipient of a legacy that grants you supernatural abilities. Choose a legacy from the Fiendish Legacies table. You gain the level 1 benefit of the chosen legacy.\n\nWhen you reach character levels 3 and 5, you learn a higher-level spell, as shown on the table. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level.\n\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the legacy).\n\n**Otherworldly Presence.** You know the Thaumaturgy cantrip. When you cast it with this trait, the spell uses the same spellcasting ability you use for your Fiendish Legacy trait.\n\n##### Fiendish Legacies\n\n| Legacy | Level 1 | Level 3 | Level 5 |\n| --- | --- | --- | --- |\n| Abyssal | You have Resistance to Poison damage. You also know the Poison Spray cantrip. | Ray of Sickness | Hold Person |\n| Chthonic | You have Resistance to Necrotic damage. You also know the Chill Touch cantrip. | False Life | Ray of Enfeeblement |\n| Infernal | You have Resistance to Fire damage. You also know the Fire Bolt cantrip. | Hellish Rebuke | Darkness |",
+  "book": "srd",
+  "sizeOptions": [
+    "Medium",
+    "Small"
+  ]
+}

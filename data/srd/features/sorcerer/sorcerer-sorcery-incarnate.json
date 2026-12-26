@@ -1,0 +1,12 @@
+{
+  "id": "sorcerer-sorcery-incarnate",
+  "kind": "feature",
+  "name": "Sorcery Incarnate",
+  "edition": "2024",
+  "classId": "sorcerer",
+  "level": 7,
+  "localId": "sorcery-incarnate",
+  "excerpt": "With no Innate Sorcery uses left, activate it by spending 2 Sorcery Points with the Bonus Action. While it is active, use up to two Metamagic options on each spell.",
+  "text": "If you have no uses of Innate Sorcery left, you can use it if you spend 2 Sorcery Points when you take the Bonus Action to activate it.\n\nIn addition, while your Innate Sorcery feature is active, you can use up to two of your Metamagic options on each spell you cast.",
+  "book": "srd"
+}

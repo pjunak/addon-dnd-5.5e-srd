@@ -1,0 +1,42 @@
+{
+  "id": "jackal",
+  "kind": "monster",
+  "name": "Jackal",
+  "edition": "2024",
+  "cr": "0 (XP 10; PB +2)",
+  "crValue": 0,
+  "creatureType": "Beast",
+  "size": "Small",
+  "type": "Small Beast",
+  "alignment": "Unaligned",
+  "ac": 12,
+  "hp": "3 (1d6)",
+  "speed": "40 ft.",
+  "speeds": {
+    "walk": 40
+  },
+  "stats": {
+    "STR": 8,
+    "DEX": 15,
+    "CON": 11,
+    "INT": 3,
+    "WIS": 12,
+    "CHA": 6
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Perception +5, Stealth +4"
+    },
+    {
+      "name": "Senses",
+      "text": "Darkvision 90 ft.; Passive Perception 15"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    }
+  ],
+  "text": "",
+  "book": "srd"
+}

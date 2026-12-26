@@ -1,0 +1,12 @@
+{
+  "id": "barbarian-unarmored-defense",
+  "kind": "feature",
+  "name": "Unarmored Defense",
+  "edition": "2024",
+  "classId": "barbarian",
+  "level": 1,
+  "localId": "unarmored-defense",
+  "excerpt": "Without armor, base AC is 10 plus your Dexterity and Constitution modifiers. A Shield is allowed.",
+  "text": "While you aren't wearing any armor, your base Armor Class equals 10 plus your Dexterity and Constitution modifiers. You can use a Shield and still gain this benefit.",
+  "book": "srd"
+}

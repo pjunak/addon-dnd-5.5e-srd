@@ -1,0 +1,13 @@
+{
+  "id": "horse-draft",
+  "kind": "mount",
+  "name": "Horse, Draft",
+  "edition": "2024",
+  "category": "Mount",
+  "cost": "50 GP",
+  "tags": [
+    "mount"
+  ],
+  "text": "**Carrying Capacity:** 540 lb.\n**Speed:** 40 ft.",
+  "book": "srd"
+}

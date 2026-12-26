@@ -1,0 +1,27 @@
+{
+  "id": "blowgun",
+  "kind": "weapon",
+  "name": "Blowgun",
+  "edition": "2024",
+  "category": "martial",
+  "range": "ranged",
+  "damage": "1",
+  "damageType": "piercing",
+  "properties": [
+    "ammunition",
+    "loading"
+  ],
+  "versatileDamage": null,
+  "thrownRange": null,
+  "rangeNormalLong": {
+    "normal": 25,
+    "long": 100
+  },
+  "mastery": "Vex",
+  "weight": "1 lb.",
+  "weightLb": 1,
+  "cost": "10 GP",
+  "text": "",
+  "book": "srd",
+  "ammunitionType": "Needle"
+}

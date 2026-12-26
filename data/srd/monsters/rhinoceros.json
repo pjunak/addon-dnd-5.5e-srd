@@ -1,0 +1,29 @@
+{
+  "id": "rhinoceros",
+  "kind": "monster",
+  "name": "Rhinoceros",
+  "edition": "2025",
+  "book": "srd",
+  "size": "Large",
+  "type": "Large beast",
+  "creatureType": "Beast",
+  "alignment": "Unaligned",
+  "ac": 13,
+  "hp": "45 (6d10 + 12)",
+  "speed": "40 ft.",
+  "speeds": {
+    "walk": 40
+  },
+  "stats": {
+    "STR": 21,
+    "DEX": 8,
+    "CON": 15,
+    "INT": 2,
+    "WIS": 12,
+    "CHA": 6
+  },
+  "cr": "2",
+  "crValue": 2,
+  "passivePerception": 11,
+  "text": "## Actions\n\n### Gore\n\nMelee Attack Roll: +7, reach 5 ft. Hit: 14 (2d8 + 5) Piercing damage. If target is a Large or smaller creature and the rhinoceros moved 20+ feet straight toward it immediately before the hit, the target takes an extra 9 (2d8) Piercing damage and has the Prone condition."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "epic-boon",
+  "kind": "feature",
+  "name": "Epic Boon",
+  "edition": "2024",
+  "classId": null,
+  "level": null,
+  "localId": "epic-boon",
+  "shared": true,
+  "excerpt": "Gain a feat of this type or another feat you qualify for. Classes grant this at level 19.",
+  "text": "You gain an Epic Boon feat or another feat of your choice for which you qualify. Classes grant this feature at level 19.",
+  "book": "srd"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "thief-fast-hands",
+  "kind": "feature",
+  "name": "Fast Hands",
+  "edition": "2024",
+  "classId": "rogue",
+  "subclassId": "thief",
+  "level": 3,
+  "localId": "fast-hands",
+  "excerpt": "Cunning Action's Bonus Action can also be Use an Object, a Dexterity (Sleight of Hand) check, or Thieves' Tools to disarm a trap or open a lock. Bonus Action to take the Magic action to activate a Magic Item.",
+  "text": "As a Bonus Action, you can do one of the following.\n\n**Sleight of Hand.** Make a Dexterity (Sleight of Hand) check to pick a lock or disarm a trap with Thieves' Tools or to pick a pocket.\n\n**Use an Object.** Take the Utilize action, or take the Magic action to use a magic item that requires that action.",
+  "book": "srd"
+}

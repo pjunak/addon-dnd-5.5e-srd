@@ -1,0 +1,18 @@
+{
+  "id": "robe",
+  "kind": "gear",
+  "name": "Robe",
+  "edition": "2024",
+  "cost": "1 GP",
+  "weight": "4 lb.",
+  "weightLb": 4,
+  "tags": [
+    "clothing",
+    "body"
+  ],
+  "bodyPlacements": [
+    "body"
+  ],
+  "text": "A Robe has vocational or ceremonial significance. Some events and locations admit only people wearing a Robe bearing certain colors or symbols.",
+  "book": "srd"
+}

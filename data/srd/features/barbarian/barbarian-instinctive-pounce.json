@@ -1,0 +1,12 @@
+{
+  "id": "barbarian-instinctive-pounce",
+  "kind": "feature",
+  "name": "Instinctive Pounce",
+  "edition": "2024",
+  "classId": "barbarian",
+  "level": 7,
+  "localId": "instinctive-pounce",
+  "excerpt": "When you enter your Rage with the Bonus Action, you can also move up to half your Speed.",
+  "text": "As part of the Bonus Action you take to enter your Rage, you can move up to half your Speed.",
+  "book": "srd"
+}

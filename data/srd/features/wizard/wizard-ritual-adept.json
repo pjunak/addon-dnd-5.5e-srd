@@ -1,0 +1,12 @@
+{
+  "id": "wizard-ritual-adept",
+  "kind": "feature",
+  "name": "Ritual Adept",
+  "edition": "2024",
+  "classId": "wizard",
+  "level": 1,
+  "localId": "ritual-adept",
+  "excerpt": "Cast any spellbook spell with the Ritual tag as a Ritual without preparing it, but you must read from the book.",
+  "text": "You can cast any spell as a Ritual if that spell has the Ritual tag and the spell is in your spellbook. You needn’t have the spell prepared, but you must read from the book to cast a spell in this way.",
+  "book": "srd"
+}

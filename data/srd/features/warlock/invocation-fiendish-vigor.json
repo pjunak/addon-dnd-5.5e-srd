@@ -1,0 +1,32 @@
+{
+  "id": "invocation-fiendish-vigor",
+  "kind": "feature",
+  "name": "Fiendish Vigor",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 2,
+  "localId": "fiendish-vigor",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 2+ Warlock",
+    "level": 2
+  },
+  "grants": {
+    "castingAbility": {
+      "fixed": "CHA"
+    },
+    "spells": [
+      {
+        "ids": [
+          "false-life"
+        ],
+        "classId": "warlock",
+        "alwaysPrepared": true,
+        "atWill": true
+      }
+    ]
+  },
+  "excerpt": "Cast False Life on yourself without expending a spell slot; its Temporary Hit Points die is not rolled, you automatically get the highest number.",
+  "text": "You can cast False Life on yourself without expending a spell slot. When you cast the spell with this feature, you don’t roll the die for the Temporary Hit Points; you automatically get the highest number on the die.",
+  "book": "srd"
+}

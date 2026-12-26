@@ -1,0 +1,57 @@
+{
+  "id": "evoker-evocation-savant",
+  "kind": "feature",
+  "name": "Evocation Savant",
+  "edition": "2024",
+  "classId": "wizard",
+  "subclassId": "evoker",
+  "level": 3,
+  "localId": "evocation-savant",
+  "grants": {
+    "spellbookBonus": [
+      {
+        "level": 3,
+        "count": 2,
+        "school": "Evocation"
+      },
+      {
+        "level": 5,
+        "count": 3,
+        "school": "Evocation"
+      },
+      {
+        "level": 7,
+        "count": 4,
+        "school": "Evocation"
+      },
+      {
+        "level": 9,
+        "count": 5,
+        "school": "Evocation"
+      },
+      {
+        "level": 11,
+        "count": 6,
+        "school": "Evocation"
+      },
+      {
+        "level": 13,
+        "count": 7,
+        "school": "Evocation"
+      },
+      {
+        "level": 15,
+        "count": 8,
+        "school": "Evocation"
+      },
+      {
+        "level": 17,
+        "count": 9,
+        "school": "Evocation"
+      }
+    ]
+  },
+  "excerpt": "Add two Evocation Wizard spells (level 2 or lower) to your spellbook for free, then one more free each time you gain a new spell slot level.",
+  "text": "Choose two Wizard spells from the Evocation school, each of which must be no higher than level 2, and add them to your spellbook for free.\n\nIn addition, whenever you gain access to a new level of spell slots in this class, you can add one Wizard spell from the Evocation school to your spellbook for free. The chosen spell must be of a level for which you have spell slots.",
+  "book": "srd"
+}

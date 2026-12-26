@@ -1,0 +1,21 @@
+{
+  "id": "ring-mail",
+  "kind": "armor",
+  "name": "Ring Mail",
+  "edition": "2024",
+  "armorType": "heavy",
+  "baseAC": 14,
+  "dexCap": 0,
+  "acBonus": 0,
+  "strReq": 0,
+  "stealthDisadvantage": true,
+  "weight": "40 lb.",
+  "weightLb": 40,
+  "cost": "30 GP",
+  "_acSource": 14,
+  "text": "Takes 10 minutes to don and 5 minutes to doff.",
+  "book": "srd",
+  "bodyPlacements": [
+    "body"
+  ]
+}

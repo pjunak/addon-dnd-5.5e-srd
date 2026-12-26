@@ -1,0 +1,13 @@
+{
+  "id": "elephant",
+  "kind": "mount",
+  "name": "Elephant",
+  "edition": "2024",
+  "category": "Mount",
+  "cost": "200 GP",
+  "tags": [
+    "mount"
+  ],
+  "text": "**Carrying Capacity:** 1,320 lb.\n**Speed:** 40 ft.",
+  "book": "srd"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "human",
+  "kind": "species",
+  "name": "Human",
+  "edition": "2024",
+  "size": "Medium or Small",
+  "speeds": {
+    "walk": 30
+  },
+  "senses": {},
+  "resistances": [],
+  "lineages": [],
+  "traits": [
+    {
+      "name": "Skillful",
+      "text": "You gain proficiency in one skill of your choice."
+    },
+    {
+      "name": "Versatile",
+      "text": "You gain an Origin feat of your choice (see \"Feats\"). Skilled is recommended."
+    },
+    {
+      "name": "Resourceful",
+      "text": "You gain Heroic Inspiration whenever you finish a Long Rest."
+    }
+  ],
+  "text": "**Resourceful.** You gain Heroic Inspiration whenever you finish a Long Rest.\n\n**Skillful.** You gain proficiency in one skill of your choice.\n\n**Versatile.** You gain an Origin feat of your choice (see \"Feats\"). Skilled is recommended.",
+  "book": "srd",
+  "grants": {
+    "choices": [
+      {
+        "id": "skillful",
+        "type": "skillProficiency",
+        "count": 1
+      },
+      {
+        "id": "versatile",
+        "type": "feat",
+        "count": 1,
+        "category": "origin"
+      }
+    ]
+  },
+  "sizeOptions": [
+    "Medium",
+    "Small"
+  ]
+}

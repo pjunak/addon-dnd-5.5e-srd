@@ -1,0 +1,22 @@
+{
+  "id": "acolyte",
+  "kind": "background",
+  "name": "Acolyte",
+  "edition": "2024",
+  "abilityScores": [
+    "INT",
+    "WIS",
+    "CHA"
+  ],
+  "originFeat": "magic-initiate",
+  "skillProficiencies": [
+    "insight",
+    "religion"
+  ],
+  "toolProficiency": "calligraphers-supplies",
+  "text": "**Equipment:** Choose A or B: (A) Calligrapher’s Supplies, Book (prayers), Holy Symbol, Parchment (10 sheets), Robe, 8 GP; or (B) 50 GP",
+  "book": "srd",
+  "originFeatChoices": {
+    "spell-list": "cleric"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "mirror",
+  "kind": "gear",
+  "name": "Mirror",
+  "edition": "2024",
+  "cost": "5 GP",
+  "weight": "1/2 lb.",
+  "weightLb": 0.5,
+  "text": "A handheld steel Mirror is useful for personal cosmetics but also for peeking around corners and reflecting light as a signal.",
+  "book": "srd"
+}

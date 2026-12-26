@@ -1,0 +1,22 @@
+{
+  "id": "paladin-weapon-mastery",
+  "kind": "feature",
+  "name": "Weapon Mastery",
+  "edition": "2024",
+  "classId": "paladin",
+  "level": 1,
+  "localId": "weapon-mastery",
+  "grants": {
+    "choices": [
+      {
+        "id": "paladin-weapon-mastery-weapons",
+        "type": "weaponMastery",
+        "count": 2,
+        "changeOn": "longRest"
+      }
+    ]
+  },
+  "excerpt": "Use the mastery properties of two chosen kinds of Simple or Martial weapons; change one choice after each Long Rest.",
+  "text": "Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Longswords and Javelins.\n\nWhenever you finish a Long Rest, you can change the kinds of weapons you chose. For example, you could switch to using the mastery properties of Halberds and Flails.",
+  "book": "srd"
+}

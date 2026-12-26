@@ -1,0 +1,13 @@
+{
+  "id": "phb-variantrule-friendly-attitude",
+  "kind": "rule",
+  "name": "Friendly [Attitude]",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "A Friendly creature views you favorably. You have advantage on an ability check to influence a Friendly creature."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "signal-whistle",
+  "kind": "gear",
+  "name": "Signal Whistle",
+  "edition": "2024",
+  "cost": "5 CP",
+  "weightLb": 0,
+  "text": "When blown as a Utilize action, a Signal Whistle produces a sound that can be heard up to 600 feet away.",
+  "book": "srd"
+}

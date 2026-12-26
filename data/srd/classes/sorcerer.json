@@ -1,0 +1,240 @@
+{
+  "id": "sorcerer",
+  "kind": "class",
+  "name": "Sorcerer",
+  "edition": "2024",
+  "hitDie": "d6",
+  "primaryAbility": [
+    "CHA"
+  ],
+  "savingThrows": [
+    "CON",
+    "CHA"
+  ],
+  "startingProficiencies": {
+    "armor": [],
+    "weapons": [
+      "simple"
+    ],
+    "tools": [],
+    "skills": {
+      "choose": 2,
+      "from": [
+        "arcana",
+        "deception",
+        "insight",
+        "intimidation",
+        "persuasion",
+        "religion"
+      ]
+    }
+  },
+  "multiclassProficiencies": {
+    "armor": [],
+    "weapons": [],
+    "tools": []
+  },
+  "weaponMastery": {
+    "count": 0
+  },
+  "subclassLevel": 3,
+  "spellcasting": {
+    "levelReplacements": 1,
+    "ability": "CHA",
+    "type": "full",
+    "prepares": "list",
+    "prepared": false,
+    "ritual": false,
+    "startLevel": 1
+  },
+  "acFormulas": [],
+  "classResources": [
+    {
+      "key": "sorcery-points",
+      "name": "Sorcery Points",
+      "recharge": [
+        {
+          "on": "long",
+          "amount": "full"
+        }
+      ],
+      "minLevel": 2,
+      "perLevel": 1
+    }
+  ],
+  "progression": [
+    {
+      "level": 1,
+      "features": [
+        "Spellcasting",
+        "Innate Sorcery"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 2
+    },
+    {
+      "level": 2,
+      "features": [
+        "Font of Magic",
+        "Metamagic"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 4
+    },
+    {
+      "level": 3,
+      "features": [
+        "Sorcerer Subclass"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 6
+    },
+    {
+      "level": 4,
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 7
+    },
+    {
+      "level": 5,
+      "features": [
+        "Sorcerous Restoration"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 9
+    },
+    {
+      "level": 6,
+      "features": [
+        "Subclass Feature"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 10
+    },
+    {
+      "level": 7,
+      "features": [
+        "Sorcery Incarnate"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 11
+    },
+    {
+      "level": 8,
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 12
+    },
+    {
+      "level": 9,
+      "features": [],
+      "cantripsKnown": 5,
+      "preparedSpells": 14
+    },
+    {
+      "level": 10,
+      "features": [
+        "Metamagic"
+      ],
+      "cantripsKnown": 6,
+      "preparedSpells": 15
+    },
+    {
+      "level": 11,
+      "features": [],
+      "cantripsKnown": 6,
+      "preparedSpells": 16
+    },
+    {
+      "level": 12,
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 6,
+      "preparedSpells": 16
+    },
+    {
+      "level": 13,
+      "features": [],
+      "cantripsKnown": 6,
+      "preparedSpells": 17
+    },
+    {
+      "level": 14,
+      "features": [
+        "Subclass Feature"
+      ],
+      "cantripsKnown": 6,
+      "preparedSpells": 17
+    },
+    {
+      "level": 15,
+      "features": [],
+      "cantripsKnown": 6,
+      "preparedSpells": 18
+    },
+    {
+      "level": 16,
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 6,
+      "preparedSpells": 18
+    },
+    {
+      "level": 17,
+      "features": [
+        "Metamagic"
+      ],
+      "cantripsKnown": 6,
+      "preparedSpells": 19
+    },
+    {
+      "level": 18,
+      "features": [
+        "Subclass Feature"
+      ],
+      "cantripsKnown": 6,
+      "preparedSpells": 20
+    },
+    {
+      "level": 19,
+      "features": [
+        "Epic Boon"
+      ],
+      "cantripsKnown": 6,
+      "preparedSpells": 21
+    },
+    {
+      "level": 20,
+      "features": [
+        "Arcane Apotheosis"
+      ],
+      "cantripsKnown": 6,
+      "preparedSpells": 22
+    }
+  ],
+  "multiclassRequirements": {
+    "CHA": 13
+  },
+  "management": [
+    {
+      "id": "known_spells",
+      "label": "Known Spells",
+      "type": "spell_known",
+      "source": "class_spell_list",
+      "max_table": "known_spells_table",
+      "swap_count": 1,
+      "changeable_on": "level_up"
+    }
+  ],
+  "grants": {
+    "choices": []
+  },
+  "text": "## Core Sorcerer Traits\n\n| Trait | Details |\n| --- | --- |\n| Primary Ability | Charisma |\n| Hit Point Die | D6 per Sorcerer level |\n| Saving Throw Proficiencies | Constitution and Charisma |\n| Skill Proficiencies | Choose 2: Arcana, Deception, Insight, Intimidation, Persuasion, or Religion |\n| Weapon Proficiencies | Simple weapons |\n| Armor Training | None |\n| Starting Equipment | Choose A or B: (A) Spear, 2 Daggers, Arcane Focus (crystal), Dungeoneer's Pack, and 28 GP; or (B) 50 GP |\n\n## Becoming a Sorcerer\n\n### As a Level 1 Character\n\n- Gain all the traits in the Core Sorcerer Traits table.\n- Gain the Sorcerer's level 1 features, which are listed in the Sorcerer Features table.\n\n### As a Multiclass Character\n\n- Gain the Hit Point Die from the Core Sorcerer Traits table.\n- Gain the Sorcerer's level 1 features, which are listed in the Sorcerer Features table. See the multiclassing rules in \"Character Creation\" to determine your available spell slots.\n\n## Sorcerer Class Features\n\nAs a Sorcerer, you gain the following class features when you reach the specified Sorcerer levels. These features are listed in the Sorcerer Features table.\n\n### Sorcerer Features\n\n| Level | Proficiency Bonus | Class Features | Sorcery Points | Cantrips | Prepared Spells | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 | +2 | Spellcasting, Innate Sorcery | — | 4 | 2 | 2 | — | — | — | — | — | — | — | — |\n| 2 | +2 | Font of Magic, Metamagic | 2 | 4 | 4 | 3 | — | — | — | — | — | — | — | — |\n| 3 | +2 | Sorcerer Subclass | 3 | 4 | 6 | 4 | 2 | — | — | — | — | — | — | — |\n| 4 | +2 | Ability Score Improvement | 4 | 5 | 7 | 4 | 3 | — | — | — | — | — | — | — |\n| 5 | +3 | Sorcerous Restoration | 5 | 5 | 9 | 4 | 3 | 2 | — | — | — | — | — | — |\n| 6 | +3 | Subclass feature | 6 | 5 | 10 | 4 | 3 | 3 | — | — | — | — | — | — |\n| 7 | +3 | Sorcery Incarnate | 7 | 5 | 11 | 4 | 3 | 3 | 1 | — | — | — | — | — |\n| 8 | +3 | Ability Score Improvement | 8 | 5 | 12 | 4 | 3 | 3 | 2 | — | — | — | — | — |\n| 9 | +4 | — | 9 | 5 | 14 | 4 | 3 | 3 | 3 | 1 | — | — | — | — |\n| 10 | +4 | Metamagic | 10 | 6 | 15 | 4 | 3 | 3 | 3 | 2 | — | — | — | — |\n| 11 | +4 | — | 11 | 6 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 12 | +4 | Ability Score Improvement | 12 | 6 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 13 | +5 | — | 13 | 6 | 17 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 14 | +5 | Subclass feature | 14 | 6 | 17 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 15 | +5 | — | 15 | 6 | 18 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 16 | +5 | Ability Score Improvement | 16 | 6 | 18 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 17 | +6 | Metamagic | 17 | 6 | 19 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |\n| 18 | +6 | Subclass feature | 18 | 6 | 20 | 4 | 3 | 3 | 3 | 3 | 1 | 1 | 1 | 1 |\n| 19 | +6 | Epic Boon | 19 | 6 | 21 | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |\n| 20 | +6 | Arcane Apotheosis | 20 | 6 | 22 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |",
+  "book": "srd"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bracers-of-archery",
+  "kind": "magic-item",
+  "name": "Bracers of Archery",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Uncommon",
+  "attunement": true,
+  "tags": [
+    "clothing",
+    "arms",
+    "wondrous-item"
+  ],
+  "text": "While wearing these bracers, you have proficiency with the [[Longbow|weapon]] and [[Shortbow|weapon]], and you gain a +2 bonus to damage rolls made with such weapons.",
+  "book": "srd",
+  "bodyPlacements": [
+    "wrists"
+  ]
+}

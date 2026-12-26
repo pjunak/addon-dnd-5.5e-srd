@@ -1,0 +1,36 @@
+{
+  "id": "path-of-the-berserker",
+  "kind": "subclass",
+  "name": "Path of the Berserker",
+  "classId": "barbarian",
+  "subclassLevel": 3,
+  "spells": [],
+  "spellcasting": null,
+  "features": [
+    {
+      "level": 3,
+      "id": "frenzy",
+      "name": "Frenzy"
+    },
+    {
+      "level": 6,
+      "id": "mindless-rage",
+      "name": "Mindless Rage"
+    },
+    {
+      "level": 10,
+      "id": "retaliation",
+      "name": "Retaliation"
+    },
+    {
+      "level": 14,
+      "id": "intimidating-presence",
+      "name": "Intimidating Presence"
+    }
+  ],
+  "grants": {},
+  "excerpt": "Extra damage on the first target hit each turn when you Reckless Attack while raging, immunity to Charmed and Frightened, reaction counterattacks and a terrifying shout.",
+  "lore": "*Channel Rage into Violent Fury*\n\nBarbarians who walk the Path of the Berserker direct their Rage primarily toward violence. Their path is one of untrammeled fury, and they thrill in the chaos of battle as they allow their Rage to seize and empower them.",
+  "text": "",
+  "book": "srd"
+}

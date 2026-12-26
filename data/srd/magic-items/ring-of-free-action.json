@@ -1,0 +1,17 @@
+{
+  "id": "ring-of-free-action",
+  "kind": "magic-item",
+  "name": "Ring of Free Action",
+  "edition": "2024",
+  "itemType": "Ring",
+  "rarity": "Rare",
+  "attunement": true,
+  "tags": [
+    "ring"
+  ],
+  "text": "While you wear this ring, Difficult Terrain doesn’t cost you extra movement. In addition, magic can neither reduce any of your Speeds nor cause you to have the Paralyzed or Restrained condition.",
+  "book": "srd",
+  "bodyPlacements": [
+    "other"
+  ]
+}

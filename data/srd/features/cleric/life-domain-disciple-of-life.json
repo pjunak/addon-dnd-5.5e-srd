@@ -1,0 +1,13 @@
+{
+  "id": "life-domain-disciple-of-life",
+  "kind": "feature",
+  "name": "Disciple of Life",
+  "edition": "2024",
+  "classId": "cleric",
+  "subclassId": "life-domain",
+  "level": 3,
+  "localId": "disciple-of-life",
+  "excerpt": "Healing spells cast with a spell slot restore extra Hit Points on the turn you cast them: 2 plus the slot's level.",
+  "text": "When you cast a spell with a spell slot that restores Hit Points to a creature, that creature regains additional Hit Points on the turn you cast the spell. The additional Hit Points equal 2 plus the spell slot's level.",
+  "book": "srd"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "gargoyle",
+  "kind": "monster",
+  "name": "Gargoyle",
+  "edition": "2024",
+  "cr": "2 (XP 450; PB +2)",
+  "crValue": 2,
+  "creatureType": "Elemental",
+  "size": "Medium",
+  "type": "Medium Elemental",
+  "alignment": "Chaotic Evil",
+  "ac": 15,
+  "hp": "67 (9d8 + 27)",
+  "speed": "30 ft., Fly 60 ft.",
+  "stats": {
+    "STR": 15,
+    "DEX": 11,
+    "CON": 16,
+    "INT": 6,
+    "WIS": 11,
+    "CHA": 7
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Stealth +4"
+    },
+    {
+      "name": "Immunities",
+      "text": "Poison; Exhaustion, Petrified, Poisoned"
+    },
+    {
+      "name": "Senses",
+      "text": "Darkvision 60 ft.; Passive Perception 10"
+    },
+    {
+      "name": "Languages",
+      "text": "Primordial (Terran)"
+    },
+    {
+      "name": "Flyby",
+      "text": "The gargoyle doesn’t provoke an Opportunity Attack when it flies out of an enemy’s reach."
+    }
+  ],
+  "text": "### Actions\n\n**Claw.** Melee Attack Roll: +4, reach 5 ft. Hit: 7 (2d4 + 2) Slashing damage.",
+  "book": "srd"
+}

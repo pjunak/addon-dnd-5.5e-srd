@@ -1,0 +1,18 @@
+{
+  "id": "invocation-agonizing-blast",
+  "kind": "feature",
+  "name": "Agonizing Blast",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 2,
+  "localId": "agonizing-blast",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 2+ Warlock, a Warlock Cantrip That Deals Damage",
+    "level": 2
+  },
+  "repeatable": true,
+  "excerpt": "Add your Cha modifier to damage rolls of one chosen damaging Warlock cantrip. Repeatable, choosing a different cantrip each time.",
+  "text": "Choose one of your known Warlock cantrips that deals damage. You can add your Charisma modifier to that spell’s damage rolls.\n\nRepeatable. You can gain this invocation more than once. Each time you do so, choose a different eligible cantrip.",
+  "book": "srd"
+}

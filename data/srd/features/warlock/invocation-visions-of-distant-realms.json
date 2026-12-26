@@ -1,0 +1,32 @@
+{
+  "id": "invocation-visions-of-distant-realms",
+  "kind": "feature",
+  "name": "Visions of Distant Realms",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 9,
+  "localId": "visions-of-distant-realms",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 9+ Warlock",
+    "level": 9
+  },
+  "grants": {
+    "castingAbility": {
+      "fixed": "CHA"
+    },
+    "spells": [
+      {
+        "ids": [
+          "arcane-eye"
+        ],
+        "classId": "warlock",
+        "alwaysPrepared": true,
+        "atWill": true
+      }
+    ]
+  },
+  "excerpt": "Cast Arcane Eye without expending a spell slot.",
+  "text": "You can cast Arcane Eye without expending a spell slot.",
+  "book": "srd"
+}

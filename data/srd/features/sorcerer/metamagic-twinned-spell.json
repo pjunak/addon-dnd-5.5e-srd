@@ -1,0 +1,16 @@
+{
+  "id": "metamagic-twinned-spell",
+  "kind": "feature",
+  "name": "Twinned Spell",
+  "edition": "2024",
+  "classId": "sorcerer",
+  "level": 2,
+  "localId": "twinned-spell",
+  "category": "metamagic",
+  "prerequisite": {
+    "cost": "1 Sorcery Point"
+  },
+  "excerpt": "1 Sorcery Point: for a spell that a higher-level slot lets target an additional creature, increase its effective level by 1.",
+  "text": "When you cast a spell, such as Charm Person, that can be cast with a higher-level spell slot to target an additional creature, you can spend 1 Sorcery Point to increase the spell’s effective level by 1.",
+  "book": "srd"
+}

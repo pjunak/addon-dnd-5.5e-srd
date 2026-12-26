@@ -1,0 +1,17 @@
+{
+  "id": "ring-of-three-wishes",
+  "kind": "magic-item",
+  "name": "Ring of Three Wishes",
+  "edition": "2024",
+  "itemType": "Ring",
+  "rarity": "Legendary",
+  "attunement": false,
+  "tags": [
+    "ring"
+  ],
+  "text": "While wearing this ring, you can expend 1 of its 3 charges to cast [[Wish|spell]] from it. The ring becomes nonmagical when you use the last charge.",
+  "book": "srd",
+  "bodyPlacements": [
+    "other"
+  ]
+}

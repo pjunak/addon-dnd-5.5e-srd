@@ -1,0 +1,13 @@
+{
+  "id": "jewelers-tools",
+  "kind": "tool",
+  "name": "Jeweler's Tools",
+  "edition": "2024",
+  "cost": "25 GP",
+  "type": "Artisan's Tools",
+  "ability": "Intelligence",
+  "weight": "2 lb.",
+  "weightLb": 2,
+  "text": "**Utilize:** Discern a gem's value (DC 15)\n\n**Craft:** Arcane Focus, Holy Symbol",
+  "book": "srd"
+}

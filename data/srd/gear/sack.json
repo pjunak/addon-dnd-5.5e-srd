@@ -1,0 +1,14 @@
+{
+  "id": "sack",
+  "kind": "gear",
+  "name": "Sack",
+  "edition": "2024",
+  "cost": "1 CP",
+  "weight": "1/2 lb.",
+  "weightLb": 0.5,
+  "container": {
+    "capacityLb": 30
+  },
+  "text": "A Sack holds up to 30 pounds within 1 cubic foot.",
+  "book": "srd"
+}

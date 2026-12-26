@@ -1,0 +1,23 @@
+{
+  "id": "scimitar",
+  "kind": "weapon",
+  "name": "Scimitar",
+  "edition": "2024",
+  "category": "martial",
+  "range": "melee",
+  "damage": "1d6",
+  "damageType": "slashing",
+  "properties": [
+    "finesse",
+    "light"
+  ],
+  "versatileDamage": null,
+  "thrownRange": null,
+  "rangeNormalLong": null,
+  "mastery": "Nick",
+  "weight": "3 lb.",
+  "weightLb": 3,
+  "cost": "25 GP",
+  "text": "",
+  "book": "srd"
+}

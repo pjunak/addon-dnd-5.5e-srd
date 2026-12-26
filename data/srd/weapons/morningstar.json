@@ -1,0 +1,20 @@
+{
+  "id": "morningstar",
+  "kind": "weapon",
+  "name": "Morningstar",
+  "edition": "2024",
+  "category": "martial",
+  "range": "melee",
+  "damage": "1d8",
+  "damageType": "piercing",
+  "properties": [],
+  "versatileDamage": null,
+  "thrownRange": null,
+  "rangeNormalLong": null,
+  "mastery": "Sap",
+  "weight": "4 lb.",
+  "weightLb": 4,
+  "cost": "15 GP",
+  "text": "",
+  "book": "srd"
+}

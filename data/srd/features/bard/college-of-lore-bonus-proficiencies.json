@@ -1,0 +1,22 @@
+{
+  "id": "college-of-lore-bonus-proficiencies",
+  "kind": "feature",
+  "name": "Bonus Proficiencies",
+  "edition": "2024",
+  "classId": "bard",
+  "subclassId": "college-of-lore",
+  "level": 3,
+  "localId": "bonus-proficiencies",
+  "grants": {
+    "choices": [
+      {
+        "id": "college-of-lore-skills",
+        "type": "skillProficiency",
+        "count": 3
+      }
+    ]
+  },
+  "excerpt": "Gain proficiency in three skills of your choice.",
+  "text": "You gain proficiency with three skills of your choice.",
+  "book": "srd"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "champion-heroic-warrior",
+  "kind": "feature",
+  "name": "Heroic Warrior",
+  "edition": "2024",
+  "classId": "fighter",
+  "subclassId": "champion",
+  "level": 10,
+  "localId": "heroic-warrior",
+  "excerpt": "In combat, if you start your turn without Heroic Inspiration, you gain it.",
+  "text": "The thrill of battle drives you toward victory. During combat, you can give yourself Heroic Inspiration whenever you start your turn without it.",
+  "book": "srd"
+}

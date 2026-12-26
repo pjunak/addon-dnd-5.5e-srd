@@ -1,0 +1,14 @@
+{
+  "id": "pouch",
+  "kind": "gear",
+  "name": "Pouch",
+  "edition": "2024",
+  "cost": "5 SP",
+  "weight": "1 lb.",
+  "weightLb": 1,
+  "container": {
+    "capacityLb": 6
+  },
+  "text": "A Pouch holds up to 6 pounds within one-fifth of a cubic foot.",
+  "book": "srd"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "the-fiend-fiendish-resilience",
+  "kind": "feature",
+  "name": "Fiendish Resilience",
+  "edition": "2024",
+  "classId": "warlock",
+  "subclassId": "the-fiend",
+  "level": 10,
+  "localId": "fiendish-resilience",
+  "grants": {
+    "choices": [
+      {
+        "id": "fiendish-resilience",
+        "type": "damageResistance",
+        "count": 1,
+        "prompt": "Fiendish Resilience",
+        "from": [
+          "acid",
+          "bludgeoning",
+          "cold",
+          "fire",
+          "lightning",
+          "necrotic",
+          "piercing",
+          "poison",
+          "psychic",
+          "radiant",
+          "slashing",
+          "thunder"
+        ],
+        "changeOn": "shortRest"
+      }
+    ]
+  },
+  "excerpt": "Choose a damage type other than Force after each Short or Long Rest; you have Resistance to it until you choose a different one.",
+  "text": "Choose one damage type, other than Force, whenever you finish a Short or Long Rest. You have Resistance to that damage type until you choose a different one with this feature.",
+  "book": "srd"
+}

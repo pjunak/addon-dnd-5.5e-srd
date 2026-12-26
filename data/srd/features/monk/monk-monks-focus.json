@@ -1,0 +1,22 @@
+{
+  "id": "monk-monks-focus",
+  "kind": "feature",
+  "name": "Monk’s Focus",
+  "edition": "2024",
+  "classId": "monk",
+  "level": 2,
+  "localId": "monks-focus",
+  "grants": {
+    "saveDCs": [
+      {
+        "name": "Focus",
+        "abilities": [
+          "WIS"
+        ]
+      }
+    ]
+  },
+  "excerpt": "Focus Points return on a Short or Long Rest; save DC 8 + Wisdom modifier + Proficiency Bonus. Bonus Action: Flurry of Blows (1 point, two Unarmed Strikes); Patient Defense (Disengage, or 1 point for Disengage and Dodge); Step of the Wind (Dash, or 1 point for Disengage, Dash, double jump).",
+  "text": "Your focus and martial training allow you to harness a well of extraordinary energy within yourself. This energy is represented by Focus Points. Your Monk level determines the number of points you have, as shown in the Focus Points column of the Monk Features table.\n\nYou can expend these points to enhance or fuel certain Monk features. You start knowing three such features: Flurry of Blows, Patient Defense, and Step of the Wind, each of which is detailed below.\n\nWhen you expend a Focus Point, it is unavailable until you finish a Short or Long Rest, at the end of which you regain all your expended points.\n\nSome features that use Focus Points require your target to make a saving throw. The save DC equals 8 plus your Wisdom modifier and Proficiency Bonus.\n\n**Flurry of Blows.** You can expend 1 Focus Point to make two Unarmed Strikes as a Bonus Action.\n\n**Patient Defense.** You can take the Disengage action as a Bonus Action. Alternatively, you can expend 1 Focus Point to take both the Disengage and the Dodge actions as a Bonus Action.\n\n**Step of the Wind.** You can take the Dash action as a Bonus Action. Alternatively, you can expend 1 Focus Point to take both the Disengage and Dash actions as a Bonus Action, and your jump distance is doubled for the turn.",
+  "book": "srd"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "invocation-devil-s-sight",
+  "kind": "feature",
+  "name": "Devil’s Sight",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 2,
+  "localId": "devil-s-sight",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 2+ Warlock",
+    "level": 2
+  },
+  "grants": {
+    "senses": {
+      "devils-sight": 120
+    }
+  },
+  "excerpt": "See normally in Dim Light and Darkness, magical or nonmagical, within 120 feet.",
+  "text": "You can see normally in Dim Light and Darkness—both magical and nonmagical—within 120 feet of yourself.",
+  "book": "srd"
+}

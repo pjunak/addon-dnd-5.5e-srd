@@ -1,0 +1,22 @@
+{
+  "id": "ranger-weapon-mastery",
+  "kind": "feature",
+  "name": "Weapon Mastery",
+  "edition": "2024",
+  "classId": "ranger",
+  "level": 1,
+  "localId": "weapon-mastery",
+  "grants": {
+    "choices": [
+      {
+        "id": "ranger-weapon-mastery-weapons",
+        "type": "weaponMastery",
+        "count": 2,
+        "changeOn": "longRest"
+      }
+    ]
+  },
+  "excerpt": "Use the mastery properties of two chosen kinds of Simple or Martial weapons; change one choice after each Long Rest.",
+  "text": "Your training with weapons allows you to use the mastery properties of two kinds of Simple or Martial weapons of your choice. Whenever you finish a Long Rest, you can practice weapon drills and change one of those weapon choices.",
+  "book": "srd"
+}

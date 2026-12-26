@@ -1,0 +1,26 @@
+{
+  "id": "handaxe",
+  "kind": "weapon",
+  "name": "Handaxe",
+  "edition": "2024",
+  "category": "simple",
+  "range": "melee",
+  "damage": "1d6",
+  "damageType": "slashing",
+  "properties": [
+    "light",
+    "thrown"
+  ],
+  "versatileDamage": null,
+  "thrownRange": {
+    "normal": 20,
+    "long": 60
+  },
+  "rangeNormalLong": null,
+  "mastery": "Vex",
+  "weight": "2 lb.",
+  "weightLb": 2,
+  "cost": "5 GP",
+  "text": "",
+  "book": "srd"
+}

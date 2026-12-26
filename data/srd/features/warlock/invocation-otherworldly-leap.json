@@ -1,0 +1,32 @@
+{
+  "id": "invocation-otherworldly-leap",
+  "kind": "feature",
+  "name": "Otherworldly Leap",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 2,
+  "localId": "otherworldly-leap",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 2+ Warlock",
+    "level": 2
+  },
+  "grants": {
+    "castingAbility": {
+      "fixed": "CHA"
+    },
+    "spells": [
+      {
+        "ids": [
+          "jump"
+        ],
+        "classId": "warlock",
+        "alwaysPrepared": true,
+        "atWill": true
+      }
+    ]
+  },
+  "excerpt": "Cast Jump on yourself without expending a spell slot.",
+  "text": "You can cast Jump on yourself without expending a spell slot.",
+  "book": "srd"
+}

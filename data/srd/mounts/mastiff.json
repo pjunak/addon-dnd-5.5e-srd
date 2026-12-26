@@ -1,0 +1,13 @@
+{
+  "id": "mastiff",
+  "kind": "mount",
+  "name": "Mastiff",
+  "edition": "2024",
+  "category": "Mount",
+  "cost": "25 GP",
+  "tags": [
+    "mount"
+  ],
+  "text": "**Carrying Capacity:** 195 lb.\n**Speed:** 40 ft.",
+  "book": "srd"
+}

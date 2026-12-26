@@ -1,0 +1,14 @@
+{
+  "id": "wand-of-magic-detection",
+  "kind": "magic-item",
+  "name": "Wand of Magic Detection",
+  "edition": "2024",
+  "itemType": "Wand",
+  "rarity": "Uncommon",
+  "attunement": false,
+  "tags": [
+    "wand"
+  ],
+  "text": "This wand has 3 charges. While holding it, you can expend 1 charge to cast [[Detect Magic|spell]] from it. The wand regains 1d3 expended charges daily at dawn.",
+  "book": "srd"
+}

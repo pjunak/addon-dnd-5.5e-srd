@@ -1,0 +1,17 @@
+{
+  "id": "ranger-feral-senses",
+  "kind": "feature",
+  "name": "Feral Senses",
+  "edition": "2024",
+  "classId": "ranger",
+  "level": 18,
+  "localId": "feral-senses",
+  "grants": {
+    "senses": {
+      "blindsight": 30
+    }
+  },
+  "excerpt": "No Disadvantage on attacks against creatures you can't see, and you know the location of Invisible creatures within 30 feet unless they are hidden or you are Blinded or Deafened.",
+  "text": "Your connection to the forces of nature grants you Blindsight with a range of 30 feet.",
+  "book": "srd"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "whip",
+  "kind": "weapon",
+  "name": "Whip",
+  "edition": "2024",
+  "category": "martial",
+  "range": "melee",
+  "damage": "1d4",
+  "damageType": "slashing",
+  "properties": [
+    "finesse",
+    "reach"
+  ],
+  "versatileDamage": null,
+  "thrownRange": null,
+  "rangeNormalLong": null,
+  "mastery": "Slow",
+  "weight": "3 lb.",
+  "weightLb": 3,
+  "cost": "2 GP",
+  "text": "",
+  "book": "srd"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "amulet-of-health",
+  "kind": "magic-item",
+  "name": "Amulet of Health",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Rare",
+  "attunement": true,
+  "tags": [
+    "neck",
+    "jewelry",
+    "wondrous-item"
+  ],
+  "text": "Your Constitution is 19 while you wear this amulet. It has no effect on you if your Constitution is 19 or higher without it.",
+  "book": "srd",
+  "characterMechanics": "complete",
+  "characterEffects": [
+    {
+      "target": "abilityScore",
+      "mode": "minimum",
+      "value": 19,
+      "key": "CON"
+    }
+  ],
+  "bodyPlacements": [
+    "neck"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "college-of-lore-cutting-words",
+  "kind": "feature",
+  "name": "Cutting Words",
+  "edition": "2024",
+  "classId": "bard",
+  "subclassId": "college-of-lore",
+  "level": 3,
+  "localId": "cutting-words",
+  "excerpt": "Reaction: when a creature you can see within 60 ft makes a damage roll or succeeds on an ability check or attack roll, expend a Bardic Inspiration use and subtract the die roll from its result.",
+  "text": "You learn to use your wit to supernaturally distract, confuse, and otherwise sap the confidence and competence of others. When a creature that you can see within 60 feet of yourself makes a damage roll or succeeds on an ability check or attack roll, you can take a Reaction to expend one use of your Bardic Inspiration; roll your Bardic Inspiration die, and subtract the number rolled from the creature's roll, reducing the damage or potentially turning the success into a failure.",
+  "book": "srd"
+}

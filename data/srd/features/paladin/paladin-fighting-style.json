@@ -1,0 +1,63 @@
+{
+  "id": "paladin-fighting-style",
+  "kind": "feature",
+  "name": "Fighting Style",
+  "edition": "2024",
+  "classId": "paladin",
+  "level": 2,
+  "localId": "fighting-style",
+  "excerpt": "Gain a Fighting Style feat, or instead Blessed Warrior: two Cleric cantrips cast with Charisma, swappable for another Cleric cantrip at each later Paladin level.",
+  "text": "You gain a Fighting Style feat of your choice (see \"Feats\" for feats). Instead of choosing one of those feats, you can choose the option below.\n\n**Blessed Warrior.** You learn two Cleric cantrips of your choice (see the Cleric class's section for a list of Cleric spells). *Guidance* and *Sacred Flame* are recommended. The chosen cantrips count as Paladin spells for you, and Charisma is your spellcasting ability for them. Whenever you gain a Paladin level, you can replace one of these cantrips with another Cleric cantrip.",
+  "book": "srd",
+  "grants": {
+    "choices": [
+      {
+        "id": "paladin-fighting-style-option",
+        "type": "enumerated",
+        "count": 1,
+        "prompt": "Fighting Style training",
+        "from": [
+          "fighting-style",
+          "blessed-warrior"
+        ]
+      }
+    ],
+    "choicePackages": [
+      {
+        "choiceId": "paladin-fighting-style-option",
+        "options": {
+          "fighting-style": {
+            "choices": [
+              {
+                "id": "paladin-fighting-style-feat",
+                "type": "feat",
+                "count": 1,
+                "category": "fightingStyle"
+              }
+            ]
+          },
+          "blessed-warrior": {
+            "castingAbility": {
+              "fixed": "CHA"
+            },
+            "spells": [
+              {
+                "id": "blessed-warrior-cantrips",
+                "choose": 2,
+                "spellLevel": 0,
+                "from": {
+                  "class": [
+                    "cleric"
+                  ]
+                },
+                "classId": "paladin",
+                "alwaysPrepared": true,
+                "levelReplacements": 1
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "monk-empowered-strikes",
+  "kind": "feature",
+  "name": "Empowered Strikes",
+  "edition": "2024",
+  "classId": "monk",
+  "level": 6,
+  "localId": "empowered-strikes",
+  "excerpt": "Your Unarmed Strike can deal Force damage or its normal damage type, your choice.",
+  "text": "Whenever you deal damage with your Unarmed Strike, it can deal your choice of Force damage or its normal damage type.",
+  "book": "srd"
+}

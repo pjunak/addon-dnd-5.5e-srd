@@ -1,0 +1,13 @@
+{
+  "id": "thief-thiefs-reflexes",
+  "kind": "feature",
+  "name": "Thief's Reflexes",
+  "edition": "2024",
+  "classId": "rogue",
+  "subclassId": "thief",
+  "level": 17,
+  "localId": "thiefs-reflexes",
+  "excerpt": "In the first round of each combat you take two turns: at your normal Initiative and at your Initiative minus 10.",
+  "text": "You are adept at laying ambushes and quickly escaping danger. You can take two turns during the first round of any combat. You take your first turn at your normal Initiative and your second turn at your Initiative minus 10.",
+  "book": "srd"
+}

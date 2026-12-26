@@ -1,0 +1,11 @@
+{
+  "id": "lamp",
+  "kind": "gear",
+  "name": "Lamp",
+  "edition": "2024",
+  "cost": "5 SP",
+  "weight": "1 lb.",
+  "weightLb": 1,
+  "text": "A Lamp burns [[Oil|gear]] as fuel to cast Bright Light in a 15-foot radius and Dim Light for an additional 30 feet.",
+  "book": "srd"
+}

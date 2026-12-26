@@ -1,0 +1,12 @@
+{
+  "id": "druid-beast-spells",
+  "kind": "feature",
+  "name": "Beast Spells",
+  "edition": "2024",
+  "classId": "druid",
+  "level": 18,
+  "localId": "beast-spells",
+  "excerpt": "You can cast spells in Wild Shape Beast form, except spells with a Material component that has a specified cost or is consumed.",
+  "text": "While using Wild Shape, you can cast spells in Beast form, except for any spell that has a Material component with a cost specified or that consumes its Material component.",
+  "book": "srd"
+}

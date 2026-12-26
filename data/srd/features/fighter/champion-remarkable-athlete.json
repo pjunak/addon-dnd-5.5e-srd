@@ -1,0 +1,26 @@
+{
+  "id": "champion-remarkable-athlete",
+  "kind": "feature",
+  "name": "Remarkable Athlete",
+  "edition": "2024",
+  "classId": "fighter",
+  "subclassId": "champion",
+  "level": 3,
+  "localId": "remarkable-athlete",
+  "grants": {
+    "advantages": [
+      {
+        "on": "initiative"
+      },
+      {
+        "on": "check",
+        "skills": [
+          "athletics"
+        ]
+      }
+    ]
+  },
+  "excerpt": "Advantage on Initiative rolls and Strength (Athletics) checks. After you score a Critical Hit, move up to half your Speed without provoking Opportunity Attacks.",
+  "text": "Thanks to your athleticism, you have Advantage on Initiative rolls and Strength (Athletics) checks.\n\nIn addition, immediately after you score a Critical Hit, you can move up to half your Speed without provoking Opportunity Attacks.",
+  "book": "srd"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "cleric-divine-order",
+  "kind": "feature",
+  "name": "Divine Order",
+  "edition": "2024",
+  "classId": "cleric",
+  "level": 1,
+  "localId": "divine-order",
+  "grants": {
+    "choices": [
+      {
+        "id": "cleric-divine-order",
+        "type": "enumerated",
+        "count": 1,
+        "prompt": "Divine Order",
+        "from": [
+          "protector",
+          "thaumaturge"
+        ]
+      }
+    ],
+    "choicePackages": [
+      {
+        "choiceId": "cleric-divine-order",
+        "options": {
+          "protector": {
+            "weapons": [
+              "martial"
+            ],
+            "armor": [
+              "heavy"
+            ]
+          },
+          "thaumaturge": {
+            "spells": [
+              {
+                "id": "thaumaturge-cantrip",
+                "choose": 1,
+                "spellLevel": 0,
+                "from": {
+                  "class": [
+                    "cleric"
+                  ]
+                },
+                "classId": "cleric",
+                "alwaysPrepared": true
+              }
+            ],
+            "skillBonuses": [
+              {
+                "skills": [
+                  "arcana",
+                  "religion"
+                ],
+                "addAbility": "WIS",
+                "min": 1
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "excerpt": "Choose Protector (Martial weapon proficiency and Heavy armor training) or Thaumaturge (one extra Cleric cantrip; add Wis modifier, minimum +1, to Arcana and Religion checks).",
+  "text": "You have dedicated yourself to one of the following sacred roles of your choice.\n\n**Protector.** Trained for battle, you gain proficiency with Martial weapons and training with Heavy armor.\n\n**Thaumaturge.** You know one extra cantrip from the Cleric spell list. In addition, your mystical connection to the divine gives you a bonus to your Intelligence (Arcana or Religion) checks. The bonus equals your Wisdom modifier (minimum of +1).",
+  "book": "srd"
+}

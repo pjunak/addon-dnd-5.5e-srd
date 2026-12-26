@@ -1,0 +1,47 @@
+{
+  "id": "succubus",
+  "kind": "monster",
+  "name": "Succubus",
+  "edition": "2024",
+  "cr": "4 (XP 1,100; PB +2)",
+  "crValue": 4,
+  "creatureType": "Fiend",
+  "size": "Medium",
+  "type": "Medium Fiend",
+  "alignment": "Neutral Evil",
+  "ac": 15,
+  "hp": "71 (13d8 + 13)",
+  "speed": "30 ft., Fly 60 ft.",
+  "stats": {
+    "STR": 8,
+    "DEX": 17,
+    "CON": 13,
+    "INT": 15,
+    "WIS": 12,
+    "CHA": 20
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Deception +9, Insight +5, Perception +5, Persuasion +9, Stealth +7"
+    },
+    {
+      "name": "Resistances",
+      "text": "Cold, Fire, Poison, Psychic"
+    },
+    {
+      "name": "Senses",
+      "text": "Darkvision 60 ft.; Passive Perception 15"
+    },
+    {
+      "name": "Languages",
+      "text": "Abyssal, Common, Infernal; telepathy 60 ft."
+    },
+    {
+      "name": "Incubus Form",
+      "text": "When the succubus finishes a Long Rest, it can shape-shift into an Incubus, using that stat block instead of this one."
+    }
+  ],
+  "text": "### Actions\n\n**Fiendish Touch.** Melee Attack Roll: +7, reach 5 ft. Hit: 16 (2d10 + 5) Psychic damage.\n\n**Draining Kiss.** Constitution Saving Throw: DC 15, one creature Charmed by the succubus within 5 feet. Failure: 13 (3d8) Psychic damage. Success: Half damage. Failure or Success: The target’s Hit Point maximum decreases by an amount equal to the damage taken.",
+  "book": "srd"
+}

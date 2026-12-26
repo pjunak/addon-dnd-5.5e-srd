@@ -1,0 +1,28 @@
+{
+  "id": "ranger-roving",
+  "kind": "feature",
+  "name": "Roving",
+  "edition": "2024",
+  "classId": "ranger",
+  "level": 6,
+  "localId": "roving",
+  "grants": {
+    "speedBonuses": [
+      {
+        "add": 10,
+        "requires": {
+          "notArmorTypes": [
+            "heavy"
+          ]
+        }
+      }
+    ],
+    "speeds": {
+      "climb": "speed",
+      "swim": "speed"
+    }
+  },
+  "excerpt": "Speed +10 feet while you aren't wearing Heavy armor, and Climb and Swim Speeds equal to your Speed.",
+  "text": "Your Speed increases by 10 feet while you aren't wearing Heavy armor. You also have a Climb Speed and a Swim Speed equal to your Speed.",
+  "book": "srd"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "paladin-faithful-steed",
+  "kind": "feature",
+  "name": "Faithful Steed",
+  "edition": "2024",
+  "classId": "paladin",
+  "level": 5,
+  "localId": "faithful-steed",
+  "grants": {
+    "spells": [
+      {
+        "ids": [
+          "find-steed"
+        ],
+        "classId": "paladin",
+        "alwaysPrepared": true,
+        "free": "1/long"
+      }
+    ]
+  },
+  "excerpt": "Find Steed is always prepared, and you can cast it once per Long Rest without expending a spell slot.",
+  "text": "You can call on the aid of an otherworldly steed. You always have the *Find Steed* spell prepared.\n\nYou can also cast the spell once without expending a spell slot, and you regain the ability to do so when you finish a Long Rest.",
+  "book": "srd"
+}

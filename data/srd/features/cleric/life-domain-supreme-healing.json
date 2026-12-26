@@ -1,0 +1,13 @@
+{
+  "id": "life-domain-supreme-healing",
+  "kind": "feature",
+  "name": "Supreme Healing",
+  "edition": "2024",
+  "classId": "cleric",
+  "subclassId": "life-domain",
+  "level": 17,
+  "localId": "supreme-healing",
+  "excerpt": "Dice you roll to restore Hit Points with a spell always count as their highest possible number.",
+  "text": "When you would normally roll one or more dice to restore Hit Points to a creature with a spell or Channel Divinity, don't roll those dice for the healing; instead use the highest number possible for each die. For example, instead of restoring 2d6 Hit Points to a creature with a spell, you restore 12.",
+  "book": "srd"
+}

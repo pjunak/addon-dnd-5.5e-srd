@@ -1,0 +1,13 @@
+{
+  "id": "mule",
+  "kind": "mount",
+  "name": "Mule",
+  "edition": "2024",
+  "category": "Mount",
+  "cost": "8 GP",
+  "tags": [
+    "mount"
+  ],
+  "text": "**Carrying Capacity:** 420 lb.\n**Speed:** 40 ft.",
+  "book": "srd"
+}

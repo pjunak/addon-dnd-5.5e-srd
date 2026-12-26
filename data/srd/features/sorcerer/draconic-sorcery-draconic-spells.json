@@ -1,0 +1,13 @@
+{
+  "id": "draconic-sorcery-draconic-spells",
+  "kind": "feature",
+  "name": "Draconic Spells",
+  "edition": "2024",
+  "classId": "sorcerer",
+  "subclassId": "draconic-sorcery",
+  "level": 3,
+  "localId": "draconic-spells",
+  "excerpt": "Always have the listed spells prepared, gained at Sorcerer levels 3, 5, 7 and 9.",
+  "text": "When you reach a Sorcerer level specified in the Draconic Spells table, you thereafter always have the listed spells prepared.\n\n##### Draconic Spells\n\n| Sorcerer Level | Spells |\n| --- | --- |\n\n| 3 | Alter Self, Chromatic Orb, Command, Dragon's Breath |\n| --- | --- |\n\n| 5 | Fear, Fly |\n| --- | --- |\n\n| 7 | Arcane Eye, Charm Monster |\n| --- | --- |\n\n| 9 | Legend Lore, Summon Dragon |\n| --- | --- |",
+  "book": "srd"
+}

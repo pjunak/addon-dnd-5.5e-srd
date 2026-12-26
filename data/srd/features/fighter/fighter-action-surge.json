@@ -1,0 +1,12 @@
+{
+  "id": "fighter-action-surge",
+  "kind": "feature",
+  "name": "Action Surge",
+  "edition": "2024",
+  "classId": "fighter",
+  "level": 2,
+  "localId": "action-surge",
+  "excerpt": "Take one additional action on your turn. Recharges on a Short or Long Rest; two uses at level 17, but only one per turn.",
+  "text": "You can push yourself beyond your normal limits for a moment. On your turn, you can take one additional action, except the Magic action.\n\nOnce you use this feature, you can't do so again until you finish a Short or Long Rest. Starting at level 17, you can use it twice before a rest but only once on a turn.",
+  "book": "srd"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "potion-of-growth",
+  "kind": "magic-item",
+  "name": "Potion of Growth",
+  "edition": "2024",
+  "itemType": "Potion",
+  "rarity": "Uncommon",
+  "attunement": false,
+  "tags": [
+    "potion"
+  ],
+  "text": "When you drink this potion, you gain the “enlarge” effect of the [[Enlarge/Reduce|spell]] spell for 10 minutes (no Concentration required).\n\nThe red in the potion’s liquid continuously expands from a tiny bead to color the clear liquid around it and then contracts. Shaking the bottle fails to interrupt this process.",
+  "book": "srd"
+}

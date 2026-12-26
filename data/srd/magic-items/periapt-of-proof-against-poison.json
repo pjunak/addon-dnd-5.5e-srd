@@ -1,0 +1,19 @@
+{
+  "id": "periapt-of-proof-against-poison",
+  "kind": "magic-item",
+  "name": "Periapt of Proof against Poison",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Rare",
+  "attunement": true,
+  "tags": [
+    "neck",
+    "jewelry",
+    "wondrous-item"
+  ],
+  "text": "This delicate silver chain has a brilliant-cut black gem pendant. While you wear it, you have Immunity to the Poisoned condition and Poison damage.",
+  "book": "srd",
+  "bodyPlacements": [
+    "neck"
+  ]
+}

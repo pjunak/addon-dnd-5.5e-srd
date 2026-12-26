@@ -1,0 +1,47 @@
+{
+  "id": "ranger-deft-explorer",
+  "kind": "feature",
+  "name": "Deft Explorer",
+  "edition": "2024",
+  "classId": "ranger",
+  "level": 2,
+  "localId": "deft-explorer",
+  "excerpt": "Gain Expertise in one proficient skill that lacks it, plus two languages from the standard or rare language tables.",
+  "text": "Thanks to your travels, you gain the following benefits.\n\n**Expertise.** Choose one of your skill proficiencies with which you lack Expertise. You gain Expertise in that skill.\n\n**Languages.** You know two languages of your choice from the language tables in \"Character Creation.\"",
+  "grants": {
+    "choices": [
+      {
+        "id": "ranger-deft-explorer-expertise",
+        "type": "expertise",
+        "count": 1
+      },
+      {
+        "id": "ranger-deft-explorer-languages",
+        "type": "language",
+        "count": 2,
+        "from": [
+          "abyssal",
+          "celestial",
+          "common",
+          "common-sign-language",
+          "deep-speech",
+          "draconic",
+          "druidic",
+          "dwarvish",
+          "elvish",
+          "giant",
+          "gnomish",
+          "goblin",
+          "halfling",
+          "infernal",
+          "orc",
+          "primordial",
+          "sylvan",
+          "thieves-cant",
+          "undercommon"
+        ]
+      }
+    ]
+  },
+  "book": "srd"
+}

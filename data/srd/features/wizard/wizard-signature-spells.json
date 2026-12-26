@@ -1,0 +1,42 @@
+{
+  "id": "wizard-signature-spells",
+  "kind": "feature",
+  "name": "Signature Spells",
+  "edition": "2024",
+  "classId": "wizard",
+  "level": 20,
+  "localId": "signature-spells",
+  "grants": {
+    "spells": [
+      {
+        "id": "signature-spell-1",
+        "choose": 1,
+        "spellLevel": 3,
+        "from": {
+          "class": [
+            "wizard"
+          ]
+        },
+        "classId": "wizard",
+        "alwaysPrepared": true,
+        "free": "1/shortOrLong"
+      },
+      {
+        "id": "signature-spell-2",
+        "choose": 1,
+        "spellLevel": 3,
+        "from": {
+          "class": [
+            "wizard"
+          ]
+        },
+        "classId": "wizard",
+        "alwaysPrepared": true,
+        "free": "1/shortOrLong"
+      }
+    ]
+  },
+  "excerpt": "Two level 3 spellbook spells are always prepared; cast each once at level 3 without a slot per Short or Long Rest. Higher levels need a slot.",
+  "text": "Choose two level 3 spells in your spellbook as your signature spells. You always have these spells prepared, and you can cast each of them once at level 3 without expending a spell slot. When you do so, you can't cast them in this way again until you finish a Short or Long Rest. To cast either spell at a higher level, you must expend a spell slot.",
+  "book": "srd"
+}

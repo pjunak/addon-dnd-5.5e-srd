@@ -1,0 +1,64 @@
+{
+  "id": "dwarf",
+  "kind": "species",
+  "name": "Dwarf",
+  "edition": "2024",
+  "size": "Medium",
+  "speeds": {
+    "walk": 30
+  },
+  "senses": {
+    "darkvision": 120
+  },
+  "resistances": [
+    "poison"
+  ],
+  "traits": [
+    {
+      "name": "Darkvision",
+      "text": "You have Darkvision with a range of 120 feet."
+    },
+    {
+      "name": "Dwarven Resilience",
+      "text": "You have Resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned condition."
+    },
+    {
+      "name": "Dwarven Toughness",
+      "text": "Your Hit Point maximum increases by 1, and it increases by 1 again whenever you gain a level."
+    },
+    {
+      "name": "Stonecunning",
+      "text": "As a Bonus Action, you gain Tremorsense with a range of 60 feet for 10 minutes. You must be on a stone surface or touching a stone surface to use this Tremorsense. The stone can be natural or worked."
+    }
+  ],
+  "text": "**Darkvision.** You have Darkvision with a range of 120 feet.\n\n**Dwarven Resilience.** You have Resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned condition.\n\n**Dwarven Toughness.** Your Hit Point maximum increases by 1, and it increases by 1 again whenever you gain a level.\n\n**Stonecunning.** As a Bonus Action, you gain Tremorsense with a range of 60 feet for 10 minutes. You must be on a stone surface or touching a stone surface to use this Tremorsense. The stone can be natural or worked.\n\nYou can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all\n\nexpended uses when you finish a Long Rest.",
+  "book": "srd",
+  "grants": {
+    "resources": [
+      {
+        "key": "species:dwarf:stonecunning",
+        "proficiencyBonus": true,
+        "name": "Stonecunning",
+        "recharge": "long"
+      }
+    ],
+    "hpPerLevel": 1
+  },
+  "activations": [
+    {
+      "id": "stonecunning",
+      "resource": {
+        "key": "species:dwarf:stonecunning"
+      },
+      "name": "Stonecunning",
+      "modifiers": [
+        {
+          "key": "tremorsense",
+          "target": "sense",
+          "value": 60
+        }
+      ],
+      "condition": "Touching stone; ends after 10 minutes"
+    }
+  ]
+}

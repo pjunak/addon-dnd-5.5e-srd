@@ -1,0 +1,13 @@
+{
+  "id": "hunter-superior-hunters-defense",
+  "kind": "feature",
+  "name": "Superior Hunter's Defense",
+  "edition": "2024",
+  "classId": "ranger",
+  "subclassId": "hunter",
+  "level": 15,
+  "localId": "superior-hunters-defense",
+  "excerpt": "Reaction when you take damage: Resistance to that damage and any other damage of the same type until the end of the current turn.",
+  "text": "When you take damage, you can take a Reaction to give yourself Resistance to that damage and any other damage of the same type until the end of the current turn.",
+  "book": "srd"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "potion-of-diminution",
+  "kind": "magic-item",
+  "name": "Potion of Diminution",
+  "edition": "2024",
+  "itemType": "Potion",
+  "rarity": "Rare",
+  "attunement": false,
+  "tags": [
+    "potion"
+  ],
+  "text": "When you drink this potion, you gain the “reduce” effect of the [[Enlarge/Reduce|spell]] spell for 1d4 hours (no Concentration required).\n\nThe red in the potion’s liquid continuously contracts to a tiny bead and then expands to color the clear liquid around it. Shaking the bottle fails to interrupt this process.",
+  "book": "srd"
+}

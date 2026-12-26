@@ -1,0 +1,17 @@
+{
+  "id": "pearl-of-power",
+  "kind": "magic-item",
+  "name": "Pearl of Power",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Uncommon",
+  "attunement": true,
+  "attunementPrerequisites": {
+    "spellcaster": true
+  },
+  "tags": [
+    "wondrous-item"
+  ],
+  "text": "While this pearl is on your person, you can take a Magic action to regain one expended spell slot of level 3 or lower. Once you use the pearl, it can’t be used again until the next dawn.",
+  "book": "srd"
+}

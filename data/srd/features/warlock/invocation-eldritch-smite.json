@@ -1,0 +1,18 @@
+{
+  "id": "invocation-eldritch-smite",
+  "kind": "feature",
+  "name": "Eldritch Smite",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 5,
+  "localId": "eldritch-smite",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 5+ Warlock, Pact of the Blade Invocation",
+    "level": 5,
+    "feature": "invocation-pact-of-the-blade"
+  },
+  "excerpt": "Once per turn when you hit with your pact weapon, expend a Pact Magic slot for extra Force damage of 1d8 plus 1d8 per slot level, and you can knock a Huge or smaller target Prone.",
+  "text": "Once per turn when you hit a creature with your pact weapon, you can expend a Pact Magic spell slot to deal an extra 1d8 Force damage to the target, plus another 1d8 per level of the spell slot, and you can give the target the Prone condition if it is Huge or smaller.",
+  "book": "srd"
+}

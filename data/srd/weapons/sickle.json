@@ -1,0 +1,22 @@
+{
+  "id": "sickle",
+  "kind": "weapon",
+  "name": "Sickle",
+  "edition": "2024",
+  "category": "simple",
+  "range": "melee",
+  "damage": "1d4",
+  "damageType": "slashing",
+  "properties": [
+    "light"
+  ],
+  "versatileDamage": null,
+  "thrownRange": null,
+  "rangeNormalLong": null,
+  "mastery": "Nick",
+  "weight": "2 lb.",
+  "weightLb": 2,
+  "cost": "1 GP",
+  "text": "",
+  "book": "srd"
+}

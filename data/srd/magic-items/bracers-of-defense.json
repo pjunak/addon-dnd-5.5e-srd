@@ -1,0 +1,19 @@
+{
+  "id": "bracers-of-defense",
+  "kind": "magic-item",
+  "name": "Bracers of Defense",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Rare",
+  "attunement": true,
+  "tags": [
+    "clothing",
+    "arms",
+    "wondrous-item"
+  ],
+  "text": "While wearing these bracers, you gain a +2 bonus to Armor Class if you are wearing no armor and using no Shield.",
+  "book": "srd",
+  "bodyPlacements": [
+    "wrists"
+  ]
+}

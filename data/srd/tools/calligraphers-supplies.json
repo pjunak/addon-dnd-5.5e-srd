@@ -1,0 +1,13 @@
+{
+  "id": "calligraphers-supplies",
+  "kind": "tool",
+  "name": "Calligrapher's Supplies",
+  "edition": "2024",
+  "cost": "10 GP",
+  "type": "Artisan's Tools",
+  "ability": "Dexterity",
+  "weight": "5 lb.",
+  "weightLb": 5,
+  "text": "**Utilize:** Write text with impressive flourishes that guard against forgery (DC 15)\n\n**Craft:** Ink, *Spell Scroll*",
+  "book": "srd"
+}

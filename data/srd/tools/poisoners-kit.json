@@ -1,0 +1,13 @@
+{
+  "id": "poisoners-kit",
+  "kind": "tool",
+  "name": "Poisoner's Kit",
+  "edition": "2024",
+  "cost": "50 GP",
+  "type": "Other Tools",
+  "ability": "Intelligence",
+  "weight": "2 lb.",
+  "weightLb": 2,
+  "text": "**Utilize:** Detect a poisoned object (DC 10)\n\n**Craft:** Basic Poison",
+  "book": "srd"
+}

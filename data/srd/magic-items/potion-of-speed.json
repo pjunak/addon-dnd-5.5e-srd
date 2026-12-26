@@ -1,0 +1,14 @@
+{
+  "id": "potion-of-speed",
+  "kind": "magic-item",
+  "name": "Potion of Speed",
+  "edition": "2024",
+  "itemType": "Potion",
+  "rarity": "Very Rare",
+  "attunement": false,
+  "tags": [
+    "potion"
+  ],
+  "text": "When you drink this potion, you gain the effect of the [[Haste|spell]] spell for 1 minute (no Concentration required) without suffering the wave of lethargy that typically occurs when the effect ends.\n\nThis potion’s yellow fluid is streaked with black and swirls on its own.",
+  "book": "srd"
+}

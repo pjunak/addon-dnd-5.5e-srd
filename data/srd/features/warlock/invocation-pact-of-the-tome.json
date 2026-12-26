@@ -1,0 +1,59 @@
+{
+  "id": "invocation-pact-of-the-tome",
+  "kind": "feature",
+  "name": "Pact of the Tome",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 1,
+  "localId": "pact-of-the-tome",
+  "category": "invocation",
+  "grants": {
+    "castingAbility": {
+      "fixed": "CHA"
+    },
+    "spells": [
+      {
+        "id": "book-of-shadows-cantrips",
+        "choose": 3,
+        "spellLevel": 0,
+        "from": {
+          "class": [
+            "bard",
+            "cleric",
+            "druid",
+            "paladin",
+            "ranger",
+            "sorcerer",
+            "warlock",
+            "wizard"
+          ]
+        },
+        "classId": "warlock",
+        "alwaysPrepared": true
+      },
+      {
+        "id": "book-of-shadows-rituals",
+        "choose": 2,
+        "spellLevel": 1,
+        "from": {
+          "class": [
+            "bard",
+            "cleric",
+            "druid",
+            "paladin",
+            "ranger",
+            "sorcerer",
+            "warlock",
+            "wizard"
+          ],
+          "ritual": true
+        },
+        "classId": "warlock",
+        "alwaysPrepared": true
+      }
+    ]
+  },
+  "excerpt": "After a Short or Long Rest, conjure a Book of Shadows with three chosen cantrips and two level 1 Ritual spells from any class, prepared as Warlock spells. The book is also a Spellcasting Focus.",
+  "text": "Stitching together strands of shadow, you conjure forth a book in your hand at the end of a Short or Long Rest. This Book of Shadows (you determine its appearance) contains eldritch magic that only you can access, granting you the benefits below. The book disappears if you conjure another book with this feature or if you die.\n\nCantrips and Rituals. When the book appears, choose three cantrips, and choose two level 1 spells that have the Ritual tag. The spells can be from any class’s spell list, and they must be spells you don’t already have prepared. While the book is on your person, you have the chosen spells prepared, and they function as Warlock spells for you.\n\nSpellcasting Focus. You can use the book as a Spellcasting Focus.",
+  "book": "srd"
+}

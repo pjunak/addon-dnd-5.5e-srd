@@ -1,0 +1,12 @@
+{
+  "id": "rogue-elusive",
+  "kind": "feature",
+  "name": "Elusive",
+  "edition": "2024",
+  "classId": "rogue",
+  "level": 18,
+  "localId": "elusive",
+  "excerpt": "No Attack Roll has Advantage against you while you aren't Incapacitated.",
+  "text": "You're so evasive that attackers rarely gain the upper hand against you. No attack roll can have Advantage against you unless you have the Incapacitated condition.",
+  "book": "srd"
+}

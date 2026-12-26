@@ -1,0 +1,13 @@
+{
+  "id": "herbalism-kit",
+  "kind": "tool",
+  "name": "Herbalism Kit",
+  "edition": "2024",
+  "cost": "5 GP",
+  "type": "Other Tools",
+  "ability": "Intelligence",
+  "text": "**Utilize:** Identify a plant (DC 10)\n\n**Craft:** Antitoxin, Candle, Healer's Kit, *Potion of Healing*",
+  "book": "srd",
+  "weight": "3 lb.",
+  "weightLb": 3
+}

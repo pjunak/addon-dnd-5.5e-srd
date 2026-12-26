@@ -1,0 +1,19 @@
+{
+  "id": "cloak-of-the-manta-ray",
+  "kind": "magic-item",
+  "name": "Cloak of the Manta Ray",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Uncommon",
+  "attunement": true,
+  "tags": [
+    "clothing",
+    "wondrous-item",
+    "outerwear"
+  ],
+  "text": "While wearing this cloak, you can breathe underwater, and you have a Swim Speed of 60 feet.",
+  "book": "srd",
+  "bodyPlacements": [
+    "shoulders"
+  ]
+}

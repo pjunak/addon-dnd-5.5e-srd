@@ -1,0 +1,39 @@
+{
+  "id": "warhorse-skeleton",
+  "kind": "monster",
+  "name": "Warhorse Skeleton",
+  "edition": "2025",
+  "book": "srd",
+  "size": "Large",
+  "type": "Large undead",
+  "creatureType": "Undead",
+  "alignment": "Lawful Evil",
+  "ac": 13,
+  "hp": "22 (3d10 + 6)",
+  "speed": "60 ft.",
+  "stats": {
+    "STR": 18,
+    "DEX": 12,
+    "CON": 15,
+    "INT": 2,
+    "WIS": 8,
+    "CHA": 5
+  },
+  "cr": "1/2",
+  "crValue": 0.5,
+  "senses": [
+    "Darkvision 60 ft."
+  ],
+  "passivePerception": 9,
+  "vulnerabilities": [
+    "bludgeoning"
+  ],
+  "damageImmunities": [
+    "poison"
+  ],
+  "conditionImmunities": [
+    "exhaustion",
+    "poisoned"
+  ],
+  "text": "## Actions\n\n### Hooves\n\nMelee Attack Roll: +6, reach 5 ft. Hit: 7 (1d6 + 4) Bludgeoning damage. If the target is a Large or smaller creature and the skeleton moved 20+ feet straight toward it immediately before the hit, the target has the Prone condition."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "paper",
+  "kind": "gear",
+  "name": "Paper",
+  "edition": "2024",
+  "cost": "2 SP",
+  "weightLb": 0,
+  "text": "One sheet of Paper can hold about 250 handwritten words.",
+  "book": "srd"
+}

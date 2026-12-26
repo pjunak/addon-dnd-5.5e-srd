@@ -1,0 +1,38 @@
+{
+  "id": "riding-horse",
+  "kind": "monster",
+  "name": "Riding Horse",
+  "edition": "2024",
+  "cr": "1/4 (XP 50; PB +2)",
+  "crValue": 0.25,
+  "creatureType": "Beast",
+  "size": "Large",
+  "type": "Large Beast",
+  "alignment": "Unaligned",
+  "ac": 11,
+  "hp": "13 (2d10 + 2)",
+  "speed": "60 ft.",
+  "speeds": {
+    "walk": 60
+  },
+  "stats": {
+    "STR": 16,
+    "DEX": 13,
+    "CON": 12,
+    "INT": 2,
+    "WIS": 11,
+    "CHA": 7
+  },
+  "traits": [
+    {
+      "name": "Senses",
+      "text": "Passive Perception 10"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    }
+  ],
+  "text": "### Actions\n\n**Hooves.** Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Bludgeoning damage.",
+  "book": "srd"
+}

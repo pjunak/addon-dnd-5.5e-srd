@@ -1,0 +1,13 @@
+{
+  "id": "dmg-hazard-heavy-precipitation",
+  "kind": "rule",
+  "name": "Heavy Precipitation",
+  "edition": "2024",
+  "book": "srd",
+  "category": "hazard",
+  "tags": [
+    "rule",
+    "hazard"
+  ],
+  "text": "Everything within an area of heavy rain or heavy snowfall is Lightly Obscured, and creatures in the area have Disadvantage on all Wisdom (Perception) checks. Heavy rain also extinguishes open flames."
+}

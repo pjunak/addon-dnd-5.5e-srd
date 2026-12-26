@@ -1,0 +1,10 @@
+{
+  "id": "vial",
+  "kind": "gear",
+  "name": "Vial",
+  "edition": "2024",
+  "cost": "1 GP",
+  "weightLb": 0,
+  "text": "A Vial holds up to 4 ounces.",
+  "book": "srd"
+}

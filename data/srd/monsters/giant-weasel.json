@@ -1,0 +1,43 @@
+{
+  "id": "giant-weasel",
+  "kind": "monster",
+  "name": "Giant Weasel",
+  "edition": "2024",
+  "cr": "1/8 (XP 25; PB +2)",
+  "crValue": 0.125,
+  "creatureType": "Beast",
+  "size": "Medium",
+  "type": "Medium Beast",
+  "alignment": "Unaligned",
+  "ac": 13,
+  "hp": "9 (2d8)",
+  "speed": "40 ft., Climb 30 ft.",
+  "speeds": {
+    "walk": 40,
+    "climb": 30
+  },
+  "stats": {
+    "STR": 11,
+    "DEX": 17,
+    "CON": 10,
+    "INT": 4,
+    "WIS": 12,
+    "CHA": 5
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Acrobatics +5, Perception +3, Stealth +5"
+    },
+    {
+      "name": "Senses",
+      "text": "Darkvision 60 ft.; Passive Perception 13"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    }
+  ],
+  "text": "### Actions\n\n**Bite.** Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Piercing damage.",
+  "book": "srd"
+}

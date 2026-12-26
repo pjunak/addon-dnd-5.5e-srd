@@ -1,0 +1,12 @@
+{
+  "id": "ranger-foe-slayer",
+  "kind": "feature",
+  "name": "Foe Slayer",
+  "edition": "2024",
+  "classId": "ranger",
+  "level": 20,
+  "localId": "foe-slayer",
+  "excerpt": "The damage die of Hunter's Mark becomes a d10.",
+  "text": "The damage die of your *Hunter's Mark* is a d10 rather than a d6.",
+  "book": "srd"
+}

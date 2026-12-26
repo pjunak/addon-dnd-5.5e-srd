@@ -1,0 +1,13 @@
+{
+  "id": "pony",
+  "kind": "mount",
+  "name": "Pony",
+  "edition": "2024",
+  "category": "Mount",
+  "cost": "30 GP",
+  "tags": [
+    "mount"
+  ],
+  "text": "**Carrying Capacity:** 225 lb.\n**Speed:** 40 ft.",
+  "book": "srd"
+}

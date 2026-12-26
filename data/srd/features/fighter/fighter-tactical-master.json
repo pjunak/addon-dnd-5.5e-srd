@@ -1,0 +1,12 @@
+{
+  "id": "fighter-tactical-master",
+  "kind": "feature",
+  "name": "Tactical Master",
+  "edition": "2024",
+  "classId": "fighter",
+  "level": 9,
+  "localId": "tactical-master",
+  "excerpt": "When you attack with a weapon whose mastery property you can use, swap that property for Push, Sap or Slow for that attack.",
+  "text": "When you attack with a weapon whose mastery property you can use, you can replace that property with the Push, Sap, or Slow property for that attack.",
+  "book": "srd"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "navigators-tools",
+  "kind": "tool",
+  "name": "Navigator's Tools",
+  "edition": "2024",
+  "cost": "25 GP",
+  "type": "Other Tools",
+  "ability": "Wisdom",
+  "weight": "2 lb.",
+  "weightLb": 2,
+  "text": "**Utilize:** Plot a course (DC 10), or determine position by stargazing (DC 15)",
+  "book": "srd"
+}

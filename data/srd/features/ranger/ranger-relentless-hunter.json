@@ -1,0 +1,12 @@
+{
+  "id": "ranger-relentless-hunter",
+  "kind": "feature",
+  "name": "Relentless Hunter",
+  "edition": "2024",
+  "classId": "ranger",
+  "level": 13,
+  "localId": "relentless-hunter",
+  "excerpt": "Taking damage can't break your Concentration on Hunter's Mark.",
+  "text": "Taking damage can't break your Concentration on *Hunter's Mark*.",
+  "book": "srd"
+}

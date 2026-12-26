@@ -1,0 +1,43 @@
+{
+  "id": "weasel",
+  "kind": "monster",
+  "name": "Weasel",
+  "edition": "2024",
+  "cr": "0 (XP 10; PB +2)",
+  "crValue": 0,
+  "creatureType": "Beast",
+  "size": "Tiny",
+  "type": "Tiny Beast",
+  "alignment": "Unaligned",
+  "ac": 13,
+  "hp": "1 (1d4 − 1)",
+  "speed": "30 ft., Climb 30 ft.",
+  "speeds": {
+    "walk": 30,
+    "climb": 30
+  },
+  "stats": {
+    "STR": 3,
+    "DEX": 16,
+    "CON": 8,
+    "INT": 2,
+    "WIS": 12,
+    "CHA": 3
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Acrobatics +5, Perception +3, Stealth +5"
+    },
+    {
+      "name": "Senses",
+      "text": "Darkvision 60 ft.; Passive Perception 13"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    }
+  ],
+  "text": "",
+  "book": "srd"
+}

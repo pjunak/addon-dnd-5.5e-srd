@@ -1,0 +1,19 @@
+{
+  "id": "mantle-of-spell-resistance",
+  "kind": "magic-item",
+  "name": "Mantle of Spell Resistance",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Rare",
+  "attunement": true,
+  "tags": [
+    "clothing",
+    "wondrous-item",
+    "outerwear"
+  ],
+  "text": "You have Advantage on saving throws against spells while you wear this cloak.",
+  "book": "srd",
+  "bodyPlacements": [
+    "shoulders"
+  ]
+}

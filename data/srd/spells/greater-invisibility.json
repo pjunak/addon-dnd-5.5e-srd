@@ -1,0 +1,25 @@
+{
+  "id": "greater-invisibility",
+  "kind": "spell",
+  "name": "Greater Invisibility",
+  "edition": "2024",
+  "level": 4,
+  "school": "Illusion",
+  "classes": [
+    "bard",
+    "sorcerer",
+    "wizard"
+  ],
+  "ritual": false,
+  "concentration": true,
+  "castingTime": "Action",
+  "range": "Touch",
+  "components": [
+    "V",
+    "S"
+  ],
+  "material": "",
+  "duration": "Concentration, up to 1 minute",
+  "text": "A creature you touch has the Invisible condition until the spell ends.",
+  "book": "srd"
+}

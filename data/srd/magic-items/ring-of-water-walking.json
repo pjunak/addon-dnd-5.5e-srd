@@ -1,0 +1,17 @@
+{
+  "id": "ring-of-water-walking",
+  "kind": "magic-item",
+  "name": "Ring of Water Walking",
+  "edition": "2024",
+  "itemType": "Ring",
+  "rarity": "Uncommon",
+  "attunement": false,
+  "tags": [
+    "ring"
+  ],
+  "text": "While wearing this ring, you cast [[Water Walk|spell]] from it, targeting only yourself.",
+  "book": "srd",
+  "bodyPlacements": [
+    "other"
+  ]
+}

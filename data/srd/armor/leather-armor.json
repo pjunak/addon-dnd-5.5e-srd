@@ -1,0 +1,21 @@
+{
+  "id": "leather-armor",
+  "kind": "armor",
+  "name": "Leather Armor",
+  "edition": "2024",
+  "armorType": "light",
+  "baseAC": 11,
+  "dexCap": null,
+  "acBonus": 0,
+  "strReq": 0,
+  "stealthDisadvantage": false,
+  "weight": "10 lb.",
+  "weightLb": 10,
+  "cost": "10 GP",
+  "_acSource": "11 + Dex modifier",
+  "text": "Takes 1 minute to don or doff.",
+  "book": "srd",
+  "bodyPlacements": [
+    "body"
+  ]
+}

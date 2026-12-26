@@ -1,0 +1,15 @@
+{
+  "id": "sled",
+  "kind": "mount",
+  "name": "Sled",
+  "edition": "2024",
+  "category": "Vehicle",
+  "cost": "20 GP",
+  "weight": "300 lb.",
+  "weightLb": 300,
+  "tags": [
+    "vehicle"
+  ],
+  "text": "An animal pulling a carriage, cart, chariot, sled, or wagon can move weight up to five times its base carrying capacity, including the weight of the vehicle.",
+  "book": "srd"
+}

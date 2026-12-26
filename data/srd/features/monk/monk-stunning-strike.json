@@ -1,0 +1,12 @@
+{
+  "id": "monk-stunning-strike",
+  "kind": "feature",
+  "name": "Stunning Strike",
+  "edition": "2024",
+  "classId": "monk",
+  "level": 5,
+  "localId": "stunning-strike",
+  "excerpt": "Once per turn on a hit with a Monk weapon or Unarmed Strike, spend 1 Focus Point: Constitution save or Stunned until your next turn starts. On a success, Speed is halved and the next attack against the target has Advantage until then.",
+  "text": "Once per turn when you hit a creature with a Monk weapon or an Unarmed Strike, you can expend 1 Focus Point to attempt a stunning strike. The target must make a Constitution saving throw. On a failed save, the target has the Stunned condition until the start of your next turn. On a successful save, the target’s Speed is halved until the start of your next turn, and the next attack roll made against the target before then has Advantage.",
+  "book": "srd"
+}

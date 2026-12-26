@@ -1,0 +1,32 @@
+{
+  "id": "invocation-one-with-shadows",
+  "kind": "feature",
+  "name": "One with Shadows",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 5,
+  "localId": "one-with-shadows",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 5+ Warlock",
+    "level": 5
+  },
+  "grants": {
+    "castingAbility": {
+      "fixed": "CHA"
+    },
+    "spells": [
+      {
+        "ids": [
+          "invisibility"
+        ],
+        "classId": "warlock",
+        "alwaysPrepared": true,
+        "atWill": true
+      }
+    ]
+  },
+  "excerpt": "While in Dim Light or Darkness, cast Invisibility on yourself without expending a spell slot.",
+  "text": "While you’re in an area of Dim Light or Darkness, you can cast Invisibility on yourself without expending a spell slot.",
+  "book": "srd"
+}

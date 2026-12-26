@@ -1,0 +1,14 @@
+{
+  "id": "basket",
+  "kind": "gear",
+  "name": "Basket",
+  "edition": "2024",
+  "cost": "4 SP",
+  "weight": "2 lb.",
+  "weightLb": 2,
+  "container": {
+    "capacityLb": 40
+  },
+  "text": "A Basket holds up to 40 pounds within 2 cubic feet.",
+  "book": "srd"
+}

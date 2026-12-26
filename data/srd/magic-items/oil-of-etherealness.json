@@ -1,0 +1,14 @@
+{
+  "id": "oil-of-etherealness",
+  "kind": "magic-item",
+  "name": "Oil of Etherealness",
+  "edition": "2024",
+  "itemType": "Potion",
+  "rarity": "Rare",
+  "attunement": false,
+  "tags": [
+    "potion"
+  ],
+  "text": "One vial of this oil can cover one Medium or smaller creature, along with the equipment it’s wearing and carrying (one additional vial is required for each size category above Medium). Applying the oil takes 10 minutes. The affected creature then gains the effect of the [[Etherealness|spell]] spell for 1 hour.\n\nBeads of this cloudy, gray oil form on the outside of its container and quickly evaporate.",
+  "book": "srd"
+}

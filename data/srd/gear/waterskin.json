@@ -1,0 +1,11 @@
+{
+  "id": "waterskin",
+  "kind": "gear",
+  "name": "Waterskin",
+  "edition": "2024",
+  "cost": "2 SP",
+  "weight": "5 lb.",
+  "weightLb": 5,
+  "text": "A Waterskin holds up to 4 pints. If you don't drink sufficient water, you risk dehydration (see \"Rules Glossary\").",
+  "book": "srd"
+}

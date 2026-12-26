@@ -1,0 +1,10 @@
+{
+  "id": "ink-pen",
+  "kind": "gear",
+  "name": "Ink Pen",
+  "edition": "2024",
+  "cost": "2 CP",
+  "weightLb": 0,
+  "text": "Using [[Ink|gear]], an Ink Pen is used to write or draw.",
+  "book": "srd"
+}

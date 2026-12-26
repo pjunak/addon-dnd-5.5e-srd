@@ -1,0 +1,22 @@
+{
+  "id": "monk-disciplined-survivor",
+  "kind": "feature",
+  "name": "Disciplined Survivor",
+  "edition": "2024",
+  "classId": "monk",
+  "level": 14,
+  "localId": "disciplined-survivor",
+  "grants": {
+    "savingThrows": [
+      "STR",
+      "DEX",
+      "CON",
+      "INT",
+      "WIS",
+      "CHA"
+    ]
+  },
+  "excerpt": "Proficiency in all saving throws. When you fail a saving throw, spend 1 Focus Point to reroll it and use the new roll.",
+  "text": "Your physical and mental discipline grant you proficiency in all saving throws.\n\nAdditionally, whenever you make a saving throw and fail, you can expend 1 Focus Point to reroll it, and you must use the new roll.",
+  "book": "srd"
+}

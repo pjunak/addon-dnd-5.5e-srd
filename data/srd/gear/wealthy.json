@@ -1,0 +1,9 @@
+{
+  "id": "wealthy",
+  "kind": "gear",
+  "name": "Wealthy",
+  "edition": "2024",
+  "cost": "4 GP",
+  "text": "You're accustomed to the finer things in life and might have servants.",
+  "book": "srd"
+}

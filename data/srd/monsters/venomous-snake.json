@@ -1,0 +1,39 @@
+{
+  "id": "venomous-snake",
+  "kind": "monster",
+  "name": "Venomous Snake",
+  "edition": "2024",
+  "cr": "1/8 (XP 25; PB +2)",
+  "crValue": 0.125,
+  "creatureType": "Beast",
+  "size": "Tiny",
+  "type": "Tiny Beast",
+  "alignment": "Unaligned",
+  "ac": 12,
+  "hp": "5 (2d4)",
+  "speed": "30 ft., Swim 30 ft.",
+  "speeds": {
+    "walk": 30,
+    "swim": 30
+  },
+  "stats": {
+    "STR": 2,
+    "DEX": 15,
+    "CON": 11,
+    "INT": 1,
+    "WIS": 10,
+    "CHA": 3
+  },
+  "traits": [
+    {
+      "name": "Senses",
+      "text": "Blindsight 10 ft.; Passive Perception 10"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    }
+  ],
+  "text": "### Actions\n\n**Bite.** Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Piercing damage plus 3 (1d6) Poison damage.",
+  "book": "srd"
+}

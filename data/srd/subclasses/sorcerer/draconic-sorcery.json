@@ -1,0 +1,76 @@
+{
+  "id": "draconic-sorcery",
+  "kind": "subclass",
+  "name": "Draconic Sorcery",
+  "classId": "sorcerer",
+  "subclassLevel": 3,
+  "spells": [
+    {
+      "level": 3,
+      "ids": [
+        "alter-self",
+        "chromatic-orb",
+        "command",
+        "dragon-s-breath"
+      ],
+      "alwaysPrepared": true
+    },
+    {
+      "level": 5,
+      "ids": [
+        "fear",
+        "fly"
+      ],
+      "alwaysPrepared": true
+    },
+    {
+      "level": 7,
+      "ids": [
+        "arcane-eye",
+        "charm-monster"
+      ],
+      "alwaysPrepared": true
+    },
+    {
+      "level": 9,
+      "ids": [
+        "legend-lore",
+        "summon-dragon"
+      ],
+      "alwaysPrepared": true
+    }
+  ],
+  "spellcasting": null,
+  "features": [
+    {
+      "level": 3,
+      "id": "draconic-resilience",
+      "name": "Draconic Resilience"
+    },
+    {
+      "level": 3,
+      "id": "draconic-spells",
+      "name": "Draconic Spells"
+    },
+    {
+      "level": 6,
+      "id": "elemental-affinity",
+      "name": "Elemental Affinity"
+    },
+    {
+      "level": 14,
+      "id": "dragon-wings",
+      "name": "Dragon Wings"
+    },
+    {
+      "level": 18,
+      "id": "dragon-companion",
+      "name": "Dragon Companion"
+    }
+  ],
+  "grants": {},
+  "excerpt": "Extra Hit Points and scale AC from Dexterity and Charisma, a chosen elemental resistance with Charisma added to spell damage, always-prepared draconic spells, dragon wings and a free Summon Dragon.",
+  "lore": "*Breathe the Magic of Dragons*\n\nYour innate magic comes from the gift of a dragon. Perhaps an ancient dragon facing death bequeathed some of its magical power to you or your ancestor. You might have absorbed magic from a site infused with dragons' power. Or perhaps you handled a treasure taken from a dragon's hoard that was steeped in draconic power. Or you might have a dragon for an ancestor.",
+  "text": "",
+  "book": "srd"
+}

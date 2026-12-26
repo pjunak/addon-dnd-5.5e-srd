@@ -1,0 +1,11 @@
+{
+  "id": "lantern-hooded",
+  "kind": "gear",
+  "name": "Lantern, Hooded",
+  "edition": "2024",
+  "cost": "5 GP",
+  "weight": "2 lb.",
+  "weightLb": 2,
+  "text": "A Hooded Lantern burns [[Oil|gear]] as fuel to cast Bright Light in a 30-foot radius and Dim Light for an additional 30 feet. As a Bonus Action, you can lower the hood, reducing the light to Dim Light in a 5-foot radius, or raise it again.",
+  "book": "srd"
+}

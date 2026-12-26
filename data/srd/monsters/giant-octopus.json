@@ -1,0 +1,47 @@
+{
+  "id": "giant-octopus",
+  "kind": "monster",
+  "name": "Giant Octopus",
+  "edition": "2024",
+  "cr": "1 (XP 200; PB +2)",
+  "crValue": 1,
+  "creatureType": "Beast",
+  "size": "Large",
+  "type": "Large Beast",
+  "alignment": "Unaligned",
+  "ac": 11,
+  "hp": "45 (7d10 + 7)",
+  "speed": "10 ft., Swim 60 ft.",
+  "speeds": {
+    "walk": 10,
+    "swim": 60
+  },
+  "stats": {
+    "STR": 17,
+    "DEX": 13,
+    "CON": 13,
+    "INT": 5,
+    "WIS": 10,
+    "CHA": 4
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Perception +4, Stealth +5"
+    },
+    {
+      "name": "Senses",
+      "text": "Darkvision 60 ft.; Passive Perception 14"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    },
+    {
+      "name": "Water Breathing",
+      "text": "The octopus can breathe only underwater. It can hold its breath for 1 hour outside water."
+    }
+  ],
+  "text": "### Actions\n\n**Tentacles.** Melee Attack Roll: +5, reach 10 ft. Hit: 10 (2d6 + 3) Bludgeoning damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 13) from all eight tentacles. While Grappled, the target has the Restrained condition.",
+  "book": "srd"
+}

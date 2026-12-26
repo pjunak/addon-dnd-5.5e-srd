@@ -1,0 +1,44 @@
+{
+  "id": "rogue-thieves-cant",
+  "kind": "feature",
+  "name": "Thieves' Cant",
+  "edition": "2024",
+  "classId": "rogue",
+  "level": 1,
+  "localId": "thieves-cant",
+  "excerpt": "Know Thieves' Cant and one additional language from the standard or rare language tables.",
+  "text": "You picked up various languages in the communities where you plied your roguish talents. You know Thieves' Cant and one other language of your choice, which you choose from the language tables in \"Character Creation.\"",
+  "book": "srd",
+  "grants": {
+    "languages": [
+      "thieves-cant"
+    ],
+    "choices": [
+      {
+        "id": "rogue-thieves-cant-language",
+        "type": "language",
+        "count": 1,
+        "from": [
+          "abyssal",
+          "celestial",
+          "common",
+          "common-sign-language",
+          "deep-speech",
+          "draconic",
+          "druidic",
+          "dwarvish",
+          "elvish",
+          "giant",
+          "gnomish",
+          "goblin",
+          "halfling",
+          "infernal",
+          "orc",
+          "primordial",
+          "sylvan",
+          "undercommon"
+        ]
+      }
+    ]
+  }
+}

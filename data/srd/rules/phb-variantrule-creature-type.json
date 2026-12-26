@@ -1,0 +1,13 @@
+{
+  "id": "phb-variantrule-creature-type",
+  "kind": "rule",
+  "name": "Creature Type",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "Every creature, including every player character, has a tag in the rules that identifies the type of creature it is. Most player characters are of the Humanoid type. These are the game's creature types:\n\n| Aberration | Elemental | Monstrosity |\n| --- | --- | --- |\n| Beast | Fey | Ooze |\n| Celestial | Fiend | Plant |\n| Construct | Giant | Undead |\n| Dragon | Humanoid |  |\n\nThe types don't have rules themselves, but some rules in the game affect creatures of certain types in different ways."
+}

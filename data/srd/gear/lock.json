@@ -1,0 +1,11 @@
+{
+  "id": "lock",
+  "kind": "gear",
+  "name": "Lock",
+  "edition": "2024",
+  "cost": "10 GP",
+  "weight": "1 lb.",
+  "weightLb": 1,
+  "text": "A Lock comes with a key. Without the key, a creature can use [[Thieves’ Tools|tool]] to pick this Lock with a successful DC 15 Dexterity (Sleight of Hand) check.",
+  "book": "srd"
+}

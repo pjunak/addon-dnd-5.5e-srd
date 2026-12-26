@@ -1,0 +1,13 @@
+{
+  "id": "cobblers-tools",
+  "kind": "tool",
+  "name": "Cobbler's Tools",
+  "edition": "2024",
+  "cost": "5 GP",
+  "type": "Artisan's Tools",
+  "ability": "Dexterity",
+  "weight": "5 lb.",
+  "weightLb": 5,
+  "text": "**Utilize:** Modify footwear to give Advantage on the wearer's next Dexterity (Acrobatics) check (DC 10)\n\n**Craft:** Climber's Kit",
+  "book": "srd"
+}

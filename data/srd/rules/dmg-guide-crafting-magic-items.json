@@ -1,0 +1,13 @@
+{
+  "id": "dmg-guide-crafting-magic-items",
+  "kind": "rule",
+  "name": "DM Guidance: Crafting Magic Items",
+  "edition": "2024",
+  "category": "dm-guidance",
+  "tags": [
+    "rule",
+    "guide"
+  ],
+  "text": "\"Equipment\" contains rules on brewing *Potions of Healing* and scribing *Spell Scrolls*. To create other magic items, follow the rules below. In these rules, \"you\" refers to the character crafting the magic item.\n\n## Arcana Proficiency\n\nTo craft a magic item, you and any assistants must have proficiency in the Arcana skill.\n\n## Tools\n\nThe Magic Item Tools table lists which tool is required to make a magic item of each category. You must use the required tool to make an item and have proficiency with that tool. Any assistants must also have proficiency with it. For more information on the tools, see \"Equipment.\"\n\n**Magic Item Tools**\n\n| Item Category | Required Tool |\n| --- | --- |\n| Armor | Leatherworker's Tools, Smith's Tools, or Weaver's Tools depending on the kind of armor as noted in the tools' descriptions |\n| Potion | Alchemist's Supplies or Herbalism Kit |\n| Ring | Jeweler's Tools |\n| Rod | Woodcarver's Tools |\n| Scroll | Calligrapher's Supplies |\n| Staff | Woodcarver's Tools |\n| Wand | Woodcarver's Tools |\n| Weapon | Leatherworker's Tools, Smith's Tools, or Woodcarver's Tools depending on the kind of weapon as noted in the tools' descriptions |\n| Wondrous Item | Tinker's Tools or the tool required to make the nonmagical item on which the magic item is based |\n\n### Spells\n\nIf a magic item allows its user to cast any spells from it, you must have all those spells prepared every day you spend crafting the item.",
+  "book": "srd"
+}

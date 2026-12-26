@@ -1,0 +1,12 @@
+{
+  "id": "bard-superior-inspiration",
+  "kind": "feature",
+  "name": "Superior Inspiration",
+  "edition": "2024",
+  "classId": "bard",
+  "level": 18,
+  "localId": "superior-inspiration",
+  "excerpt": "When you roll Initiative, regain expended Bardic Inspiration uses until you have two.",
+  "text": "When you roll Initiative, you regain expended uses of Bardic Inspiration until you have two if you have fewer than that.",
+  "book": "srd"
+}

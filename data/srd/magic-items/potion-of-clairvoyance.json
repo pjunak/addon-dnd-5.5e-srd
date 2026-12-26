@@ -1,0 +1,14 @@
+{
+  "id": "potion-of-clairvoyance",
+  "kind": "magic-item",
+  "name": "Potion of Clairvoyance",
+  "edition": "2024",
+  "itemType": "Potion",
+  "rarity": "Rare",
+  "attunement": false,
+  "tags": [
+    "potion"
+  ],
+  "text": "When you drink this potion, you gain the effect of the [[Clairvoyance|spell]] spell (no Concentration required).\n\nAn eyeball bobs in this potion’s yellowish liquid but vanishes when the potion is opened.",
+  "book": "srd"
+}

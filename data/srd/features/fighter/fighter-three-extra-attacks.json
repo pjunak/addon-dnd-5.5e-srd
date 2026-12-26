@@ -1,0 +1,12 @@
+{
+  "id": "fighter-three-extra-attacks",
+  "kind": "feature",
+  "name": "Three Extra Attacks",
+  "edition": "2024",
+  "classId": "fighter",
+  "level": 20,
+  "localId": "three-extra-attacks",
+  "excerpt": "Attack four times instead of three when you take the Attack action on your turn.",
+  "text": "You can attack four times instead of once whenever you take the Attack action on your turn.",
+  "book": "srd"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "cleric-divine-intervention",
+  "kind": "feature",
+  "name": "Divine Intervention",
+  "edition": "2024",
+  "classId": "cleric",
+  "level": 10,
+  "localId": "divine-intervention",
+  "grants": {
+    "resources": [
+      {
+        "key": "divine-intervention",
+        "name": "Divine Intervention",
+        "fixed": 1,
+        "recharge": "long"
+      }
+    ]
+  },
+  "excerpt": "Magic action: cast a Cleric spell of level 5 or lower (not one cast as a Reaction) without a slot or Material components. Usable once per Long Rest.",
+  "text": "You can call on your deity or pantheon to intervene on your behalf. As a Magic action, choose any Cleric spell of level 5 or lower that doesn’t require a Reaction to cast. As part of the same action, you cast that spell without expending a spell slot or needing Material components. You can’t use this feature again until you finish a Long Rest.",
+  "book": "srd"
+}

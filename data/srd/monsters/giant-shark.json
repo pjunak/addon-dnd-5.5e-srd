@@ -1,0 +1,47 @@
+{
+  "id": "giant-shark",
+  "kind": "monster",
+  "name": "Giant Shark",
+  "edition": "2024",
+  "cr": "5 (XP 1,800; PB +3)",
+  "crValue": 5,
+  "creatureType": "Beast",
+  "size": "Huge",
+  "type": "Huge Beast",
+  "alignment": "Unaligned",
+  "ac": 13,
+  "hp": "92 (8d12 + 40)",
+  "speed": "5 ft., Swim 60 ft.",
+  "speeds": {
+    "walk": 5,
+    "swim": 60
+  },
+  "stats": {
+    "STR": 23,
+    "DEX": 11,
+    "CON": 21,
+    "INT": 1,
+    "WIS": 10,
+    "CHA": 5
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Perception +3"
+    },
+    {
+      "name": "Senses",
+      "text": "Blindsight 60 ft.; Passive Perception 13"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    },
+    {
+      "name": "Water Breathing",
+      "text": "The shark can breathe only underwater."
+    }
+  ],
+  "text": "### Actions\n\n**Bite.** Melee Attack Roll: +9 (with Advantage if the target doesn’t have all its Hit Points), reach 5 ft. Hit: 22 (3d10 + 6) Piercing damage.",
+  "book": "srd"
+}

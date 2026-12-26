@@ -1,0 +1,17 @@
+{
+  "id": "ring-of-jumping",
+  "kind": "magic-item",
+  "name": "Ring of Jumping",
+  "edition": "2024",
+  "itemType": "Ring",
+  "rarity": "Uncommon",
+  "attunement": true,
+  "tags": [
+    "ring"
+  ],
+  "text": "While wearing this ring, you can cast [[Jump|spell]] from it, but can target only yourself when you do so.",
+  "book": "srd",
+  "bodyPlacements": [
+    "other"
+  ]
+}

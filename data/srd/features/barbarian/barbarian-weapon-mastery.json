@@ -1,0 +1,57 @@
+{
+  "id": "barbarian-weapon-mastery",
+  "kind": "feature",
+  "name": "Weapon Mastery",
+  "edition": "2024",
+  "classId": "barbarian",
+  "level": 1,
+  "localId": "weapon-mastery",
+  "grants": {
+    "choices": [
+      {
+        "id": "barbarian-weapon-mastery-weapons",
+        "type": "weaponMastery",
+        "count": 2,
+        "countByLevel": {
+          "1": 2,
+          "4": 3,
+          "10": 4
+        },
+        "from": [
+          "battleaxe",
+          "club",
+          "dagger",
+          "flail",
+          "glaive",
+          "greataxe",
+          "greatclub",
+          "greatsword",
+          "halberd",
+          "handaxe",
+          "javelin",
+          "lance",
+          "light-hammer",
+          "longsword",
+          "mace",
+          "maul",
+          "morningstar",
+          "pike",
+          "quarterstaff",
+          "rapier",
+          "scimitar",
+          "shortsword",
+          "sickle",
+          "spear",
+          "trident",
+          "war-pick",
+          "warhammer",
+          "whip"
+        ],
+        "changeOn": "longRest"
+      }
+    ]
+  },
+  "excerpt": "Use the mastery properties of two kinds of Simple or Martial Melee weapons (three at level 4, four at level 10); change one choice after each Long Rest.",
+  "text": "Your training with weapons allows you to use the mastery properties of two kinds of Simple or Martial Melee weapons of your choice, such as Greataxes and Handaxes. Whenever you finish a Long Rest, you can practice weapon drills and change one of those weapon choices.\n\nWhen you reach certain Barbarian levels, you gain the ability to use the mastery properties of more kinds of weapons, as shown in the Weapon Mastery column of the Barbarian Features table.",
+  "book": "srd"
+}

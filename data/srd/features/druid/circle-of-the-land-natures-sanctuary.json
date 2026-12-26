@@ -1,0 +1,13 @@
+{
+  "id": "circle-of-the-land-natures-sanctuary",
+  "kind": "feature",
+  "name": "Nature’s Sanctuary",
+  "edition": "2024",
+  "classId": "druid",
+  "subclassId": "circle-of-the-land",
+  "level": 14,
+  "localId": "natures-sanctuary",
+  "excerpt": "Magic action, spend a Wild Shape use: 15-foot Cube within 120 ft for 1 minute; you and allies in it have Half Cover, and allies gain your Nature's Ward Resistance. Bonus Action: move it up to 60 ft.",
+  "text": "As a Magic action, you can expend a use of your Wild Shape and cause spectral trees and vines to appear in a 15-foot Cube on the ground within 120 feet of yourself. They last there for 1 minute or until you have the Incapacitated condition or die. You and your allies have Half Cover while in that area, and your allies gain the current Resistance of your Nature’s Ward while there.\n\nAs a Bonus Action, you can move the Cube up to 60 feet to ground within 120 feet of yourself.",
+  "book": "srd"
+}

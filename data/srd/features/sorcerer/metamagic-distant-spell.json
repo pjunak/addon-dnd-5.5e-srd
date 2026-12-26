@@ -1,0 +1,16 @@
+{
+  "id": "metamagic-distant-spell",
+  "kind": "feature",
+  "name": "Distant Spell",
+  "edition": "2024",
+  "classId": "sorcerer",
+  "level": 2,
+  "localId": "distant-spell",
+  "category": "metamagic",
+  "prerequisite": {
+    "cost": "1 Sorcery Point"
+  },
+  "excerpt": "1 Sorcery Point: double the range of a spell with range 5 feet or more, or give a Touch spell a range of 30 feet.",
+  "text": "When you cast a spell that has a range of at least 5 feet, you can spend 1 Sorcery Point to double the spell’s range. Or when you cast a spell that has a range of Touch, you can spend 1 Sorcery Point to make the spell’s range 30 feet.",
+  "book": "srd"
+}

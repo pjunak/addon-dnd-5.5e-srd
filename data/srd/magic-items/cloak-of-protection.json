@@ -1,0 +1,19 @@
+{
+  "id": "cloak-of-protection",
+  "kind": "magic-item",
+  "name": "Cloak of Protection",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Uncommon",
+  "attunement": true,
+  "tags": [
+    "clothing",
+    "wondrous-item",
+    "outerwear"
+  ],
+  "text": "You gain a +1 bonus to Armor Class and saving throws while you wear this cloak.",
+  "book": "srd",
+  "bodyPlacements": [
+    "shoulders"
+  ]
+}

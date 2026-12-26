@@ -1,0 +1,46 @@
+{
+  "id": "champion",
+  "kind": "subclass",
+  "name": "Champion",
+  "classId": "fighter",
+  "subclassLevel": 3,
+  "spells": [],
+  "spellcasting": null,
+  "features": [
+    {
+      "level": 3,
+      "id": "improved-critical",
+      "name": "Improved Critical"
+    },
+    {
+      "level": 3,
+      "id": "remarkable-athlete",
+      "name": "Remarkable Athlete"
+    },
+    {
+      "level": 7,
+      "id": "additional-fighting-style",
+      "name": "Additional Fighting Style"
+    },
+    {
+      "level": 10,
+      "id": "heroic-warrior",
+      "name": "Heroic Warrior"
+    },
+    {
+      "level": 15,
+      "id": "superior-critical",
+      "name": "Superior Critical"
+    },
+    {
+      "level": 18,
+      "id": "survivor",
+      "name": "Survivor"
+    }
+  ],
+  "grants": {},
+  "excerpt": "Critical hits on a 19 or 20, later 18 to 20, Advantage on Initiative and Athletics, a second Fighting Style, automatic Heroic Inspiration, and strong death-save and Bloodied healing resilience.",
+  "lore": "*Pursue Physical Excellence in Combat*\n\nA Champion focuses on the development of martial prowess in a relentless pursuit of victory. Champions combine rigorous training with physical excellence to deal devastating blows, withstand peril, and garner glory. Whether in athletic contests or bloody battle, Champions strive for the crown of the victor.",
+  "text": "",
+  "book": "srd"
+}

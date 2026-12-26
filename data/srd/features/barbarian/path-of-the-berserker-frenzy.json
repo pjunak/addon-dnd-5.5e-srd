@@ -1,0 +1,13 @@
+{
+  "id": "path-of-the-berserker-frenzy",
+  "kind": "feature",
+  "name": "Frenzy",
+  "edition": "2024",
+  "classId": "barbarian",
+  "subclassId": "path-of-the-berserker",
+  "level": 3,
+  "localId": "frenzy",
+  "excerpt": "If you use Reckless Attack while raging, the first target you hit on your turn with a Strength-based attack takes extra damage: d6s equal to your Rage Damage bonus, of the attack's damage type.",
+  "text": "If you use Reckless Attack while your Rage is active, you deal extra damage to the first target you hit on your turn with a Strength-based attack. To determine the extra damage, roll a number of d6s equal to your Rage Damage bonus, and add them together. The damage has the same type as the weapon or Unarmed Strike used for the attack.",
+  "book": "srd"
+}

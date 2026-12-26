@@ -1,0 +1,11 @@
+{
+  "id": "bucket",
+  "kind": "gear",
+  "name": "Bucket",
+  "edition": "2024",
+  "cost": "5 CP",
+  "weight": "2 lb.",
+  "weightLb": 2,
+  "text": "A Bucket holds up to half a cubic foot of contents.",
+  "book": "srd"
+}

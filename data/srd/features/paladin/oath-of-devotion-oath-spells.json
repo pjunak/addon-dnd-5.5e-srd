@@ -1,0 +1,13 @@
+{
+  "id": "oath-of-devotion-oath-spells",
+  "kind": "feature",
+  "name": "Oath Spells",
+  "edition": "2024",
+  "classId": "paladin",
+  "subclassId": "oath-of-devotion",
+  "level": 3,
+  "localId": "oath-spells",
+  "excerpt": "Always-prepared oath spells gained at Paladin levels 3, 5, 9, 13 and 17.",
+  "text": "The magic of your oath ensures you always have certain spells ready; when you reach a Paladin level specified in the Oath of Devotion Spells table, you thereafter always have the listed spells prepared.\n\n**Oath of Devotion Spells**\n\n| Paladin Level | Spells |\n| --- | --- |\n| 3 | Protection from Evil and Good, Shield of Faith |\n| 5 | Aid, Zone of Truth |\n| 9 | Beacon of Hope, Dispel Magic |\n| 13 | Freedom of Movement, Guardian of Faith |\n| 17 | Commune, Flame Strike |",
+  "book": "srd"
+}

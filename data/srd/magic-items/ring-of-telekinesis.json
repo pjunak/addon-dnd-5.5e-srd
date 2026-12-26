@@ -1,0 +1,17 @@
+{
+  "id": "ring-of-telekinesis",
+  "kind": "magic-item",
+  "name": "Ring of Telekinesis",
+  "edition": "2024",
+  "itemType": "Ring",
+  "rarity": "Very Rare",
+  "attunement": true,
+  "tags": [
+    "ring"
+  ],
+  "text": "While wearing this ring, you can cast [[Telekinesis|spell]] from it.",
+  "book": "srd",
+  "bodyPlacements": [
+    "other"
+  ]
+}

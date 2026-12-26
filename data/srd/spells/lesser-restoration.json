@@ -1,0 +1,27 @@
+{
+  "id": "lesser-restoration",
+  "kind": "spell",
+  "name": "Lesser Restoration",
+  "edition": "2024",
+  "level": 2,
+  "school": "Abjuration",
+  "classes": [
+    "bard",
+    "cleric",
+    "druid",
+    "paladin",
+    "ranger"
+  ],
+  "ritual": false,
+  "concentration": false,
+  "castingTime": "Bonus Action",
+  "range": "Touch",
+  "components": [
+    "V",
+    "S"
+  ],
+  "material": "",
+  "duration": "Instantaneous",
+  "text": "You touch a creature and end one condition on it: Blinded, Deafened, Paralyzed, or Poisoned.",
+  "book": "srd"
+}

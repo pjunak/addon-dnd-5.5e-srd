@@ -1,0 +1,19 @@
+{
+  "id": "circlet-of-blasting",
+  "kind": "magic-item",
+  "name": "Circlet of Blasting",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Uncommon",
+  "attunement": false,
+  "tags": [
+    "clothing",
+    "wondrous-item",
+    "head"
+  ],
+  "text": "While wearing this circlet, you can cast [[Scorching Ray|spell]] with it (+5 to hit). The circlet can’t cast this spell again until the next dawn.",
+  "book": "srd",
+  "bodyPlacements": [
+    "head"
+  ]
+}

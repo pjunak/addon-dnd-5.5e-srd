@@ -1,0 +1,43 @@
+{
+  "id": "giant-venomous-snake",
+  "kind": "monster",
+  "name": "Giant Venomous Snake",
+  "edition": "2024",
+  "cr": "1/4 (XP 50; PB +2)",
+  "crValue": 0.25,
+  "creatureType": "Beast",
+  "size": "Medium",
+  "type": "Medium Beast",
+  "alignment": "Unaligned",
+  "ac": 14,
+  "hp": "11 (2d8 + 2)",
+  "speed": "40 ft., Swim 40 ft.",
+  "speeds": {
+    "walk": 40,
+    "swim": 40
+  },
+  "stats": {
+    "STR": 10,
+    "DEX": 18,
+    "CON": 13,
+    "INT": 2,
+    "WIS": 10,
+    "CHA": 3
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Perception +2"
+    },
+    {
+      "name": "Senses",
+      "text": "Blindsight 10 ft.; Passive Perception 12"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    }
+  ],
+  "text": "### Actions\n\n**Bite.** Melee Attack Roll: +6, reach 10 ft. Hit: 6 (1d4 + 4) Piercing damage plus 4 (1d8) Poison damage.",
+  "book": "srd"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "circle-of-the-land-natures-ward",
+  "kind": "feature",
+  "name": "Nature’s Ward",
+  "edition": "2024",
+  "classId": "druid",
+  "subclassId": "circle-of-the-land",
+  "level": 10,
+  "localId": "natures-ward",
+  "grants": {
+    "conditionImmunities": [
+      "poisoned"
+    ],
+    "choicePackages": [
+      {
+        "choiceId": "circle-of-the-land-terrain",
+        "options": {
+          "arid": {
+            "resistances": [
+              "fire"
+            ]
+          },
+          "polar": {
+            "resistances": [
+              "cold"
+            ]
+          },
+          "temperate": {
+            "resistances": [
+              "lightning"
+            ]
+          },
+          "tropical": {
+            "resistances": [
+              "poison"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "excerpt": "Immune to Poisoned. Resistance by current land type: Arid Fire, Polar Cold, Temperate Lightning, Tropical Poison.",
+  "text": "You are immune to the Poisoned condition, and you have Resistance to a damage type associated with your current land choice in the Circle Spells feature, as shown in the Nature's Ward table.\n\n**Nature's Ward**\n\n| Land Type | Resistance | Land Type | Resistance |\n| --- | --- | --- | --- |\n| Arid | Fire | Temperate | Lightning |\n| Polar | Cold | Tropical | Poison |",
+  "book": "srd"
+}

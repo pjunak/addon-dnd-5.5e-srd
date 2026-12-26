@@ -1,0 +1,12 @@
+{
+  "id": "ranger-precise-hunter",
+  "kind": "feature",
+  "name": "Precise Hunter",
+  "edition": "2024",
+  "classId": "ranger",
+  "level": 17,
+  "localId": "precise-hunter",
+  "excerpt": "Advantage on attack rolls against the creature marked by your Hunter's Mark.",
+  "text": "You have Advantage on attack rolls against the creature marked by your *Hunter's Mark*.",
+  "book": "srd"
+}

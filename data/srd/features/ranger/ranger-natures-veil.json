@@ -1,0 +1,23 @@
+{
+  "id": "ranger-natures-veil",
+  "kind": "feature",
+  "name": "Nature's Veil",
+  "edition": "2024",
+  "classId": "ranger",
+  "level": 14,
+  "localId": "natures-veil",
+  "grants": {
+    "resources": [
+      {
+        "key": "natures-veil",
+        "name": "Nature's Veil",
+        "abilityMod": "WIS",
+        "min": 1,
+        "recharge": "long"
+      }
+    ]
+  },
+  "excerpt": "Bonus Action: become Invisible until the start of your next turn. Wisdom modifier uses (min 1) per Long Rest.",
+  "text": "You invoke spirits of nature to magically hide yourself. As a Bonus Action, you can give yourself the Invisible condition until the end of your next turn. You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.",
+  "book": "srd"
+}

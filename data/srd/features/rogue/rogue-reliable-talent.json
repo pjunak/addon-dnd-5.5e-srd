@@ -1,0 +1,12 @@
+{
+  "id": "rogue-reliable-talent",
+  "kind": "feature",
+  "name": "Reliable Talent",
+  "edition": "2024",
+  "classId": "rogue",
+  "level": 7,
+  "localId": "reliable-talent",
+  "excerpt": "On an ability check using a Skill or Tool Proficiency, you can treat a d20 roll of 9 or lower as a 10.",
+  "text": "Whenever you make an Ability Check that uses one of your Skill or Tool Proficiencies, you can treat a d20 roll of 9 or lower as a 10.",
+  "book": "srd"
+}

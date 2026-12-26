@@ -1,0 +1,16 @@
+{
+  "id": "metamagic-empowered-spell",
+  "kind": "feature",
+  "name": "Empowered Spell",
+  "edition": "2024",
+  "classId": "sorcerer",
+  "level": 2,
+  "localId": "empowered-spell",
+  "category": "metamagic",
+  "prerequisite": {
+    "cost": "1 Sorcery Point"
+  },
+  "excerpt": "1 Sorcery Point: reroll up to your Charisma modifier (minimum 1) of a spell's damage dice and use the new rolls. Can combine with another Metamagic option on the same casting.",
+  "text": "When you roll damage for a spell, you can spend 1 Sorcery Point to reroll a number of the damage dice up to your Charisma modifier (minimum of one), and you must use the new rolls.\nYou can use Empowered Spell even if you’ve already used a different Metamagic option during the casting of the spell.",
+  "book": "srd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "monk-slow-fall",
+  "kind": "feature",
+  "name": "Slow Fall",
+  "edition": "2024",
+  "classId": "monk",
+  "level": 4,
+  "localId": "slow-fall",
+  "excerpt": "Reaction when you fall: reduce the fall damage by five times your Monk level.",
+  "text": "You can take a Reaction when you fall to reduce any damage you take from the fall by an amount equal to five times your Monk level.",
+  "book": "srd"
+}

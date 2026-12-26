@@ -1,0 +1,21 @@
+{
+  "id": "bard-expertise",
+  "kind": "feature",
+  "name": "Expertise",
+  "edition": "2024",
+  "classId": "bard",
+  "level": 2,
+  "localId": "expertise",
+  "excerpt": "Choose two of your skill proficiencies and gain Expertise in them.",
+  "text": "You gain Expertise (see \"Rules Glossary\") in two of your skill proficiencies of your choice. Performance and Persuasion are recommended if you have proficiency in them.\n\nAt Bard level 9, you gain Expertise in two more of your skill proficiencies of your choice.",
+  "grants": {
+    "choices": [
+      {
+        "id": "bard-expertise",
+        "type": "expertise",
+        "count": 2
+      }
+    ]
+  },
+  "book": "srd"
+}

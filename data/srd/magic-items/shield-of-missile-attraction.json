@@ -1,0 +1,15 @@
+{
+  "id": "shield-of-missile-attraction",
+  "kind": "magic-item",
+  "name": "Shield of Missile Attraction",
+  "edition": "2024",
+  "itemType": "Armor (Shield)",
+  "rarity": "Rare",
+  "attunement": true,
+  "tags": [
+    "armor",
+    "shield"
+  ],
+  "text": "While holding this Shield, you have Resistance to damage from attacks made with Ranged weapons.\n\n***Curse.*** This Shield is cursed. Attuning to it curses you until you are targeted by a [[Remove Curse|spell]] spell or similar magic. Removing the Shield fails to end the curse on you. Whenever an attack with a Ranged weapon targets a creature within 10 feet of you, the curse causes you to become the target instead.",
+  "book": "srd"
+}

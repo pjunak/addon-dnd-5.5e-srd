@@ -1,0 +1,13 @@
+{
+  "id": "the-fiend-dark-ones-blessing",
+  "kind": "feature",
+  "name": "Dark One’s Blessing",
+  "edition": "2024",
+  "classId": "warlock",
+  "subclassId": "the-fiend",
+  "level": 3,
+  "localId": "dark-ones-blessing",
+  "excerpt": "Gain Temporary Hit Points equal to Cha modifier + Warlock level (min 1) when you reduce an enemy to 0 Hit Points, or when someone else does so within 10 feet of you.",
+  "text": "When you reduce an enemy to 0 Hit Points, you gain Temporary Hit Points equal to your Charisma modifier plus your Warlock level (minimum of 1 Temporary Hit Point). You also gain this benefit if someone else reduces an enemy within 10 feet of you to 0 Hit Points.",
+  "book": "srd"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "animalHandling",
+  "kind": "skill",
+  "name": "Animal Handling",
+  "ability": "WIS",
+  "book": "srd"
+}

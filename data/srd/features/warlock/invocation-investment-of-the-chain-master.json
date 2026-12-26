@@ -1,0 +1,18 @@
+{
+  "id": "invocation-investment-of-the-chain-master",
+  "kind": "feature",
+  "name": "Investment of the Chain Master",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 5,
+  "localId": "investment-of-the-chain-master",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 5+ Warlock, Pact of the Chain Invocation",
+    "level": 5,
+    "feature": "invocation-pact-of-the-chain"
+  },
+  "excerpt": "Your Find Familiar gains a 40-foot Fly or Swim Speed, Necrotic or Radiant damage option and your spell save DC. Bonus Action: command it to Attack. Reaction: give it Resistance against damage it takes.",
+  "text": "When you cast Find Familiar, you infuse the summoned familiar with a measure of your eldritch power, granting the creature the following benefits.\n\nAerial or Aquatic. The familiar gains either a Fly Speed or a Swim Speed (your choice) of 40 feet.\n\nQuick Attack. As a Bonus Action, you can command the familiar to take the Attack action.\n\nNecrotic or Radiant Damage. Whenever the familiar deals Bludgeoning, Piercing, or Slashing damage, you can make it deal Necrotic or Radiant damage instead.\n\nYour Save DC. If the familiar forces a creature to make a saving throw, it uses your spell save DC.\n\nResistance. When the familiar takes damage, you can take a Reaction to grant it Resistance against that damage.",
+  "book": "srd"
+}

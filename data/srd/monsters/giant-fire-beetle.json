@@ -1,0 +1,47 @@
+{
+  "id": "giant-fire-beetle",
+  "kind": "monster",
+  "name": "Giant Fire Beetle",
+  "edition": "2024",
+  "cr": "0 (XP 10; PB +2)",
+  "crValue": 0,
+  "creatureType": "Beast",
+  "size": "Small",
+  "type": "Small Beast",
+  "alignment": "Unaligned",
+  "ac": 13,
+  "hp": "4 (1d6 + 1)",
+  "speed": "30 ft., Climb 30 ft.",
+  "speeds": {
+    "walk": 30,
+    "climb": 30
+  },
+  "stats": {
+    "STR": 8,
+    "DEX": 10,
+    "CON": 12,
+    "INT": 1,
+    "WIS": 7,
+    "CHA": 3
+  },
+  "traits": [
+    {
+      "name": "Resistances",
+      "text": "Fire"
+    },
+    {
+      "name": "Senses",
+      "text": "Blindsight 30 ft.; Passive Perception 8"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    },
+    {
+      "name": "Illumination",
+      "text": "The beetle sheds Bright Light in a 10-foot radius and Dim Light for an additional 10 feet."
+    }
+  ],
+  "text": "",
+  "book": "srd"
+}

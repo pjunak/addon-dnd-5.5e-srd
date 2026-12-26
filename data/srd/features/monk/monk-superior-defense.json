@@ -1,0 +1,72 @@
+{
+  "id": "monk-superior-defense",
+  "kind": "feature",
+  "name": "Superior Defense",
+  "edition": "2024",
+  "classId": "monk",
+  "level": 18,
+  "localId": "superior-defense",
+  "activations": [
+    {
+      "id": "superior-defense",
+      "name": "Superior Defense",
+      "resource": {
+        "key": "focus-points",
+        "cost": 3
+      },
+      "modifiers": [
+        {
+          "target": "resistance",
+          "value": "acid"
+        },
+        {
+          "target": "resistance",
+          "value": "bludgeoning"
+        },
+        {
+          "target": "resistance",
+          "value": "cold"
+        },
+        {
+          "target": "resistance",
+          "value": "fire"
+        },
+        {
+          "target": "resistance",
+          "value": "lightning"
+        },
+        {
+          "target": "resistance",
+          "value": "necrotic"
+        },
+        {
+          "target": "resistance",
+          "value": "piercing"
+        },
+        {
+          "target": "resistance",
+          "value": "poison"
+        },
+        {
+          "target": "resistance",
+          "value": "psychic"
+        },
+        {
+          "target": "resistance",
+          "value": "radiant"
+        },
+        {
+          "target": "resistance",
+          "value": "slashing"
+        },
+        {
+          "target": "resistance",
+          "value": "thunder"
+        }
+      ]
+    }
+  ],
+  "excerpt": "At the start of your turn, spend 3 Focus Points for 1 minute (ends if Incapacitated): Resistance to all damage except Force.",
+  "text": "At the start of your turn, you can expend 3 Focus Points to bolster yourself against harm for 1 minute or until you have the Incapacitated condition. During that time, you have Resistance to all damage except Force damage.",
+  "book": "srd"
+}

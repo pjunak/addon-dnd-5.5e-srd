@@ -1,0 +1,202 @@
+{
+  "id": "conditions-conditions",
+  "kind": "rule",
+  "name": "Conditions",
+  "edition": "2024",
+  "category": "appendix",
+  "tags": [],
+  "text": "Conditions do not stack with themselves, except Exhaustion. The effects below summarize the published 2024 rules. Apply targeting, duration, overlapping effects and exceptions at the table.\n\n## Blinded\n\nSight-dependent checks fail. Your attacks have Disadvantage; attacks against you have Advantage.\n\n## Charmed\n\nYou cannot attack the charmer or target them with damaging abilities or magical effects. They have Advantage on social checks with you.\n\n## Deafened\n\nYou cannot hear; checks that require hearing fail.\n\n## Exhaustion\n\nEach level subtracts 2 from D20 Tests and 5 feet from Speed. Level 6 causes death. A completed Long Rest normally removes one level; apply source-specific exceptions. Spell save DCs are unchanged.\n\n## Frightened\n\nWhile the fear source is in sight, your attacks and ability checks have Disadvantage. You cannot willingly approach that source.\n\n## Grappled\n\nSpeed is 0 and cannot increase. Attacks against anyone except the grappler have Disadvantage. The grappler can move you under the carrying rules; escape and ending the grapple need adjudication.\n\n## Incapacitated\n\nNo actions, Bonus Actions or Reactions; Concentration ends. You cannot speak. Initiative rolls have Disadvantage.\n\n## Invisible\n\nInitiative rolls have Advantage. Effects requiring sight cannot target you unless their creator can see you. Your attacks have Advantage and incoming attacks have Disadvantage, except against creatures that can see you.\n\n## Paralyzed\n\nAlso Incapacitated. Speed is 0. Strength and Dexterity saves fail. Incoming attacks have Advantage; a hit from within 5 feet is critical.\n\n## Petrified\n\nAlso Incapacitated. You and nonmagical worn/carried objects become solid, weigh ten times as much, and stop aging. Speed is 0. Incoming attacks have Advantage; Strength and Dexterity saves fail. Resist all damage; immune to Poisoned.\n\n## Poisoned\n\nAttack rolls and ability checks have Disadvantage.\n\n## Prone\n\nCrawl, or spend half your Speed (round down) to stand if Speed is not 0. Your attacks have Disadvantage. Incoming attacks have Advantage within 5 feet and Disadvantage otherwise.\n\n## Restrained\n\nSpeed is 0. Your attacks and Dexterity saves have Disadvantage; incoming attacks have Advantage.\n\n## Stunned\n\nAlso Incapacitated. Strength and Dexterity saves fail; incoming attacks have Advantage. This condition alone does not reduce Speed to 0.\n\n## Unconscious\n\nAlso Incapacitated and Prone; drop held items and become unaware. Speed is 0. Strength and Dexterity saves fail. Incoming attacks have Advantage; hits from within 5 feet are critical. Prone remains after waking.\n\nThese summaries and structured facts adapt the SRD 5.2.1 and replace earlier playtest wording.\n\nThis work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+  "book": "srd",
+  "conditionDefinitions": [
+    {
+      "maximumLevel": 1,
+      "labelKey": "Blinded",
+      "id": "blinded",
+      "name": "Blinded",
+      "summary": "Sight-dependent checks fail. Your attacks have Disadvantage; attacks against you have Advantage.",
+      "rolls": [
+        {
+          "on": "attack",
+          "mode": "disadvantage"
+        }
+      ]
+    },
+    {
+      "maximumLevel": 1,
+      "labelKey": "Charmed",
+      "id": "charmed",
+      "name": "Charmed",
+      "summary": "You cannot attack the charmer or target them with damaging abilities or magical effects. They have Advantage on social checks with you."
+    },
+    {
+      "maximumLevel": 1,
+      "labelKey": "Deafened",
+      "id": "deafened",
+      "name": "Deafened",
+      "summary": "You cannot hear; checks that require hearing fail."
+    },
+    {
+      "maximumLevel": 6,
+      "labelKey": "Exhaustion",
+      "id": "exhaustion",
+      "name": "Exhaustion",
+      "terminalLevel": 6,
+      "reduceOnLongRest": true,
+      "d20PenaltyPerLevel": 2,
+      "speedPenaltyPerLevel": 5,
+      "summary": "Each level subtracts 2 from D20 Tests and 5 feet from Speed. Level 6 causes death. A completed Long Rest normally removes one level; apply source-specific exceptions. Spell save DCs are unchanged."
+    },
+    {
+      "maximumLevel": 1,
+      "labelKey": "Frightened",
+      "id": "frightened",
+      "name": "Frightened",
+      "summary": "While the fear source is in sight, your attacks and ability checks have Disadvantage. You cannot willingly approach that source.",
+      "rolls": [
+        {
+          "on": "attack",
+          "mode": "disadvantage",
+          "when": "while the source of fear is in sight"
+        },
+        {
+          "on": "check",
+          "mode": "disadvantage",
+          "when": "while the source of fear is in sight"
+        }
+      ]
+    },
+    {
+      "maximumLevel": 1,
+      "labelKey": "Grappled",
+      "id": "grappled",
+      "name": "Grappled",
+      "speedZero": true,
+      "summary": "Speed is 0 and cannot increase. Attacks against anyone except the grappler have Disadvantage. The grappler can move you under the carrying rules; escape and ending the grapple need adjudication.",
+      "rolls": [
+        {
+          "on": "attack",
+          "mode": "disadvantage",
+          "when": "against anyone other than the grappler"
+        }
+      ]
+    },
+    {
+      "maximumLevel": 1,
+      "labelKey": "Incapacitated",
+      "id": "incapacitated",
+      "name": "Incapacitated",
+      "summary": "No actions, Bonus Actions or Reactions; Concentration ends. You cannot speak. Initiative rolls have Disadvantage.",
+      "rolls": [
+        {
+          "on": "initiative",
+          "mode": "disadvantage"
+        }
+      ],
+      "endsConcentration": true
+    },
+    {
+      "maximumLevel": 1,
+      "labelKey": "Invisible",
+      "id": "invisible",
+      "name": "Invisible",
+      "summary": "Initiative rolls have Advantage. Effects requiring sight cannot target you unless their creator can see you. Your attacks have Advantage and incoming attacks have Disadvantage, except against creatures that can see you.",
+      "rolls": [
+        {
+          "on": "initiative",
+          "mode": "advantage"
+        },
+        {
+          "on": "attack",
+          "mode": "advantage",
+          "when": "against creatures that cannot see you"
+        }
+      ]
+    },
+    {
+      "maximumLevel": 1,
+      "labelKey": "Paralyzed",
+      "id": "paralyzed",
+      "name": "Paralyzed",
+      "speedZero": true,
+      "summary": "Also Incapacitated. Speed is 0. Strength and Dexterity saves fail. Incoming attacks have Advantage; a hit from within 5 feet is critical.",
+      "endsConcentration": true
+    },
+    {
+      "maximumLevel": 1,
+      "labelKey": "Petrified",
+      "id": "petrified",
+      "name": "Petrified",
+      "speedZero": true,
+      "summary": "Also Incapacitated. You and nonmagical worn/carried objects become solid, weigh ten times as much, and stop aging. Speed is 0. Incoming attacks have Advantage; Strength and Dexterity saves fail. Resist all damage; immune to Poisoned.",
+      "endsConcentration": true
+    },
+    {
+      "maximumLevel": 1,
+      "labelKey": "Poisoned",
+      "id": "poisoned",
+      "name": "Poisoned",
+      "summary": "Attack rolls and ability checks have Disadvantage.",
+      "rolls": [
+        {
+          "on": "attack",
+          "mode": "disadvantage"
+        },
+        {
+          "on": "check",
+          "mode": "disadvantage"
+        }
+      ]
+    },
+    {
+      "maximumLevel": 1,
+      "labelKey": "Prone",
+      "id": "prone",
+      "name": "Prone",
+      "summary": "Crawl, or spend half your Speed (round down) to stand if Speed is not 0. Your attacks have Disadvantage. Incoming attacks have Advantage within 5 feet and Disadvantage otherwise.",
+      "rolls": [
+        {
+          "on": "attack",
+          "mode": "disadvantage"
+        }
+      ]
+    },
+    {
+      "maximumLevel": 1,
+      "labelKey": "Restrained",
+      "id": "restrained",
+      "name": "Restrained",
+      "speedZero": true,
+      "summary": "Speed is 0. Your attacks and Dexterity saves have Disadvantage; incoming attacks have Advantage.",
+      "rolls": [
+        {
+          "on": "attack",
+          "mode": "disadvantage"
+        },
+        {
+          "on": "save",
+          "mode": "disadvantage",
+          "abilities": [
+            "DEX"
+          ]
+        }
+      ]
+    },
+    {
+      "maximumLevel": 1,
+      "labelKey": "Stunned",
+      "id": "stunned",
+      "name": "Stunned",
+      "summary": "Also Incapacitated. Strength and Dexterity saves fail; incoming attacks have Advantage. This condition alone does not reduce Speed to 0.",
+      "endsConcentration": true
+    },
+    {
+      "maximumLevel": 1,
+      "labelKey": "Unconscious",
+      "id": "unconscious",
+      "name": "Unconscious",
+      "speedZero": true,
+      "summary": "Also Incapacitated and Prone; drop held items and become unaware. Speed is 0. Strength and Dexterity saves fail. Incoming attacks have Advantage; hits from within 5 feet are critical. Prone remains after waking.",
+      "endsConcentration": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "bard-jack-of-all-trades",
+  "kind": "feature",
+  "name": "Jack of All Trades",
+  "edition": "2024",
+  "classId": "bard",
+  "level": 2,
+  "localId": "jack-of-all-trades",
+  "grants": {
+    "skillBonuses": [
+      {
+        "notProficient": true,
+        "add": "halfProficiency"
+      }
+    ]
+  },
+  "excerpt": "Add half your Proficiency Bonus (rounded down) to any ability check that does not already include your Proficiency Bonus.",
+  "text": "You can add half your Proficiency Bonus (round down) to any ability check you make that uses a skill proficiency you lack and that doesn't otherwise use your Proficiency Bonus.\n\nFor example, if you make a Strength (Athletics) check and lack Athletics proficiency, you can add half your Proficiency Bonus to the check.",
+  "book": "srd"
+}

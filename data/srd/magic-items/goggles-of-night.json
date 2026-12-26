@@ -1,0 +1,17 @@
+{
+  "id": "goggles-of-night",
+  "kind": "magic-item",
+  "name": "Goggles of Night",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Uncommon",
+  "attunement": false,
+  "tags": [
+    "wondrous-item"
+  ],
+  "text": "While wearing these dark lenses, you have Darkvision out to 60 feet. If you already have Darkvision, wearing the goggles increases its range by 60 feet.",
+  "book": "srd",
+  "bodyPlacements": [
+    "face"
+  ]
+}

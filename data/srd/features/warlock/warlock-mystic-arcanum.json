@@ -1,0 +1,76 @@
+{
+  "id": "warlock-mystic-arcanum",
+  "kind": "feature",
+  "name": "Mystic Arcanum",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 11,
+  "localId": "mystic-arcanum",
+  "grants": {
+    "spells": [
+      {
+        "id": "mystic-arcanum-6",
+        "level": 11,
+        "choose": 1,
+        "spellLevel": 6,
+        "from": {
+          "class": [
+            "warlock"
+          ]
+        },
+        "classId": "warlock",
+        "alwaysPrepared": true,
+        "free": "1/long",
+        "levelReplacements": 1
+      },
+      {
+        "id": "mystic-arcanum-7",
+        "level": 13,
+        "choose": 1,
+        "spellLevel": 7,
+        "from": {
+          "class": [
+            "warlock"
+          ]
+        },
+        "classId": "warlock",
+        "alwaysPrepared": true,
+        "free": "1/long",
+        "levelReplacements": 1
+      },
+      {
+        "id": "mystic-arcanum-8",
+        "level": 15,
+        "choose": 1,
+        "spellLevel": 8,
+        "from": {
+          "class": [
+            "warlock"
+          ]
+        },
+        "classId": "warlock",
+        "alwaysPrepared": true,
+        "free": "1/long",
+        "levelReplacements": 1
+      },
+      {
+        "id": "mystic-arcanum-9",
+        "level": 17,
+        "choose": 1,
+        "spellLevel": 9,
+        "from": {
+          "class": [
+            "warlock"
+          ]
+        },
+        "classId": "warlock",
+        "alwaysPrepared": true,
+        "free": "1/long",
+        "levelReplacements": 1
+      }
+    ]
+  },
+  "excerpt": "Cast one chosen level 6 Warlock spell once per Long Rest without a slot; gain level 7, 8 and 9 ones at Warlock levels 13, 15 and 17. Replace one arcanum spell on each Warlock level gained.",
+  "text": "Your patron grants you a magical secret called an arcanum. Choose one level 6 Warlock spell as this arcanum.\n\nYou can cast your arcanum spell once without expending a spell slot, and you must finish a Long Rest before you can cast it in this way again.\n\nAs shown in the Warlock Features table, you gain another Warlock spell of your choice that can be cast in this way when you reach Warlock levels 13 (level 7 spell), 15 (level 8 spell), and 17 (level 9 spell). You regain all uses of your Mystic Arcanum when you finish a Long Rest.\n\nWhenever you gain a Warlock level, you can replace one of your arcanum spells with another Warlock spell of the same level.",
+  "book": "srd"
+}

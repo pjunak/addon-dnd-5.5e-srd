@@ -1,0 +1,35 @@
+{
+  "id": "invocation-gift-of-the-depths",
+  "kind": "feature",
+  "name": "Gift of the Depths",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 5,
+  "localId": "gift-of-the-depths",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 5+ Warlock",
+    "level": 5
+  },
+  "grants": {
+    "speeds": {
+      "swim": "speed"
+    },
+    "castingAbility": {
+      "fixed": "CHA"
+    },
+    "spells": [
+      {
+        "ids": [
+          "water-breathing"
+        ],
+        "classId": "warlock",
+        "alwaysPrepared": true,
+        "free": "1/long"
+      }
+    ]
+  },
+  "excerpt": "Breathe underwater and gain a Swim Speed equal to your Speed. Cast Water Breathing once without a spell slot, regained on a Long Rest.",
+  "text": "You can breathe underwater, and you gain a Swim Speed equal to your Speed.\n\nYou can also cast Water Breathing once without expending a spell slot. You regain the ability to cast it in this way again when you finish a Long Rest.",
+  "book": "srd"
+}

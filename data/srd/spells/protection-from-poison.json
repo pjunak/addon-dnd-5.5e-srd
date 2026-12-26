@@ -1,0 +1,26 @@
+{
+  "id": "protection-from-poison",
+  "kind": "spell",
+  "name": "Protection from Poison",
+  "edition": "2024",
+  "level": 2,
+  "school": "Abjuration",
+  "classes": [
+    "cleric",
+    "druid",
+    "paladin",
+    "ranger"
+  ],
+  "ritual": false,
+  "concentration": false,
+  "castingTime": "Action",
+  "range": "Touch",
+  "components": [
+    "V",
+    "S"
+  ],
+  "material": "",
+  "duration": "1 hour",
+  "text": "You touch a creature and end the Poisoned condition on it. For the duration, the target has Advantage on saving throws to avoid or end the Poisoned condition, and it has Resistance to Poison damage.",
+  "book": "srd"
+}

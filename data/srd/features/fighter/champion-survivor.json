@@ -1,0 +1,20 @@
+{
+  "id": "champion-survivor",
+  "kind": "feature",
+  "name": "Survivor",
+  "edition": "2024",
+  "classId": "fighter",
+  "subclassId": "champion",
+  "level": 18,
+  "localId": "survivor",
+  "grants": {
+    "advantages": [
+      {
+        "on": "deathSave"
+      }
+    ]
+  },
+  "excerpt": "Advantage on Death Saving Throws, and a roll of 18-20 counts as a 20. At the start of each turn while Bloodied with at least 1 Hit Point, regain 5 + Constitution modifier Hit Points.",
+  "text": "You attain the pinnacle of resilience in battle, giving you these benefits.\n\n**Defy Death.** You have Advantage on Death Saving Throws. Moreover, when you roll 18–20 on a Death Saving Throw, you gain the benefit of rolling a 20 on it.\n\n**Heroic Rally.** At the start of each of your turns, you regain Hit Points equal to 5 plus your Constitution modifier if you are Bloodied and have at least 1 Hit Point.",
+  "book": "srd"
+}

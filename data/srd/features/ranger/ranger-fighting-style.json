@@ -1,0 +1,63 @@
+{
+  "id": "ranger-fighting-style",
+  "kind": "feature",
+  "name": "Fighting Style",
+  "edition": "2024",
+  "classId": "ranger",
+  "level": 2,
+  "localId": "fighting-style",
+  "excerpt": "Gain a Fighting Style feat, or instead Druidic Warrior: two Druid cantrips cast with Wisdom, swappable for another Druid cantrip at each later Ranger level.",
+  "text": "You gain a Fighting Style feat of your choice (see \"Feats\"). Instead of choosing one of those feats, you can choose the option below.\n\n**Druidic Warrior.** You learn two Druid cantrips of your choice (see the Druid class's section for a list of Druid spells). *Guidance* and *Starry Wisp* are recommended. The chosen cantrips count as Ranger spells for you, and Wisdom is your spellcasting ability for them. Whenever you gain a Ranger level, you can replace one of these cantrips with another Druid cantrip.",
+  "book": "srd",
+  "grants": {
+    "choices": [
+      {
+        "id": "ranger-fighting-style-option",
+        "type": "enumerated",
+        "count": 1,
+        "prompt": "Fighting Style training",
+        "from": [
+          "fighting-style",
+          "druidic-warrior"
+        ]
+      }
+    ],
+    "choicePackages": [
+      {
+        "choiceId": "ranger-fighting-style-option",
+        "options": {
+          "fighting-style": {
+            "choices": [
+              {
+                "id": "ranger-fighting-style-feat",
+                "type": "feat",
+                "count": 1,
+                "category": "fightingStyle"
+              }
+            ]
+          },
+          "druidic-warrior": {
+            "castingAbility": {
+              "fixed": "WIS"
+            },
+            "spells": [
+              {
+                "id": "druidic-warrior-cantrips",
+                "choose": 2,
+                "spellLevel": 0,
+                "from": {
+                  "class": [
+                    "druid"
+                  ]
+                },
+                "classId": "ranger",
+                "alwaysPrepared": true,
+                "levelReplacements": 1
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

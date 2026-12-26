@@ -1,0 +1,23 @@
+{
+  "id": "monk-unarmored-movement",
+  "kind": "feature",
+  "name": "Unarmored Movement",
+  "edition": "2024",
+  "classId": "monk",
+  "level": 2,
+  "localId": "unarmored-movement",
+  "grants": {
+    "speedBonuses": [
+      {
+        "column": "unarmored-movement",
+        "requires": {
+          "noArmor": true,
+          "noShield": true
+        }
+      }
+    ]
+  },
+  "excerpt": "Without armor or a Shield, Speed increases by 10 feet; the bonus grows at higher Monk levels per the class table.",
+  "text": "Your speed increases by 10 feet while you aren’t wearing armor or wielding a Shield. This bonus increases when you reach certain Monk levels, as shown on the Monk Features table.",
+  "book": "srd"
+}

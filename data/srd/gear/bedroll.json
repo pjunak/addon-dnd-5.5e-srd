@@ -1,0 +1,11 @@
+{
+  "id": "bedroll",
+  "kind": "gear",
+  "name": "Bedroll",
+  "edition": "2024",
+  "cost": "1 GP",
+  "weight": "7 lb.",
+  "weightLb": 7,
+  "text": "A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on saving throws against extreme cold (see \"Gameplay Toolbox\").",
+  "book": "srd"
+}

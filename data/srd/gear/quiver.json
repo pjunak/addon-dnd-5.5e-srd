@@ -1,0 +1,11 @@
+{
+  "id": "quiver",
+  "kind": "gear",
+  "name": "Quiver",
+  "edition": "2024",
+  "cost": "1 GP",
+  "weight": "1 lb.",
+  "weightLb": 1,
+  "text": "A Quiver holds up to 20 Arrows.",
+  "book": "srd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "chest",
+  "kind": "gear",
+  "name": "Chest",
+  "edition": "2024",
+  "cost": "5 GP",
+  "weight": "25 lb.",
+  "weightLb": 25,
+  "text": "A Chest holds up to 12 cubic feet of contents.",
+  "book": "srd"
+}

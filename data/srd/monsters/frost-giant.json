@@ -1,0 +1,47 @@
+{
+  "id": "frost-giant",
+  "kind": "monster",
+  "name": "Frost Giant",
+  "edition": "2024",
+  "cr": "8 (XP 3,900; PB +3)",
+  "crValue": 8,
+  "creatureType": "Giant",
+  "size": "Huge",
+  "type": "Huge Giant",
+  "alignment": "Neutral Evil",
+  "ac": 15,
+  "hp": "149 (13d12 + 65)",
+  "speed": "40 ft.",
+  "stats": {
+    "STR": 23,
+    "DEX": 9,
+    "CON": 21,
+    "INT": 9,
+    "WIS": 10,
+    "CHA": 12
+  },
+  "traits": [
+    {
+      "name": "Saving Throws",
+      "text": "Con +8, Wis +3, Cha +4"
+    },
+    {
+      "name": "Skills",
+      "text": "Athletics +9, Perception +3"
+    },
+    {
+      "name": "Immunities",
+      "text": "Cold"
+    },
+    {
+      "name": "Senses",
+      "text": "Passive Perception 13"
+    },
+    {
+      "name": "Languages",
+      "text": "Giant"
+    }
+  ],
+  "text": "### Actions\n\n**Frost Axe.** Melee Attack Roll: +9, reach 10 ft. Hit: 19 (2d12 + 6) Slashing damage plus 9 (2d8) Cold damage.\n\n**Great Bow.** Ranged Attack Roll: +9, range 150/600 ft. Hit: 17 (2d10 + 6) Piercing damage plus 7 (2d6) Cold damage, and the target’s Speed decreases by 10 feet until the end of its next turn.",
+  "book": "srd"
+}

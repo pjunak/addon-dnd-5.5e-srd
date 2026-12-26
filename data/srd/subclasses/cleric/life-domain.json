@@ -1,0 +1,76 @@
+{
+  "id": "life-domain",
+  "kind": "subclass",
+  "name": "Life Domain",
+  "classId": "cleric",
+  "subclassLevel": 3,
+  "spells": [
+    {
+      "level": 3,
+      "ids": [
+        "aid",
+        "bless",
+        "cure-wounds",
+        "lesser-restoration"
+      ],
+      "alwaysPrepared": true
+    },
+    {
+      "level": 5,
+      "ids": [
+        "mass-healing-word",
+        "revivify"
+      ],
+      "alwaysPrepared": true
+    },
+    {
+      "level": 7,
+      "ids": [
+        "aura-of-life",
+        "death-ward"
+      ],
+      "alwaysPrepared": true
+    },
+    {
+      "level": 9,
+      "ids": [
+        "greater-restoration",
+        "mass-cure-wounds"
+      ],
+      "alwaysPrepared": true
+    }
+  ],
+  "spellcasting": null,
+  "features": [
+    {
+      "level": 3,
+      "id": "disciple-of-life",
+      "name": "Disciple of Life"
+    },
+    {
+      "level": 3,
+      "id": "domain-spells",
+      "name": "Domain Spells"
+    },
+    {
+      "level": 3,
+      "id": "preserve-life",
+      "name": "Preserve Life"
+    },
+    {
+      "level": 6,
+      "id": "blessed-healer",
+      "name": "Blessed Healer"
+    },
+    {
+      "level": 17,
+      "id": "supreme-healing",
+      "name": "Supreme Healing"
+    }
+  ],
+  "grants": {},
+  "excerpt": "Always-prepared healing spells with bonus Hit Points on each heal, Channel Divinity healing for Bloodied allies, self-healing when you heal others, and maximized healing dice.",
+  "lore": "*Soothe the Hurts of the World*\n\nThe Life Domain focuses on the positive energy that helps sustain all life in the multiverse. Clerics who tap into this domain are masters of healing, using that life force to cure many hurts.\n\nExistence itself relies on the positive energy associated with this domain, so a Cleric of almost any religious tradition might choose it. This domain is particularly associated with agricultural deities, gods of healing or endurance, and gods of home and community. Religious orders of healing also seek the magic of this domain.",
+  "text": "",
+  "book": "srd"
+}

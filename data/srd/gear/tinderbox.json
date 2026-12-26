@@ -1,0 +1,11 @@
+{
+  "id": "tinderbox",
+  "kind": "gear",
+  "name": "Tinderbox",
+  "edition": "2024",
+  "cost": "5 SP",
+  "weight": "1 lb.",
+  "weightLb": 1,
+  "text": "A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a [[Candle|gear]], [[Lamp|gear]], Lantern, or [[Torch|gear]]—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute.",
+  "book": "srd"
+}

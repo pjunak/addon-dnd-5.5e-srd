@@ -1,0 +1,17 @@
+{
+  "id": "ring-of-swimming",
+  "kind": "magic-item",
+  "name": "Ring of Swimming",
+  "edition": "2024",
+  "itemType": "Ring",
+  "rarity": "Uncommon",
+  "attunement": false,
+  "tags": [
+    "ring"
+  ],
+  "text": "You have a Swim Speed of 40 feet while wearing this ring.",
+  "book": "srd",
+  "bodyPlacements": [
+    "other"
+  ]
+}

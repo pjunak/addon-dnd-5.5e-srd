@@ -1,0 +1,12 @@
+{
+  "id": "warlock-eldritch-master",
+  "kind": "feature",
+  "name": "Eldritch Master",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 20,
+  "localId": "eldritch-master",
+  "excerpt": "Magical Cunning now regains all your expended Pact Magic spell slots.",
+  "text": "When you use your Magical Cunning feature, you regain all your expended Pact Magic spell slots.",
+  "book": "srd"
+}

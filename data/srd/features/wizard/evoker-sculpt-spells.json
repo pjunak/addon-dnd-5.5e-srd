@@ -1,0 +1,13 @@
+{
+  "id": "evoker-sculpt-spells",
+  "kind": "feature",
+  "name": "Sculpt Spells",
+  "edition": "2024",
+  "classId": "wizard",
+  "subclassId": "evoker",
+  "level": 6,
+  "localId": "sculpt-spells",
+  "excerpt": "Evocation spell affecting creatures you can see: choose 1 + spell level of them to automatically succeed on their saves and take no damage even where success would halve it.",
+  "text": "You can create pockets of relative safety within the effects of your evocations. When you cast an Evocation spell that affects other creatures that you can see, you can choose a number of them equal to 1 plus the spell's level. The chosen creatures automatically succeed on their saving throws against the spell, and they take no damage if they would normally take half damage on a successful save.",
+  "book": "srd"
+}

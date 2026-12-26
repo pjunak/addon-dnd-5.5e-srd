@@ -1,0 +1,32 @@
+{
+  "id": "invocation-misty-visions",
+  "kind": "feature",
+  "name": "Misty Visions",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 2,
+  "localId": "misty-visions",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 2+ Warlock",
+    "level": 2
+  },
+  "grants": {
+    "castingAbility": {
+      "fixed": "CHA"
+    },
+    "spells": [
+      {
+        "ids": [
+          "silent-image"
+        ],
+        "classId": "warlock",
+        "alwaysPrepared": true,
+        "atWill": true
+      }
+    ]
+  },
+  "excerpt": "Cast Silent Image without expending a spell slot.",
+  "text": "You can cast Silent Image without expending a spell slot.",
+  "book": "srd"
+}

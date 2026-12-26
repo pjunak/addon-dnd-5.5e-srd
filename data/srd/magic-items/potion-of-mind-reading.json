@@ -1,0 +1,14 @@
+{
+  "id": "potion-of-mind-reading",
+  "kind": "magic-item",
+  "name": "Potion of Mind Reading",
+  "edition": "2024",
+  "itemType": "Potion",
+  "rarity": "Rare",
+  "attunement": false,
+  "tags": [
+    "potion"
+  ],
+  "text": "When you drink this potion, you gain the effect of the [[Detect Thoughts|spell]] spell (save DC 13) for 10 minutes (no Concentration required).\n\nThis potion’s dense, purple liquid has an ovoid cloud of pink floating in it.",
+  "book": "srd"
+}

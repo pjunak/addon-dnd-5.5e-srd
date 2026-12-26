@@ -1,0 +1,21 @@
+{
+  "id": "hide-armor",
+  "kind": "armor",
+  "name": "Hide Armor",
+  "edition": "2024",
+  "armorType": "medium",
+  "baseAC": 12,
+  "dexCap": 2,
+  "acBonus": 0,
+  "strReq": 0,
+  "stealthDisadvantage": false,
+  "weight": "12 lb.",
+  "weightLb": 12,
+  "cost": "10 GP",
+  "_acSource": "12 + Dex modifier (max 2)",
+  "text": "Takes 5 minutes to don and 1 minute to doff.",
+  "book": "srd",
+  "bodyPlacements": [
+    "body"
+  ]
+}

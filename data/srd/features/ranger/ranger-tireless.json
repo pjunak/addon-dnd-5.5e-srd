@@ -1,0 +1,23 @@
+{
+  "id": "ranger-tireless",
+  "kind": "feature",
+  "name": "Tireless",
+  "edition": "2024",
+  "classId": "ranger",
+  "level": 10,
+  "localId": "tireless",
+  "grants": {
+    "resources": [
+      {
+        "key": "tireless",
+        "name": "Tireless",
+        "abilityMod": "WIS",
+        "min": 1,
+        "recharge": "long"
+      }
+    ]
+  },
+  "excerpt": "Magic action: gain Temporary Hit Points equal to 1d8 plus Wisdom modifier, Wisdom modifier uses (min 1) per Long Rest. Each Short Rest also reduces Exhaustion by 1.",
+  "text": "Primal forces now help fuel you on your journeys, granting you the following benefits.\n\n**Temporary Hit Points.** As a Magic action, you can give yourself a number of Temporary Hit Points equal to 1d8 plus your Wisdom modifier (minimum of 1). You can use this action a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.\n\n**Decrease Exhaustion.** Whenever you finish a Short Rest, your Exhaustion level, if any, decreases by 1.",
+  "book": "srd"
+}

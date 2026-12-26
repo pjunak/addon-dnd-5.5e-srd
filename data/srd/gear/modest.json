@@ -1,0 +1,9 @@
+{
+  "id": "modest",
+  "kind": "gear",
+  "name": "Modest",
+  "edition": "2024",
+  "cost": "1 GP",
+  "text": "You support yourself at an average level.",
+  "book": "srd"
+}

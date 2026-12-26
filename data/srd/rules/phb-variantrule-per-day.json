@@ -1,0 +1,13 @@
+{
+  "id": "phb-variantrule-per-day",
+  "kind": "rule",
+  "name": "Per Day",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "If a rule says you can use something a certain number of times per day, that means you must finish a Long Rest to use it again after you run out of uses."
+}

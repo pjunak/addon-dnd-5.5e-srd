@@ -1,0 +1,26 @@
+{
+  "id": "druid-druidic",
+  "kind": "feature",
+  "name": "Druidic",
+  "edition": "2024",
+  "classId": "druid",
+  "level": 1,
+  "localId": "druidic",
+  "grants": {
+    "languages": [
+      "druidic"
+    ],
+    "spells": [
+      {
+        "ids": [
+          "speak-with-animals"
+        ],
+        "classId": "druid",
+        "alwaysPrepared": true
+      }
+    ]
+  },
+  "excerpt": "Know Druidic and always have Speak with Animals prepared. Hidden Druidic messages are found by Druidic speakers automatically, by others with a DC 15 Intelligence (Investigation) check, and cannot be read without magic.",
+  "text": "You know Druidic, the secret language of Druids. While learning this ancient tongue, you also unlocked the magic of communicating with animals; you always have the Speak with Animals spell prepared.\n\nYou can use Druidic to leave hidden messages. You and others who know Druidic automatically spot such a message. Others spot the message’s presence with a successful DC 15 Intelligence (Investigation) check but can’t decipher it without magic.",
+  "book": "srd"
+}

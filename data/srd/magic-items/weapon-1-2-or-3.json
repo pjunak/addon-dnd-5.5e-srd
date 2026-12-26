@@ -1,0 +1,27 @@
+{
+  "id": "weapon-1-2-or-3",
+  "kind": "magic-item",
+  "name": "Weapon, +1, +2, or +3",
+  "edition": "2024",
+  "itemType": "Weapon (Any Simple or Martial)",
+  "rarity": "Uncommon",
+  "attunement": false,
+  "characterMechanics": "complete",
+  "baseItem": {
+    "kind": "weapon",
+    "categories": [
+      "simple",
+      "martial"
+    ],
+    "bonus": [
+      1,
+      2,
+      3
+    ]
+  },
+  "tags": [
+    "weapon"
+  ],
+  "text": "You have a bonus to attack rolls and damage rolls made with this magic weapon. The bonus is determined by the weapon's rarity.",
+  "book": "srd"
+}

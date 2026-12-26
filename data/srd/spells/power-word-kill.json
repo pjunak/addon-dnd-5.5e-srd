@@ -1,0 +1,25 @@
+{
+  "id": "power-word-kill",
+  "kind": "spell",
+  "name": "Power Word Kill",
+  "edition": "2024",
+  "level": 9,
+  "school": "Enchantment",
+  "classes": [
+    "bard",
+    "sorcerer",
+    "warlock",
+    "wizard"
+  ],
+  "ritual": false,
+  "concentration": false,
+  "castingTime": "Action",
+  "range": "60 feet",
+  "components": [
+    "V"
+  ],
+  "material": "",
+  "duration": "Instantaneous",
+  "text": "You compel one creature you can see within range to die. If the target has 100 Hit Points or fewer, it dies. Otherwise, it takes 12d12 Psychic damage.",
+  "book": "srd"
+}

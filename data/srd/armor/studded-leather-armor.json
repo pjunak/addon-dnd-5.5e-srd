@@ -1,0 +1,21 @@
+{
+  "id": "studded-leather-armor",
+  "kind": "armor",
+  "name": "Studded Leather Armor",
+  "edition": "2024",
+  "armorType": "light",
+  "baseAC": 12,
+  "dexCap": null,
+  "acBonus": 0,
+  "strReq": 0,
+  "stealthDisadvantage": false,
+  "weight": "13 lb.",
+  "weightLb": 13,
+  "cost": "45 GP",
+  "_acSource": "12 + Dex modifier",
+  "text": "Takes 1 minute to don or doff.",
+  "book": "srd",
+  "bodyPlacements": [
+    "body"
+  ]
+}

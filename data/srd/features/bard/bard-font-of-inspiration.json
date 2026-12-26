@@ -1,0 +1,12 @@
+{
+  "id": "bard-font-of-inspiration",
+  "kind": "feature",
+  "name": "Font of Inspiration",
+  "edition": "2024",
+  "classId": "bard",
+  "level": 5,
+  "localId": "font-of-inspiration",
+  "excerpt": "Regain all expended Bardic Inspiration uses on a Short or Long Rest, and expend a spell slot (no action) to regain one use.",
+  "text": "You now regain all your expended uses of Bardic Inspiration when you finish a Short or Long Rest.\n\nIn addition, you can expend a spell slot (no action required) to regain one expended use of Bardic Inspiration.",
+  "book": "srd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "tent",
+  "kind": "gear",
+  "name": "Tent",
+  "edition": "2024",
+  "cost": "2 GP",
+  "weight": "20 lb.",
+  "weightLb": 20,
+  "text": "A Tent sleeps up to two Small or Medium creatures.",
+  "book": "srd"
+}

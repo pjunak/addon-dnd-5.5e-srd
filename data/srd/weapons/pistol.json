@@ -1,0 +1,27 @@
+{
+  "id": "pistol",
+  "kind": "weapon",
+  "name": "Pistol",
+  "edition": "2024",
+  "category": "martial",
+  "range": "ranged",
+  "damage": "1d10",
+  "damageType": "piercing",
+  "properties": [
+    "ammunition",
+    "loading"
+  ],
+  "versatileDamage": null,
+  "thrownRange": null,
+  "rangeNormalLong": {
+    "normal": 30,
+    "long": 90
+  },
+  "mastery": "Vex",
+  "weight": "3 lb.",
+  "weightLb": 3,
+  "cost": "250 GP",
+  "text": "",
+  "book": "srd",
+  "ammunitionType": "Bullet"
+}

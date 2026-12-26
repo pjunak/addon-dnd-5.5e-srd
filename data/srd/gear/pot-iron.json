@@ -1,0 +1,11 @@
+{
+  "id": "pot-iron",
+  "kind": "gear",
+  "name": "Pot, Iron",
+  "edition": "2024",
+  "cost": "2 GP",
+  "weight": "10 lb.",
+  "weightLb": 10,
+  "text": "An Iron Pot holds up to 1 gallon.",
+  "book": "srd"
+}

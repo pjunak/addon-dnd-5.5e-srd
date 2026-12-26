@@ -1,0 +1,12 @@
+{
+  "id": "monk-unarmored-defense",
+  "kind": "feature",
+  "name": "Unarmored Defense",
+  "edition": "2024",
+  "classId": "monk",
+  "level": 1,
+  "localId": "unarmored-defense",
+  "excerpt": "Without armor or a Shield, base AC is 10 + Dexterity modifier + Wisdom modifier.",
+  "text": "While you aren’t wearing armor or wielding a Shield, your base Armor Class equals 10 plus your Dexterity and Wisdom modifiers.",
+  "book": "srd"
+}

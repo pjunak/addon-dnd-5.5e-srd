@@ -1,0 +1,25 @@
+{
+  "id": "two-weapon-fighting",
+  "kind": "feat",
+  "name": "Two Weapon Fighting",
+  "edition": "2024",
+  "category": "fightingStyle",
+  "prerequisites": {
+    "any": [
+      {
+        "feature": "fighter-fighting-style"
+      },
+      {
+        "feature": "paladin-fighting-style"
+      },
+      {
+        "feature": "ranger-fighting-style"
+      }
+    ]
+  },
+  "repeatable": false,
+  "grants": {},
+  "excerpt": "When you make the extra attack from a Light weapon, add your ability modifier to that attack's damage if you aren't already adding it.",
+  "text": "*Prerequisite: Fighting Style Feature*\n\nWhen you make an extra attack as a result of using a weapon that has the Light property, you can add your ability modifier to the damage of that attack if you aren't already adding it to the damage.",
+  "book": "srd"
+}

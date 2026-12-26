@@ -1,0 +1,15 @@
+{
+  "id": "oil-of-taggit",
+  "kind": "poison",
+  "name": "Oil of Taggit",
+  "edition": "2024",
+  "rarity": "Rare",
+  "delivery": "Contact",
+  "cost": "400 GP",
+  "tags": [
+    "Poison",
+    "Consumable"
+  ],
+  "text": "A creature subjected to Oil of Taggit must succeed on a DC 13 Constitution saving throw or have the Poisoned condition for 24 hours. The creature also has the Unconscious condition while Poisoned in this way. It wakes up if it takes damage.",
+  "book": "srd"
+}

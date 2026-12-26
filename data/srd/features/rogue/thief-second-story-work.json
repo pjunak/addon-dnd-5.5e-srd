@@ -1,0 +1,18 @@
+{
+  "id": "thief-second-story-work",
+  "kind": "feature",
+  "name": "Second-Story Work",
+  "edition": "2024",
+  "classId": "rogue",
+  "subclassId": "thief",
+  "level": 3,
+  "localId": "second-story-work",
+  "grants": {
+    "speeds": {
+      "climb": "speed"
+    }
+  },
+  "excerpt": "Climb Speed equal to your Speed, and you can use Dexterity instead of Strength to determine jump distance.",
+  "text": "You've trained to get into especially hard-to-reach places, granting you these benefits.\n\n**Climber.** You gain a Climb Speed equal to your Speed.\n\n**Jumper.** You can determine your jump distance using your Dexterity rather than your Strength.",
+  "book": "srd"
+}

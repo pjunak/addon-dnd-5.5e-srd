@@ -1,0 +1,28 @@
+{
+  "id": "hand-crossbow",
+  "kind": "weapon",
+  "name": "Hand Crossbow",
+  "edition": "2024",
+  "category": "martial",
+  "range": "ranged",
+  "damage": "1d6",
+  "damageType": "piercing",
+  "properties": [
+    "ammunition",
+    "light",
+    "loading"
+  ],
+  "versatileDamage": null,
+  "thrownRange": null,
+  "rangeNormalLong": {
+    "normal": 30,
+    "long": 120
+  },
+  "mastery": "Vex",
+  "weight": "3 lb.",
+  "weightLb": 3,
+  "cost": "75 GP",
+  "text": "",
+  "book": "srd",
+  "ammunitionType": "Bolt"
+}

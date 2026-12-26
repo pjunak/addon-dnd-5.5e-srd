@@ -1,0 +1,12 @@
+{
+  "id": "bard-countercharm",
+  "kind": "feature",
+  "name": "Countercharm",
+  "edition": "2024",
+  "classId": "bard",
+  "level": 7,
+  "localId": "countercharm",
+  "excerpt": "Reaction: when you or a creature within 30 ft fails a saving throw against an effect that applies Charmed or Frightened, cause a reroll; the new result must be used.",
+  "text": "You can use musical notes or words of power to disrupt mind-influencing effects. If you or a creature within 30 feet of you fails a saving throw against an effect that applies the Charmed or Frightened condition, you can take a Reaction to cause the save to be rerolled, and the new roll has Advantage.",
+  "book": "srd"
+}

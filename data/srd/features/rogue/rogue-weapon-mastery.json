@@ -1,0 +1,43 @@
+{
+  "id": "rogue-weapon-mastery",
+  "kind": "feature",
+  "name": "Weapon Mastery",
+  "edition": "2024",
+  "classId": "rogue",
+  "level": 1,
+  "localId": "weapon-mastery",
+  "grants": {
+    "choices": [
+      {
+        "id": "rogue-weapon-mastery-weapons",
+        "type": "weaponMastery",
+        "count": 2,
+        "from": [
+          "club",
+          "dagger",
+          "dart",
+          "greatclub",
+          "hand-crossbow",
+          "handaxe",
+          "javelin",
+          "light-crossbow",
+          "light-hammer",
+          "mace",
+          "quarterstaff",
+          "rapier",
+          "scimitar",
+          "shortbow",
+          "shortsword",
+          "sickle",
+          "sling",
+          "spear",
+          "whip"
+        ],
+        "changeOn": "longRest"
+      }
+    ]
+  },
+  "excerpt": "Use the mastery properties of two kinds of weapons you are proficient with; after each Long Rest you can change one of those choices.",
+  "text": "Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Daggers and Shortbows. Whenever you finish a Long Rest, you can practice weapon drills and change one of those weapon choices.",
+  "book": "srd"
+}

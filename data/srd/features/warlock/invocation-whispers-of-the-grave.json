@@ -1,0 +1,32 @@
+{
+  "id": "invocation-whispers-of-the-grave",
+  "kind": "feature",
+  "name": "Whispers of the Grave",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 7,
+  "localId": "whispers-of-the-grave",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 7+ Warlock",
+    "level": 7
+  },
+  "grants": {
+    "castingAbility": {
+      "fixed": "CHA"
+    },
+    "spells": [
+      {
+        "ids": [
+          "speak-with-dead"
+        ],
+        "classId": "warlock",
+        "alwaysPrepared": true,
+        "atWill": true
+      }
+    ]
+  },
+  "excerpt": "Cast Speak with Dead without expending a spell slot.",
+  "text": "You can cast Speak with Dead without expending a spell slot.",
+  "book": "srd"
+}

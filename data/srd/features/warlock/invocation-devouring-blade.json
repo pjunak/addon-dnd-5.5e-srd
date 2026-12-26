@@ -1,0 +1,18 @@
+{
+  "id": "invocation-devouring-blade",
+  "kind": "feature",
+  "name": "Devouring Blade",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 12,
+  "localId": "devouring-blade",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 12+ Warlock, Thirsting Blade Invocation",
+    "level": 12,
+    "feature": "invocation-thirsting-blade"
+  },
+  "excerpt": "The Extra Attack from Thirsting Blade grants two extra attacks instead of one.",
+  "text": "The Extra Attack of your Thirsting Blade invocation confers two extra attacks rather than one.",
+  "book": "srd"
+}

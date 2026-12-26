@@ -1,0 +1,12 @@
+{
+  "id": "druid-improved-elemental-fury",
+  "kind": "feature",
+  "name": "Improved Elemental Fury",
+  "edition": "2024",
+  "classId": "druid",
+  "level": 15,
+  "localId": "improved-elemental-fury",
+  "excerpt": "Your chosen option improves. Potent Spellcasting: Druid cantrips with range 10 ft or more gain 300 ft of range. Primal Strike: extra damage becomes 2d8.",
+  "text": "The option you chose for Elemental Fury grows more powerful, as detailed below.\n\n**Potent Spellcasting.** When you cast a Druid cantrip with a range of 10 feet or greater, the spell’s range increases by 300 feet.\n\n**Primal Strike.** The extra damage of your Primal Strike increases to 2d8.",
+  "book": "srd"
+}

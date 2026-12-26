@@ -1,0 +1,21 @@
+{
+  "id": "ranger-expertise",
+  "kind": "feature",
+  "name": "Expertise",
+  "edition": "2024",
+  "classId": "ranger",
+  "level": 9,
+  "localId": "expertise",
+  "excerpt": "Gain Expertise in two of your Skill Proficiencies.",
+  "text": "Choose two of your Skill Proficiencies. You gain Expertise in those skills.",
+  "grants": {
+    "choices": [
+      {
+        "id": "ranger-expertise",
+        "type": "expertise",
+        "count": 2
+      }
+    ]
+  },
+  "book": "srd"
+}

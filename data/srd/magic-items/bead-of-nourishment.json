@@ -1,0 +1,14 @@
+{
+  "id": "bead-of-nourishment",
+  "kind": "magic-item",
+  "name": "Bead of Nourishment",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Common",
+  "attunement": false,
+  "tags": [
+    "wondrous-item"
+  ],
+  "text": "This flavorless, gelatinous bead dissolves on your tongue and provides as much nourishment as 1 day of [[Rations|gear]].",
+  "book": "srd"
+}

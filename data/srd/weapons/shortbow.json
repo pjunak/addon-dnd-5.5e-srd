@@ -1,0 +1,27 @@
+{
+  "id": "shortbow",
+  "kind": "weapon",
+  "name": "Shortbow",
+  "edition": "2024",
+  "category": "simple",
+  "range": "ranged",
+  "damage": "1d6",
+  "damageType": "piercing",
+  "properties": [
+    "ammunition",
+    "two-handed"
+  ],
+  "versatileDamage": null,
+  "thrownRange": null,
+  "rangeNormalLong": {
+    "normal": 80,
+    "long": 320
+  },
+  "mastery": "Vex",
+  "weight": "2 lb.",
+  "weightLb": 2,
+  "cost": "25 GP",
+  "text": "",
+  "book": "srd",
+  "ammunitionType": "Arrow"
+}

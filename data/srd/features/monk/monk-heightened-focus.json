@@ -1,0 +1,12 @@
+{
+  "id": "monk-heightened-focus",
+  "kind": "feature",
+  "name": "Heightened Focus",
+  "edition": "2024",
+  "classId": "monk",
+  "level": 10,
+  "localId": "heightened-focus",
+  "excerpt": "Flurry of Blows: 1 Focus Point for three Unarmed Strikes instead of two. Patient Defense: Focus Point use also grants Temporary Hit Points equal to two Martial Arts dice. Step of the Wind: Focus Point use lets you carry a willing Large or smaller creature within 5 ft, no Opportunity Attacks.",
+  "text": "Your Flurry of Blows, Patient Defense, and Step of the Wind gain the following benefits.\n\n**Flurry of Blows.** You can expend 1 Focus Point to use Flurry of Blows and make three Unarmed Strikes with it instead of two.\n\n**Patient Defense.** When you expend a Focus Point to use Patient Defense, you gain a number of Temporary Hit Points equal to two rolls of your Martial Arts die.\n\n**Step of the Wind.** When you expend a Focus Point to use Step of the Wind, you can choose a willing creature within 5 feet of yourself that is Large or smaller. You move the creature with you until the end of your turn. The creature’s movement doesn’t provoke Opportunity Attacks.",
+  "book": "srd"
+}

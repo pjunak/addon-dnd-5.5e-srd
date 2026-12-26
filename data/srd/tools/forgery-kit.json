@@ -1,0 +1,13 @@
+{
+  "id": "forgery-kit",
+  "kind": "tool",
+  "name": "Forgery Kit",
+  "edition": "2024",
+  "cost": "15 GP",
+  "type": "Other Tools",
+  "ability": "Dexterity",
+  "text": "**Utilize:** Mimic 10 or fewer words of someone else's handwriting (DC 15), or duplicate a wax seal (DC 20)",
+  "book": "srd",
+  "weight": "5 lb.",
+  "weightLb": 5
+}

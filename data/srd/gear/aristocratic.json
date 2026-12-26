@@ -1,0 +1,9 @@
+{
+  "id": "aristocratic",
+  "kind": "gear",
+  "name": "Aristocratic",
+  "edition": "2024",
+  "cost": "10 GP",
+  "text": "You pay for the best and might have a staff that supports your lifestyle. Others notice your wealth and might encourage you to share it, either legally or otherwise.",
+  "book": "srd"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "armor-of-resistance",
+  "kind": "magic-item",
+  "name": "Armor of Resistance",
+  "edition": "2024",
+  "itemType": "Armor (Any Light, Medium, or Heavy)",
+  "rarity": "Rare",
+  "attunement": true,
+  "tags": [
+    "armor"
+  ],
+  "text": "You have Resistance to one type of damage while you wear this armor. The DM chooses the type or determines it randomly by rolling on the following table.\n\n| 1d10 | Damage Type | 1d10 | Damage Type |\n| --- | --- | --- | --- |\n| 1 | Acid | 6 | Necrotic |\n| 2 | Cold | 7 | Poison |\n| 3 | Fire | 8 | Psychic |\n| 4 | Force | 9 | Radiant |\n| 5 | Lightning | 10 | Thunder |",
+  "book": "srd",
+  "bodyPlacements": [
+    "body"
+  ]
+}

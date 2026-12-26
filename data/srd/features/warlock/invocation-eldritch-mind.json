@@ -1,0 +1,20 @@
+{
+  "id": "invocation-eldritch-mind",
+  "kind": "feature",
+  "name": "Eldritch Mind",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 1,
+  "localId": "eldritch-mind",
+  "category": "invocation",
+  "grants": {
+    "advantages": [
+      {
+        "on": "concentration"
+      }
+    ]
+  },
+  "excerpt": "Advantage on Constitution saving throws to maintain Concentration.",
+  "text": "You have Advantage on Constitution saving throws that you make to maintain Concentration.",
+  "book": "srd"
+}

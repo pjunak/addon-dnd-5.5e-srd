@@ -1,0 +1,19 @@
+{
+  "id": "criminal",
+  "kind": "background",
+  "name": "Criminal",
+  "edition": "2024",
+  "abilityScores": [
+    "DEX",
+    "CON",
+    "INT"
+  ],
+  "originFeat": "alert",
+  "skillProficiencies": [
+    "sleightOfHand",
+    "stealth"
+  ],
+  "toolProficiency": "thieves-tools",
+  "text": "**Equipment:** Choose A or B: (A) 2 Daggers, Thieves' Tools, Crowbar, 2 Pouches, Traveler's Clothes, 16 GP; or (B) 50 GP",
+  "book": "srd"
+}

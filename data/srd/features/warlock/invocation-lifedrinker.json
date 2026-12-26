@@ -1,0 +1,18 @@
+{
+  "id": "invocation-lifedrinker",
+  "kind": "feature",
+  "name": "Lifedrinker",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 9,
+  "localId": "lifedrinker",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 9+ Warlock, Pact of the Blade Invocation",
+    "level": 9,
+    "feature": "invocation-pact-of-the-blade"
+  },
+  "excerpt": "Once per turn when you hit with your pact weapon, deal extra 1d6 Necrotic, Psychic or Radiant damage and spend a Hit Point Die to regain the roll + Con modifier (min 1) Hit Points.",
+  "text": "Once per turn when you hit a creature with your pact weapon, you can deal an extra 1d6 Necrotic, Psychic, or Radiant damage (your choice) to the creature, and you can expend one of your Hit Point Dice to roll it and regain a number of Hit Points equal to the roll plus your Constitution modifier (minimum of 1 Hit Point).",
+  "book": "srd"
+}

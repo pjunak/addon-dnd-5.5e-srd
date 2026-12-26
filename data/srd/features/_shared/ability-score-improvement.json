@@ -1,0 +1,13 @@
+{
+  "id": "ability-score-improvement",
+  "kind": "feature",
+  "name": "Ability Score Improvement",
+  "edition": "2024",
+  "classId": null,
+  "level": null,
+  "localId": "ability-score-improvement",
+  "shared": true,
+  "excerpt": "Take the feat of the same name or another feat you qualify for. Classes typically grant this at levels 4, 8, 12 and 16.",
+  "text": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify. Classes grant this feature at several levels (typically 4, 8, 12, and 16).",
+  "book": "srd"
+}

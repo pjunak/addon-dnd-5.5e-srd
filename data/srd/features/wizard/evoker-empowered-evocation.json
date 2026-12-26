@@ -1,0 +1,13 @@
+{
+  "id": "evoker-empowered-evocation",
+  "kind": "feature",
+  "name": "Empowered Evocation",
+  "edition": "2024",
+  "classId": "wizard",
+  "subclassId": "evoker",
+  "level": 10,
+  "localId": "empowered-evocation",
+  "excerpt": "Add your Intelligence modifier to one damage roll of any Wizard Evocation spell you cast.",
+  "text": "Whenever you cast a Wizard spell from the Evocation school, you can add your Intelligence modifier to one damage roll of that spell.",
+  "book": "srd"
+}

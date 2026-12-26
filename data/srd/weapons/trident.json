@@ -1,0 +1,26 @@
+{
+  "id": "trident",
+  "kind": "weapon",
+  "name": "Trident",
+  "edition": "2024",
+  "category": "martial",
+  "range": "melee",
+  "damage": "1d8",
+  "damageType": "piercing",
+  "properties": [
+    "thrown",
+    "versatile"
+  ],
+  "versatileDamage": "1d10",
+  "thrownRange": {
+    "normal": 20,
+    "long": 60
+  },
+  "rangeNormalLong": null,
+  "mastery": "Topple",
+  "weight": "4 lb.",
+  "weightLb": 4,
+  "cost": "5 GP",
+  "text": "",
+  "book": "srd"
+}

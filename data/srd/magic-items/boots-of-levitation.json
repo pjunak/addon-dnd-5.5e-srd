@@ -1,0 +1,18 @@
+{
+  "id": "boots-of-levitation",
+  "kind": "magic-item",
+  "name": "Boots of Levitation",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Rare",
+  "attunement": true,
+  "tags": [
+    "boots",
+    "wondrous-item"
+  ],
+  "text": "While you wear these boots, you can cast [[Levitate|spell]] on yourself.",
+  "book": "srd",
+  "bodyPlacements": [
+    "feet"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "champion-improved-critical",
+  "kind": "feature",
+  "name": "Improved Critical",
+  "edition": "2024",
+  "classId": "fighter",
+  "subclassId": "champion",
+  "level": 3,
+  "localId": "improved-critical",
+  "grants": {
+    "criticalRange": 19
+  },
+  "excerpt": "Weapon attack rolls and Unarmed Strikes score a Critical Hit on a d20 roll of 19 or 20.",
+  "text": "Your attack rolls with weapons and Unarmed Strikes can score a Critical Hit on a roll of 19 or 20 on the d20.",
+  "book": "srd"
+}

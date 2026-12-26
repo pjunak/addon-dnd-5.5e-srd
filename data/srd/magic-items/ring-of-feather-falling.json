@@ -1,0 +1,17 @@
+{
+  "id": "ring-of-feather-falling",
+  "kind": "magic-item",
+  "name": "Ring of Feather Falling",
+  "edition": "2024",
+  "itemType": "Ring",
+  "rarity": "Rare",
+  "attunement": true,
+  "tags": [
+    "ring"
+  ],
+  "text": "When you fall while wearing this ring, you descend 60 feet per round and take no damage from falling.",
+  "book": "srd",
+  "bodyPlacements": [
+    "other"
+  ]
+}

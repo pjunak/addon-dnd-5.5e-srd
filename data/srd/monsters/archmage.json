@@ -1,0 +1,51 @@
+{
+  "id": "archmage",
+  "kind": "monster",
+  "name": "Archmage",
+  "edition": "2024",
+  "cr": "12 (XP 8,000; PB +4)",
+  "crValue": 12,
+  "creatureType": "Humanoid (Wizard)",
+  "size": "Medium or Small",
+  "type": "Medium or Small Humanoid (Wizard)",
+  "alignment": "Neutral",
+  "ac": 17,
+  "hp": "170 (31d8 + 31)",
+  "speed": "30 ft.",
+  "stats": {
+    "STR": 10,
+    "DEX": 14,
+    "CON": 12,
+    "INT": 20,
+    "WIS": 15,
+    "CHA": 16
+  },
+  "traits": [
+    {
+      "name": "Saving Throws",
+      "text": "Int +9, Wis +6"
+    },
+    {
+      "name": "Skills",
+      "text": "Arcana +13, History +9, Perception +6"
+    },
+    {
+      "name": "Immunities",
+      "text": "Psychic; Charmed (with Mind Blank)"
+    },
+    {
+      "name": "Senses",
+      "text": "Passive Perception 16"
+    },
+    {
+      "name": "Languages",
+      "text": "Common plus five other languages"
+    },
+    {
+      "name": "Magic Resistance",
+      "text": "The archmage has Advantage on saving throws against spells and other magical effects."
+    }
+  ],
+  "text": "### Actions\n\n**Arcane Burst.** Melee or Ranged Attack Roll: +9, reach 5 ft. or range 150 ft. Hit: 27 (4d10 + 5) Force damage.",
+  "book": "srd"
+}

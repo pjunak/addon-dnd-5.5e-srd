@@ -1,0 +1,19 @@
+{
+  "id": "cape-of-the-mountebank",
+  "kind": "magic-item",
+  "name": "Cape of the Mountebank",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Rare",
+  "attunement": false,
+  "tags": [
+    "clothing",
+    "wondrous-item",
+    "outerwear"
+  ],
+  "text": "This cape smells faintly of brimstone. While wearing it, you can use it to cast [[Dimension Door|spell]] as a Magic action. This property can’t be used again until the next dawn.\n\nWhen you teleport with that spell, you leave behind a cloud of smoke. The space you left is Lightly Obscured by that smoke until the end of your next turn.",
+  "book": "srd",
+  "bodyPlacements": [
+    "shoulders"
+  ]
+}

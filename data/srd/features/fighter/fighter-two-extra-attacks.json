@@ -1,0 +1,12 @@
+{
+  "id": "fighter-two-extra-attacks",
+  "kind": "feature",
+  "name": "Two Extra Attacks",
+  "edition": "2024",
+  "classId": "fighter",
+  "level": 11,
+  "localId": "two-extra-attacks",
+  "excerpt": "Attack three times instead of twice when you take the Attack action on your turn.",
+  "text": "You can attack three times instead of once whenever you take the Attack action on your turn.",
+  "book": "srd"
+}

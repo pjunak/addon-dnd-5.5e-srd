@@ -1,0 +1,22 @@
+{
+  "id": "sorcerer-sorcerous-restoration",
+  "kind": "feature",
+  "name": "Sorcerous Restoration",
+  "edition": "2024",
+  "classId": "sorcerer",
+  "level": 5,
+  "localId": "sorcerous-restoration",
+  "grants": {
+    "resources": [
+      {
+        "key": "sorcerous-restoration",
+        "name": "Sorcerous Restoration",
+        "fixed": 1,
+        "recharge": "long"
+      }
+    ]
+  },
+  "excerpt": "On a Short Rest, regain expended Sorcery Points up to half your Sorcerer level (round down). Once per Long Rest.",
+  "text": "When you finish a Short Rest, you can regain expended Sorcery Points, but no more than a number equal to half your Sorcerer level (round down). Once you use this feature, you can’t do so again until you finish a Long Rest.",
+  "book": "srd"
+}

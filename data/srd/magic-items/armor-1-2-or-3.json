@@ -1,0 +1,31 @@
+{
+  "id": "armor-1-2-or-3",
+  "kind": "magic-item",
+  "name": "Armor, +1, +2, or +3",
+  "edition": "2024",
+  "itemType": "Armor (Any Light, Medium, or Heavy)",
+  "rarity": "Rare",
+  "attunement": false,
+  "characterMechanics": "complete",
+  "baseItem": {
+    "kind": "armor",
+    "armorTypes": [
+      "light",
+      "medium",
+      "heavy"
+    ],
+    "bonus": [
+      1,
+      2,
+      3
+    ]
+  },
+  "tags": [
+    "armor"
+  ],
+  "text": "You have a bonus to Armor Class while wearing this armor. The bonus is determined by its rarity.",
+  "book": "srd",
+  "bodyPlacements": [
+    "body"
+  ]
+}

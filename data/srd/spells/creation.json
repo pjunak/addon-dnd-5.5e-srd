@@ -1,0 +1,25 @@
+{
+  "id": "creation",
+  "kind": "spell",
+  "name": "Creation",
+  "edition": "2024",
+  "level": 5,
+  "school": "Illusion",
+  "classes": [
+    "sorcerer",
+    "wizard"
+  ],
+  "ritual": false,
+  "concentration": false,
+  "castingTime": "1 minute",
+  "range": "30 feet",
+  "components": [
+    "V",
+    "S",
+    "M"
+  ],
+  "material": "a paintbrush",
+  "duration": "Special",
+  "text": "You pull wisps of shadow material from the Shadowfell to create an object within range. It is either an object of vegetable matter (soft goods, rope, wood, and the like) or mineral matter (stone, crystal, metal, and the like). The object must be no larger than a 5-foot Cube, and the object must be of a form and material that you have seen.\n\nThe spell’s duration depends on the object’s material, as shown in the Materials table. If the object is composed of multiple materials, use the shortest duration. Using any object created by this spell as another spell’s Material component causes the other spell to fail.\n\n##### Materials\n\n| Material | Duration |\n| --- | --- |\n| Vegetable matter | 24 hours |\n| Stone or crystal | 12 hours |\n| Precious metals | 1 hour |\n| Gems | 10 minutes |\n| Adamantine or mithral | 1 minute |\n\n**Using a Higher-Level Spell Slot.** The Cube increases by 5 feet for each spell slot level above 5.",
+  "book": "srd"
+}

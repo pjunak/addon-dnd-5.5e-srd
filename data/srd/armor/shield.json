@@ -1,0 +1,16 @@
+{
+  "id": "shield",
+  "kind": "armor",
+  "name": "Shield",
+  "edition": "2024",
+  "armorType": "shield",
+  "acBonus": 2,
+  "strReq": 0,
+  "stealthDisadvantage": false,
+  "weight": "6 lb.",
+  "weightLb": 6,
+  "cost": "10 GP",
+  "_acSource": "+2",
+  "text": "Takes the Utilize action to don or doff.",
+  "book": "srd"
+}

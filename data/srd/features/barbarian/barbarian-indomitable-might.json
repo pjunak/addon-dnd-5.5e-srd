@@ -1,0 +1,12 @@
+{
+  "id": "barbarian-indomitable-might",
+  "kind": "feature",
+  "name": "Indomitable Might",
+  "edition": "2024",
+  "classId": "barbarian",
+  "level": 18,
+  "localId": "indomitable-might",
+  "excerpt": "If your total on a Strength check or Strength saving throw is lower than your Strength score, you can use the score instead.",
+  "text": "If your total for a Strength check or Strength saving throw is less than your Strength score, you can use that score in place of the total.",
+  "book": "srd"
+}

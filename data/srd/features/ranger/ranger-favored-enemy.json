@@ -1,0 +1,24 @@
+{
+  "id": "ranger-favored-enemy",
+  "kind": "feature",
+  "name": "Favored Enemy",
+  "edition": "2024",
+  "classId": "ranger",
+  "level": 1,
+  "localId": "favored-enemy",
+  "grants": {
+    "spells": [
+      {
+        "ids": [
+          "hunter-s-mark"
+        ],
+        "classId": "ranger",
+        "alwaysPrepared": true,
+        "resource": "favored-enemy"
+      }
+    ]
+  },
+  "excerpt": "Hunter's Mark is always prepared and castable twice per Long Rest without a spell slot; free casts rise to 3 at level 5, 4 at level 9, 5 at level 13 and 6 at level 17.",
+  "text": "You always have the *Hunter's Mark* spell prepared. You can cast it twice without expending a spell slot, and you regain all expended uses of this ability when you finish a Long Rest.\n\nThe number of times you can cast the spell without a spell slot increases when you reach certain Ranger levels, as shown in the Favored Enemy column of the Ranger Features table.",
+  "book": "srd"
+}

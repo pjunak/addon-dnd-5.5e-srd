@@ -1,0 +1,13 @@
+{
+  "id": "oath-of-devotion-smite-of-protection",
+  "kind": "feature",
+  "name": "Smite of Protection",
+  "edition": "2024",
+  "classId": "paladin",
+  "subclassId": "oath-of-devotion",
+  "level": 15,
+  "localId": "smite-of-protection",
+  "excerpt": "When you cast Divine Smite, you or another creature in your Aura of Protection has Half Cover until the start of your next turn.",
+  "text": "Your magical smite now radiates protective energy. Whenever you cast *Divine Smite*, you and your allies have Half Cover while in your Aura of Protection. The aura has this benefit until the start of your next turn.",
+  "book": "srd"
+}

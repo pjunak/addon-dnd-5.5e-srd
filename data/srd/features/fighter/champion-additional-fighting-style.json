@@ -1,0 +1,23 @@
+{
+  "id": "champion-additional-fighting-style",
+  "kind": "feature",
+  "name": "Additional Fighting Style",
+  "edition": "2024",
+  "classId": "fighter",
+  "subclassId": "champion",
+  "level": 7,
+  "localId": "additional-fighting-style",
+  "excerpt": "Gain another Fighting Style feat of your choice.",
+  "text": "You gain another Fighting Style feat of your choice.",
+  "book": "srd",
+  "grants": {
+    "choices": [
+      {
+        "id": "champion-additional-fighting-style-feat",
+        "type": "feat",
+        "count": 1,
+        "category": "fightingStyle"
+      }
+    ]
+  }
+}

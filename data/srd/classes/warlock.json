@@ -1,0 +1,241 @@
+{
+  "id": "warlock",
+  "kind": "class",
+  "name": "Warlock",
+  "edition": "2024",
+  "hitDie": "d8",
+  "primaryAbility": [
+    "CHA"
+  ],
+  "savingThrows": [
+    "WIS",
+    "CHA"
+  ],
+  "startingProficiencies": {
+    "armor": [
+      "light"
+    ],
+    "weapons": [
+      "simple"
+    ],
+    "tools": [],
+    "skills": {
+      "choose": 2,
+      "from": [
+        "arcana",
+        "deception",
+        "history",
+        "intimidation",
+        "investigation",
+        "nature",
+        "religion"
+      ]
+    }
+  },
+  "multiclassProficiencies": {
+    "armor": [
+      "light"
+    ],
+    "weapons": [],
+    "tools": []
+  },
+  "weaponMastery": {
+    "count": 0
+  },
+  "subclassLevel": 3,
+  "spellcasting": {
+    "levelReplacements": 1,
+    "ability": "CHA",
+    "type": "pact",
+    "prepares": "list",
+    "prepared": false,
+    "ritual": false,
+    "startLevel": 1
+  },
+  "acFormulas": [],
+  "classResources": [],
+  "progression": [
+    {
+      "level": 1,
+      "features": [
+        "Eldritch Invocations",
+        "Pact Magic"
+      ],
+      "cantripsKnown": 2,
+      "preparedSpells": 2
+    },
+    {
+      "level": 2,
+      "features": [
+        "Magical Cunning"
+      ],
+      "cantripsKnown": 2,
+      "preparedSpells": 3
+    },
+    {
+      "level": 3,
+      "features": [
+        "Warlock Subclass"
+      ],
+      "cantripsKnown": 2,
+      "preparedSpells": 4
+    },
+    {
+      "level": 4,
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 5
+    },
+    {
+      "level": 5,
+      "features": [],
+      "cantripsKnown": 3,
+      "preparedSpells": 6
+    },
+    {
+      "level": 6,
+      "features": [
+        "Subclass Feature"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 7
+    },
+    {
+      "level": 7,
+      "features": [],
+      "cantripsKnown": 3,
+      "preparedSpells": 8
+    },
+    {
+      "level": 8,
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 9
+    },
+    {
+      "level": 9,
+      "features": [
+        "Contact Patron"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 10
+    },
+    {
+      "level": 10,
+      "features": [
+        "Subclass Feature"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 10
+    },
+    {
+      "level": 11,
+      "features": [
+        "Mystic Arcanum"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 11
+    },
+    {
+      "level": 12,
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 11
+    },
+    {
+      "level": 13,
+      "features": [
+        "Mystic Arcanum (Level 7 Spell)"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 12
+    },
+    {
+      "level": 14,
+      "features": [
+        "Subclass Feature"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 12
+    },
+    {
+      "level": 15,
+      "features": [
+        "Mystic Arcanum (Level 8 Spell)"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 13
+    },
+    {
+      "level": 16,
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 13
+    },
+    {
+      "level": 17,
+      "features": [
+        "Mystic Arcanum (Level 9 Spell)"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 14
+    },
+    {
+      "level": 18,
+      "features": [],
+      "cantripsKnown": 4,
+      "preparedSpells": 14
+    },
+    {
+      "level": 19,
+      "features": [
+        "Epic Boon"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 15
+    },
+    {
+      "level": 20,
+      "features": [
+        "Eldritch Master"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 15
+    }
+  ],
+  "multiclassRequirements": {
+    "CHA": 13
+  },
+  "management": [
+    {
+      "id": "known_spells",
+      "label": "Known Spells",
+      "type": "spell_known",
+      "source": "class_spell_list",
+      "max_table": "known_spells_table",
+      "swap_count": 1,
+      "changeable_on": "level_up"
+    },
+    {
+      "id": "invocations",
+      "label": "Eldritch Invocations",
+      "type": "feature_selection",
+      "source": "invocation_list",
+      "max_table": "invocations_known_table",
+      "changeable_on": "level_up"
+    }
+  ],
+  "grants": {
+    "choices": []
+  },
+  "text": "## Core Warlock Traits\n\n| Trait | Details |\n| --- | --- |\n| Primary Ability | Charisma |\n| Hit Point Die | D8 per Warlock level |\n| Saving Throw Proficiencies | Wisdom and Charisma |\n| Skill Proficiencies | Choose 2: Arcana, Deception, History, Intimidation, Investigation, Nature, or Religion |\n| Weapon Proficiencies | Simple weapons |\n| Armor Training | Light armor |\n| Starting Equipment | Choose A or B: (A) Leather Armor, Sickle, 2 Daggers, Arcane Focus (orb), Book (occult lore), Scholar's Pack, and 15 GP; or (B) 100 GP |\n\n## Becoming a Warlock\n\n### As a Level 1 Character\n\n- Gain all the traits in the Core Warlock Traits table.\n- Gain the Warlock's level 1 features, which are listed in the Warlock Features table.\n\n### As a Multiclass Character\n\n- Gain the following traits from the Core Warlock Traits table: Hit Point Die and training with Light armor.\n- Gain the Warlock's level 1 features, which are listed in the Warlock Features table. See the multiclassing rules in \"Character Creation\" to determine your available spell slots.\n\n## Warlock Class Features\n\nAs a Warlock, you gain the following class features when you reach the specified Warlock levels. These features are listed in the Warlock Features table.\n\n### Warlock Features\n\n| Level | Proficiency Bonus | Class Features | Eldritch Invocations | Cantrips | Prepared Spells | Spell Slots | Slot Level |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 | +2 | Eldritch Invocations, Pact Magic | 1 | 2 | 2 | 1 | 1 |\n| 2 | +2 | Magical Cunning | 3 | 2 | 3 | 2 | 1 |\n| 3 | +2 | Warlock Subclass | 3 | 2 | 4 | 2 | 2 |\n| 4 | +2 | Ability Score Improvement | 3 | 3 | 5 | 2 | 2 |\n| 5 | +3 | — | 5 | 3 | 6 | 2 | 3 |\n| 6 | +3 | Subclass feature | 5 | 3 | 7 | 2 | 3 |\n| 7 | +3 | — | 6 | 3 | 8 | 2 | 4 |\n| 8 | +3 | Ability Score Improvement | 6 | 3 | 9 | 2 | 4 |\n| 9 | +4 | Contact Patron | 7 | 3 | 10 | 2 | 5 |\n| 10 | +4 | Subclass feature | 7 | 4 | 10 | 2 | 5 |\n| 11 | +4 | Mystic Arcanum (level 6 spell) | 7 | 4 | 11 | 3 | 5 |\n| 12 | +4 | Ability Score Improvement | 8 | 4 | 11 | 3 | 5 |\n| 13 | +5 | Mystic Arcanum (level 7 spell) | 8 | 4 | 12 | 3 | 5 |\n| 14 | +5 | Subclass feature | 8 | 4 | 12 | 3 | 5 |\n| 15 | +5 | Mystic Arcanum (level 8 spell) | 9 | 4 | 13 | 3 | 5 |\n| 16 | +5 | Ability Score Improvement | 9 | 4 | 13 | 3 | 5 |\n| 17 | +6 | Mystic Arcanum (level 9 spell) | 9 | 4 | 14 | 4 | 5 |\n| 18 | +6 | — | 10 | 4 | 14 | 4 | 5 |\n| 19 | +6 | Epic Boon | 10 | 4 | 15 | 4 | 5 |\n| 20 | +6 | Eldritch Master | 10 | 4 | 15 | 4 | 5 |",
+  "book": "srd"
+}

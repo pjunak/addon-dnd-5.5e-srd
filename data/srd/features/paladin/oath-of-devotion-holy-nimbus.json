@@ -1,0 +1,37 @@
+{
+  "id": "oath-of-devotion-holy-nimbus",
+  "kind": "feature",
+  "name": "Holy Nimbus",
+  "edition": "2024",
+  "classId": "paladin",
+  "subclassId": "oath-of-devotion",
+  "level": 20,
+  "localId": "holy-nimbus",
+  "grants": {
+    "resources": [
+      {
+        "key": "holy-nimbus",
+        "name": "Holy Nimbus",
+        "fixed": 1,
+        "recharge": "long"
+      }
+    ]
+  },
+  "activations": [
+    {
+      "id": "holy-nimbus",
+      "name": "Holy Nimbus",
+      "resource": "holy-nimbus",
+      "modifiers": [
+        {
+          "target": "advantage",
+          "on": "save",
+          "when": "against spells cast by Fiends or Undead"
+        }
+      ]
+    }
+  ],
+  "excerpt": "Bonus Action, 10 minutes, once per Long Rest (or expend a 5th-level slot): 30-foot bright light, enemies starting their turn in it take 10 Radiant damage, and you have Advantage on saves against Fiend and Undead spells.",
+  "text": "As a Bonus Action, you can imbue your Aura of Protection with holy power, granting the benefits below for 10 minutes or until you end them (no action required). Once you use this feature, you can't use it again until you finish a Long Rest. You can also restore your use of it by expending a level 5 spell slot (no action required).\n\n**Holy Ward.** You have Advantage on any saving throw you are forced to make by a Fiend or an Undead.\n\n**Radiant Damage.** Whenever an enemy starts its turn in the aura, that creature takes Radiant damage equal to your Charisma modifier plus your Proficiency Bonus.\n\n**Sunlight.** The aura is filled with Bright Light that is sunlight.",
+  "book": "srd"
+}

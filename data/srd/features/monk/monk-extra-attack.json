@@ -1,0 +1,12 @@
+{
+  "id": "monk-extra-attack",
+  "kind": "feature",
+  "name": "Extra Attack",
+  "edition": "2024",
+  "classId": "monk",
+  "level": 5,
+  "localId": "extra-attack",
+  "excerpt": "Attack twice instead of once when you take the Attack action on your turn.",
+  "text": "You can attack twice instead of once whenever you take the Attack action on your turn.",
+  "book": "srd"
+}

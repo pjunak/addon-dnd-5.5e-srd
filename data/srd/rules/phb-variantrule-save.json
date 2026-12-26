@@ -1,0 +1,13 @@
+{
+  "id": "phb-variantrule-save",
+  "kind": "rule",
+  "name": "Save",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "Save is another name for a saving throw."
+}

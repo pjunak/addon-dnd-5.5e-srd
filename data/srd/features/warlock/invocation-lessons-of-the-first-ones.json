@@ -1,0 +1,28 @@
+{
+  "id": "invocation-lessons-of-the-first-ones",
+  "kind": "feature",
+  "name": "Lessons of the First Ones",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 2,
+  "localId": "lessons-of-the-first-ones",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 2+ Warlock",
+    "level": 2
+  },
+  "repeatable": true,
+  "grants": {
+    "choices": [
+      {
+        "id": "lessons-of-the-first-ones-feat",
+        "type": "feat",
+        "count": 1,
+        "category": "origin"
+      }
+    ]
+  },
+  "excerpt": "Gain one Origin feat of your choice. Repeatable, choosing a different Origin feat each time.",
+  "text": "You have received knowledge from an elder entity of the multiverse, allowing you to gain one Origin feat of your choice.\n\nRepeatable. You can gain this invocation more than once. Each time you do so, choose a different Origin feat.",
+  "book": "srd"
+}

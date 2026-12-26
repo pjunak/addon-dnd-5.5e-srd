@@ -1,0 +1,14 @@
+{
+  "id": "costume",
+  "kind": "gear",
+  "name": "Costume",
+  "edition": "2024",
+  "cost": "5 GP",
+  "weight": "4 lb.",
+  "weightLb": 4,
+  "bodyPlacements": [
+    "body"
+  ],
+  "text": "While wearing a Costume, you have Advantage on any ability check you make to impersonate the person or type of person it represents.",
+  "book": "srd"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "hat-of-disguise",
+  "kind": "magic-item",
+  "name": "Hat of Disguise",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Uncommon",
+  "attunement": true,
+  "tags": [
+    "clothing",
+    "wondrous-item",
+    "head"
+  ],
+  "text": "While wearing this hat, you can cast the [[Disguise Self|spell]] spell. The spell ends if the hat is removed.",
+  "book": "srd",
+  "bodyPlacements": [
+    "head"
+  ]
+}

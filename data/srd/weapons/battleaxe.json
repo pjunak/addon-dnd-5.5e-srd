@@ -1,0 +1,22 @@
+{
+  "id": "battleaxe",
+  "kind": "weapon",
+  "name": "Battleaxe",
+  "edition": "2024",
+  "category": "martial",
+  "range": "melee",
+  "damage": "1d8",
+  "damageType": "slashing",
+  "properties": [
+    "versatile"
+  ],
+  "versatileDamage": "1d10",
+  "thrownRange": null,
+  "rangeNormalLong": null,
+  "mastery": "Topple",
+  "weight": "4 lb.",
+  "weightLb": 4,
+  "cost": "10 GP",
+  "text": "",
+  "book": "srd"
+}

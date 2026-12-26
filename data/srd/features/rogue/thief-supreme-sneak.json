@@ -1,0 +1,13 @@
+{
+  "id": "thief-supreme-sneak",
+  "kind": "feature",
+  "name": "Supreme Sneak",
+  "edition": "2024",
+  "classId": "rogue",
+  "subclassId": "thief",
+  "level": 9,
+  "localId": "supreme-sneak",
+  "excerpt": "Gain the Stealth Attack Cunning Strike option (cost 1d6): if you have the Hide action's Invisible condition, the attack doesn't end it when you end your turn behind Three-Quarters or Total Cover.",
+  "text": "You gain the following Cunning Strike option.\n\n**Stealth Attack (Cost: 1d6).** If you have the Hide action's Invisible condition, this attack doesn't end that condition on you if you end the turn behind Three-Quarters Cover or Total Cover.",
+  "book": "srd"
+}

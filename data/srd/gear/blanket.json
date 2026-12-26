@@ -1,0 +1,11 @@
+{
+  "id": "blanket",
+  "kind": "gear",
+  "name": "Blanket",
+  "edition": "2024",
+  "cost": "5 SP",
+  "weight": "3 lb.",
+  "weightLb": 3,
+  "text": "While wrapped in a blanket, you have Advantage on saving throws against extreme cold (see \"Gameplay Toolbox\").",
+  "book": "srd"
+}

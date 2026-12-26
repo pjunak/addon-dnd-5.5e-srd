@@ -1,0 +1,22 @@
+{
+  "id": "quarterstaff",
+  "kind": "weapon",
+  "name": "Quarterstaff",
+  "edition": "2024",
+  "category": "simple",
+  "range": "melee",
+  "damage": "1d6",
+  "damageType": "bludgeoning",
+  "properties": [
+    "versatile"
+  ],
+  "versatileDamage": "1d8",
+  "thrownRange": null,
+  "rangeNormalLong": null,
+  "mastery": "Topple",
+  "weight": "4 lb.",
+  "weightLb": 4,
+  "cost": "2 SP",
+  "text": "",
+  "book": "srd"
+}

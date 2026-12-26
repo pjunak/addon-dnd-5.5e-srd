@@ -1,0 +1,19 @@
+{
+  "id": "necklace-of-adaptation",
+  "kind": "magic-item",
+  "name": "Necklace of Adaptation",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Uncommon",
+  "attunement": true,
+  "tags": [
+    "neck",
+    "jewelry",
+    "wondrous-item"
+  ],
+  "text": "While wearing this necklace, you can breathe normally in any environment, and you have Advantage on saving throws made to avoid or end the Poisoned condition.",
+  "book": "srd",
+  "bodyPlacements": [
+    "neck"
+  ]
+}

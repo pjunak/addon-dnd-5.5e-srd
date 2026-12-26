@@ -1,0 +1,36 @@
+{
+  "id": "warrior-of-the-open-hand",
+  "kind": "subclass",
+  "name": "Warrior of the Open Hand",
+  "classId": "monk",
+  "subclassLevel": 3,
+  "spells": [],
+  "spellcasting": null,
+  "features": [
+    {
+      "level": 3,
+      "id": "open-hand-technique",
+      "name": "Open Hand Technique"
+    },
+    {
+      "level": 6,
+      "id": "wholeness-of-body",
+      "name": "Wholeness of Body"
+    },
+    {
+      "level": 11,
+      "id": "fleet-step",
+      "name": "Fleet Step"
+    },
+    {
+      "level": 17,
+      "id": "quivering-palm",
+      "name": "Quivering Palm"
+    }
+  ],
+  "grants": {},
+  "excerpt": "Flurry of Blows hits can Addle, Push or Topple targets, with a self-healing Martial Arts die roll, a chained Step of the Wind and a Quivering Palm that delays lethal Force damage.",
+  "lore": "*Master Unarmed Combat Techniques*\n\nWarriors of the Open Hand are masters of unarmed combat. They learn techniques to push and trip their opponents and manipulate their own energy to protect themselves from harm.",
+  "text": "",
+  "book": "srd"
+}

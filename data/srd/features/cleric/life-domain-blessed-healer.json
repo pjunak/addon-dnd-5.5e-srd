@@ -1,0 +1,13 @@
+{
+  "id": "life-domain-blessed-healer",
+  "kind": "feature",
+  "name": "Blessed Healer",
+  "edition": "2024",
+  "classId": "cleric",
+  "subclassId": "life-domain",
+  "level": 6,
+  "localId": "blessed-healer",
+  "excerpt": "When you cast a spell with a slot that heals a creature other than you, you regain Hit Points equal to 2 plus the slot's level.",
+  "text": "The healing spells you cast on others heal you as well. Immediately after you cast a spell with a spell slot that restores Hit Points to one or more creatures other than yourself, you regain Hit Points equal to 2 plus the spell slot's level.",
+  "book": "srd"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "invocation-witch-sight",
+  "kind": "feature",
+  "name": "Witch Sight",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 15,
+  "localId": "witch-sight",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 15+ Warlock",
+    "level": 15
+  },
+  "grants": {
+    "senses": {
+      "truesight": 30
+    }
+  },
+  "excerpt": "Truesight with a range of 30 feet.",
+  "text": "You have Truesight with a range of 30 feet.",
+  "book": "srd"
+}

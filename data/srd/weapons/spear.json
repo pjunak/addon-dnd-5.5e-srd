@@ -1,0 +1,26 @@
+{
+  "id": "spear",
+  "kind": "weapon",
+  "name": "Spear",
+  "edition": "2024",
+  "category": "simple",
+  "range": "melee",
+  "damage": "1d6",
+  "damageType": "piercing",
+  "properties": [
+    "thrown",
+    "versatile"
+  ],
+  "versatileDamage": "1d8",
+  "thrownRange": {
+    "normal": 20,
+    "long": 60
+  },
+  "rangeNormalLong": null,
+  "mastery": "Sap",
+  "weight": "3 lb.",
+  "weightLb": 3,
+  "cost": "1 GP",
+  "text": "",
+  "book": "srd"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lantern-bullseye",
+  "kind": "gear",
+  "name": "Lantern, Bullseye",
+  "edition": "2024",
+  "cost": "10 GP",
+  "weight": "2 lb.",
+  "weightLb": 2,
+  "text": "A Bullseye Lantern burns [[Oil|gear]] as fuel to cast Bright Light in a 60-foot Cone and Dim Light for an additional 60 feet.",
+  "book": "srd"
+}

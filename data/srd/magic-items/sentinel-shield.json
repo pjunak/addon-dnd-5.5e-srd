@@ -1,0 +1,15 @@
+{
+  "id": "sentinel-shield",
+  "kind": "magic-item",
+  "name": "Sentinel Shield",
+  "edition": "2024",
+  "itemType": "Armor (Shield)",
+  "rarity": "Uncommon",
+  "attunement": false,
+  "tags": [
+    "armor",
+    "shield"
+  ],
+  "text": "While holding this Shield, you have Advantage on Initiative rolls and Wisdom (Perception) checks. The Shield is emblazoned with a symbol of an eye.",
+  "book": "srd"
+}

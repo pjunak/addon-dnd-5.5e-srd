@@ -1,0 +1,49 @@
+{
+  "id": "boon-of-spell-recall",
+  "kind": "feat",
+  "name": "Boon of Spell Recall",
+  "edition": "2024",
+  "category": "epicBoon",
+  "prerequisites": {
+    "level": 19,
+    "any": [
+      {
+        "feature": "bard-spellcasting"
+      },
+      {
+        "feature": "cleric-spellcasting"
+      },
+      {
+        "feature": "druid-spellcasting"
+      },
+      {
+        "feature": "paladin-spellcasting"
+      },
+      {
+        "feature": "ranger-spellcasting"
+      },
+      {
+        "feature": "sorcerer-spellcasting"
+      },
+      {
+        "feature": "wizard-spellcasting"
+      }
+    ]
+  },
+  "repeatable": false,
+  "grants": {
+    "abilityScoreIncrease": {
+      "choose": 1,
+      "amount": 1,
+      "from": [
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "cap": 30
+    }
+  },
+  "excerpt": "Intelligence, Wisdom or Charisma +1 (max 30). When you cast with a level 1-4 spell slot, roll 1d4; if it equals the slot's level, the slot isn't expended.",
+  "text": "*Prerequisite: Level 19+, Spellcasting Feature*\n\nYou gain the following benefits.\n\n**Ability Score Increase.** Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 30.\n\n**Free Casting.** Whenever you cast a spell with a level 1-4 spell slot, roll 1d4. If the number you roll is the same as the slot’s level, the slot isn’t expended.",
+  "book": "srd"
+}

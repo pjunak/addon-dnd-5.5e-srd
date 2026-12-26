@@ -1,0 +1,13 @@
+{
+  "id": "warrior-of-the-open-hand-open-hand-technique",
+  "kind": "feature",
+  "name": "Open Hand Technique",
+  "edition": "2024",
+  "classId": "monk",
+  "subclassId": "warrior-of-the-open-hand",
+  "level": 3,
+  "localId": "open-hand-technique",
+  "excerpt": "When you hit with a Flurry of Blows attack, impose one effect: no Opportunity Attacks until its next turn starts; Strength save or pushed up to 15 ft; or Dexterity save or Prone.",
+  "text": "Whenever you hit a creature with an attack granted by your Flurry of Blows, you can impose one of the following effects on that target.\n\n**Addle.** The target can’t make Opportunity Attacks until the start of its next turn.\n\n**Push.** The target must succeed on a Strength saving throw or be pushed up to 15 feet away from you.\n\n**Topple.** The target must succeed on a Dexterity saving throw or have the Prone condition.",
+  "book": "srd"
+}

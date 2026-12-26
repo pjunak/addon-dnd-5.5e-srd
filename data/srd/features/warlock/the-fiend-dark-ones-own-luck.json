@@ -1,0 +1,24 @@
+{
+  "id": "the-fiend-dark-ones-own-luck",
+  "kind": "feature",
+  "name": "Dark One’s Own Luck",
+  "edition": "2024",
+  "classId": "warlock",
+  "subclassId": "the-fiend",
+  "level": 6,
+  "localId": "dark-ones-own-luck",
+  "grants": {
+    "resources": [
+      {
+        "key": "dark-ones-own-luck",
+        "name": "Dark One’s Own Luck",
+        "abilityMod": "CHA",
+        "min": 1,
+        "recharge": "long"
+      }
+    ]
+  },
+  "excerpt": "Add 1d10 to an ability check or saving throw after seeing the roll but before its effects, once per roll. Cha modifier uses (min 1) per Long Rest.",
+  "text": "You can call on your fiendish patron to alter fate in your favor. When you make an ability check or a saving throw, you can use this feature to add 1d10 to your roll. You can do so after seeing the roll but before any of the roll’s effects occur.\n\nYou can use this feature a number of times equal to your Charisma modifier (minimum of once), but you can use it no more than once per roll. You regain all expended uses when you finish a Long Rest.",
+  "book": "srd"
+}

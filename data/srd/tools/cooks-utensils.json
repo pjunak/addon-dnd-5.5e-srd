@@ -1,0 +1,13 @@
+{
+  "id": "cooks-utensils",
+  "kind": "tool",
+  "name": "Cook's Utensils",
+  "edition": "2024",
+  "cost": "1 GP",
+  "type": "Artisan's Tools",
+  "ability": "Wisdom",
+  "weight": "8 lb.",
+  "weightLb": 8,
+  "text": "**Utilize:** Improve food's flavor (DC 10), or detect spoiled or poisoned food (DC 15)\n\n**Craft:** Rations",
+  "book": "srd"
+}

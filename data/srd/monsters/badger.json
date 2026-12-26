@@ -1,0 +1,47 @@
+{
+  "id": "badger",
+  "kind": "monster",
+  "name": "Badger",
+  "edition": "2024",
+  "cr": "0 (XP 10; PB +2)",
+  "crValue": 0,
+  "creatureType": "Beast",
+  "size": "Tiny",
+  "type": "Tiny Beast",
+  "alignment": "Unaligned",
+  "ac": 11,
+  "hp": "5 (1d4 + 3)",
+  "speed": "20 ft., Burrow 5 ft.",
+  "speeds": {
+    "walk": 20,
+    "burrow": 5
+  },
+  "stats": {
+    "STR": 10,
+    "DEX": 11,
+    "CON": 16,
+    "INT": 2,
+    "WIS": 12,
+    "CHA": 5
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Perception +3"
+    },
+    {
+      "name": "Resistances",
+      "text": "Poison"
+    },
+    {
+      "name": "Senses",
+      "text": "Darkvision 30 ft.; Passive Perception 13"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    }
+  ],
+  "text": "",
+  "book": "srd"
+}

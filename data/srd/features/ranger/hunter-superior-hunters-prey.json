@@ -1,0 +1,13 @@
+{
+  "id": "hunter-superior-hunters-prey",
+  "kind": "feature",
+  "name": "Superior Hunter's Prey",
+  "edition": "2024",
+  "classId": "ranger",
+  "subclassId": "hunter",
+  "level": 11,
+  "localId": "superior-hunters-prey",
+  "excerpt": "Once per turn when you damage a creature marked by Hunter's Mark, also deal that spell's extra damage to a different creature you can see within 30 feet of the first.",
+  "text": "Once per turn when you deal damage to a creature marked by your *Hunter's Mark*, you can also deal that spell's extra damage to a different creature that you can see within 30 feet of the first creature.",
+  "book": "srd"
+}

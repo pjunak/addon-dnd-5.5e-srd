@@ -1,0 +1,13 @@
+{
+  "id": "thieves-tools",
+  "kind": "tool",
+  "name": "Thieves’ Tools",
+  "edition": "2024",
+  "cost": "25 GP",
+  "type": "Other Tools",
+  "ability": "Dexterity",
+  "text": "**Utilize:** Pick a lock (DC 15), or disarm a trap (DC 15)",
+  "book": "srd",
+  "weight": "1 lb.",
+  "weightLb": 1
+}

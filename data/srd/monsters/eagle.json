@@ -1,0 +1,43 @@
+{
+  "id": "eagle",
+  "kind": "monster",
+  "name": "Eagle",
+  "edition": "2024",
+  "cr": "0 (XP 10; PB +2)",
+  "crValue": 0,
+  "creatureType": "Beast",
+  "size": "Small",
+  "type": "Small Beast",
+  "alignment": "Unaligned",
+  "ac": 12,
+  "hp": "4 (1d6 + 1)",
+  "speed": "10 ft., Fly 60 ft.",
+  "speeds": {
+    "walk": 10,
+    "fly": 60
+  },
+  "stats": {
+    "STR": 6,
+    "DEX": 15,
+    "CON": 12,
+    "INT": 2,
+    "WIS": 14,
+    "CHA": 7
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Perception +6"
+    },
+    {
+      "name": "Senses",
+      "text": "Passive Perception 16"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    }
+  ],
+  "text": "### Actions\n\n**Talons.** Melee Attack Roll: +4, reach 5 feet. Hit: 4 (1d4 + 2) Slashing damage.",
+  "book": "srd"
+}

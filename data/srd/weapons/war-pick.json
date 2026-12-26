@@ -1,0 +1,22 @@
+{
+  "id": "war-pick",
+  "kind": "weapon",
+  "name": "War Pick",
+  "edition": "2024",
+  "category": "martial",
+  "range": "melee",
+  "damage": "1d8",
+  "damageType": "piercing",
+  "properties": [
+    "versatile"
+  ],
+  "versatileDamage": "1d10",
+  "thrownRange": null,
+  "rangeNormalLong": null,
+  "mastery": "Sap",
+  "weight": "2 lb.",
+  "weightLb": 2,
+  "cost": "5 GP",
+  "text": "",
+  "book": "srd"
+}

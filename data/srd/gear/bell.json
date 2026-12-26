@@ -1,0 +1,10 @@
+{
+  "id": "bell",
+  "kind": "gear",
+  "name": "Bell",
+  "edition": "2024",
+  "cost": "1 GP",
+  "weightLb": 0,
+  "text": "When rung as a Utilize action, a Bell produces a sound that can be heard up to 60 feet away.",
+  "book": "srd"
+}

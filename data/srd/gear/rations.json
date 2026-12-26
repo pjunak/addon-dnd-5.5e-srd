@@ -1,0 +1,11 @@
+{
+  "id": "rations",
+  "kind": "gear",
+  "name": "Rations",
+  "edition": "2024",
+  "cost": "5 SP",
+  "weight": "2 lb.",
+  "weightLb": 2,
+  "text": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" in \"Rules Glossary\" for the risks of not eating.",
+  "book": "srd"
+}

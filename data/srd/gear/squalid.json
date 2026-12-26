@@ -1,0 +1,9 @@
+{
+  "id": "squalid",
+  "kind": "gear",
+  "name": "Squalid",
+  "edition": "2024",
+  "cost": "0.10 GP",
+  "text": "You spend the bare minimum for your necessities. You might be exposed to unhealthy conditions and opportunistic criminals.",
+  "book": "srd"
+}

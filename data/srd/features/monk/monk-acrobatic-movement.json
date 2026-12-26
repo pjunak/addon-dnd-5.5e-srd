@@ -1,0 +1,12 @@
+{
+  "id": "monk-acrobatic-movement",
+  "kind": "feature",
+  "name": "Acrobatic Movement",
+  "edition": "2024",
+  "classId": "monk",
+  "level": 9,
+  "localId": "acrobatic-movement",
+  "excerpt": "While unarmored and without a Shield, you can move along vertical surfaces and across liquids on your turn without falling.",
+  "text": "While you aren’t wearing armor or wielding a Shield, you gain the ability to move along vertical surfaces and across liquids on your turn without falling during the movement.",
+  "book": "srd"
+}

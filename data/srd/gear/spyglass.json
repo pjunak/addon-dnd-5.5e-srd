@@ -1,0 +1,11 @@
+{
+  "id": "spyglass",
+  "kind": "gear",
+  "name": "Spyglass",
+  "edition": "2024",
+  "cost": "1,000 GP",
+  "weight": "1 lb.",
+  "weightLb": 1,
+  "text": "Objects viewed through a Spyglass are magnified to twice their size.",
+  "book": "srd"
+}

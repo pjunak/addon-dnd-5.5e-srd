@@ -1,0 +1,19 @@
+{
+  "id": "gloves-of-swimming-and-climbing",
+  "kind": "magic-item",
+  "name": "Gloves of Swimming and Climbing",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Uncommon",
+  "attunement": true,
+  "tags": [
+    "clothing",
+    "wondrous-item",
+    "hands"
+  ],
+  "text": "While wearing these gloves, you have a Climb Speed and a Swim Speed equal to your Speed, and you gain a +5 bonus to Strength (Athletics) checks made to climb or swim.",
+  "book": "srd",
+  "bodyPlacements": [
+    "gloves"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "horse-riding",
+  "kind": "mount",
+  "name": "Horse, Riding",
+  "edition": "2024",
+  "category": "Mount",
+  "cost": "75 GP",
+  "tags": [
+    "mount"
+  ],
+  "text": "**Carrying Capacity:** 480 lb.\n**Speed:** 60 ft.",
+  "book": "srd"
+}

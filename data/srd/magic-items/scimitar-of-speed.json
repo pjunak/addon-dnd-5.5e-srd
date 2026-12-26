@@ -1,0 +1,14 @@
+{
+  "id": "scimitar-of-speed",
+  "kind": "magic-item",
+  "name": "Scimitar of Speed",
+  "edition": "2024",
+  "itemType": "Weapon (Scimitar)",
+  "rarity": "Very Rare",
+  "attunement": true,
+  "tags": [
+    "weapon"
+  ],
+  "text": "You gain a +2 bonus to attack rolls and damage rolls made with this magic weapon. In addition, you can make one attack with it as a Bonus Action on each of your turns.",
+  "book": "srd"
+}

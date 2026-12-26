@@ -1,0 +1,35 @@
+{
+  "id": "fighter-indomitable",
+  "kind": "feature",
+  "name": "Indomitable",
+  "edition": "2024",
+  "classId": "fighter",
+  "level": 9,
+  "localId": "indomitable",
+  "grants": {
+    "resources": [
+      {
+        "key": "indomitable",
+        "name": "Indomitable",
+        "recharge": "long",
+        "progression": [
+          {
+            "level": 9,
+            "max": 1
+          },
+          {
+            "level": 13,
+            "max": 2
+          },
+          {
+            "level": 17,
+            "max": 3
+          }
+        ]
+      }
+    ]
+  },
+  "excerpt": "When you fail a saving throw, reroll it with a bonus equal to your Fighter level and use the new roll. One use per Long Rest (two at level 13, three at level 17).",
+  "text": "If you fail a saving throw, you can reroll it with a bonus equal to your Fighter level. You must use the new roll, and you can't use this feature again until you finish a Long Rest.\n\nYou can use this feature twice before a Long Rest starting at level 13 and three times before a Long Rest starting at level 17.",
+  "book": "srd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rogue-cunning-action",
+  "kind": "feature",
+  "name": "Cunning Action",
+  "edition": "2024",
+  "classId": "rogue",
+  "level": 2,
+  "localId": "cunning-action",
+  "excerpt": "Take a Bonus Action on each of your turns in combat, usable only for the Dash, Disengage or Hide action.",
+  "text": "Your quick thinking and agility allow you to move and act quickly. On your turn, you can take one of the following actions as a Bonus Action: Dash, Disengage, or Hide.",
+  "book": "srd"
+}

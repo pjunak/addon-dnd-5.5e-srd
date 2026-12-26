@@ -1,0 +1,36 @@
+{
+  "id": "draconic-sorcery-dragon-wings",
+  "kind": "feature",
+  "name": "Dragon Wings",
+  "edition": "2024",
+  "classId": "sorcerer",
+  "subclassId": "draconic-sorcery",
+  "level": 14,
+  "localId": "dragon-wings",
+  "grants": {
+    "resources": [
+      {
+        "key": "dragon-wings",
+        "name": "Dragon Wings",
+        "fixed": 1,
+        "recharge": "long"
+      }
+    ]
+  },
+  "activations": [
+    {
+      "id": "dragon-wings",
+      "name": "Dragon Wings",
+      "resource": "dragon-wings",
+      "modifiers": [
+        {
+          "target": "flySpeed",
+          "value": 60
+        }
+      ]
+    }
+  ],
+  "excerpt": "Bonus Action: wings give a 60-foot Fly Speed for 1 hour or until dismissed (no action). Once per Long Rest, or spend 3 Sorcery Points to restore.",
+  "text": "As a Bonus Action, you can cause draconic wings to appear on your back. The wings last for 1 hour or until you dismiss them (no action required). For the duration, you have a Fly Speed of 60 feet.\n\nOnce you use this feature, you can’t use it again until you finish a Long Rest unless you spend 3 Sorcery Points (no action required) to restore your use of it.",
+  "book": "srd"
+}

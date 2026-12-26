@@ -1,0 +1,9 @@
+{
+  "id": "comfortable",
+  "kind": "gear",
+  "name": "Comfortable",
+  "edition": "2024",
+  "cost": "2 GP",
+  "text": "You spend modestly for your necessities and enjoy a few luxuries.",
+  "book": "srd"
+}

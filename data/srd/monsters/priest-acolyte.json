@@ -1,0 +1,39 @@
+{
+  "id": "priest-acolyte",
+  "kind": "monster",
+  "name": "Priest Acolyte",
+  "edition": "2024",
+  "cr": "1/4 (XP 50; PB +2)",
+  "crValue": 0.25,
+  "creatureType": "Humanoid (Cleric)",
+  "size": "Medium or Small",
+  "type": "Medium or Small Humanoid (Cleric)",
+  "alignment": "Neutral",
+  "ac": 13,
+  "hp": "11 (2d8 + 2)",
+  "speed": "30 ft.",
+  "stats": {
+    "STR": 14,
+    "DEX": 10,
+    "CON": 12,
+    "INT": 10,
+    "WIS": 14,
+    "CHA": 11
+  },
+  "traits": [
+    {
+      "name": "Skills",
+      "text": "Medicine +4, Religion +2"
+    },
+    {
+      "name": "Senses",
+      "text": "Passive Perception 12"
+    },
+    {
+      "name": "Languages",
+      "text": "Common"
+    }
+  ],
+  "text": "### Actions\n\n**Mace.** Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Bludgeoning damage plus 2 (1d4) Radiant damage.\n\n**Radiant Flame.** Ranged Attack Roll: +4, range 60 ft. Hit: 7 (2d6) Radiant damage.",
+  "book": "srd"
+}

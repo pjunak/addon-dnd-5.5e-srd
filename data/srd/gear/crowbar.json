@@ -1,0 +1,11 @@
+{
+  "id": "crowbar",
+  "kind": "gear",
+  "name": "Crowbar",
+  "edition": "2024",
+  "cost": "2 GP",
+  "weight": "5 lb.",
+  "weightLb": 5,
+  "text": "Using a Crowbar gives you Advantage on Strength checks where the Crowbar’s leverage can be applied.",
+  "book": "srd"
+}

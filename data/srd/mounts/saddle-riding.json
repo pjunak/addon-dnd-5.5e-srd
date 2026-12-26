@@ -1,0 +1,15 @@
+{
+  "id": "saddle-riding",
+  "kind": "mount",
+  "name": "Saddle, Riding",
+  "edition": "2024",
+  "category": "Tack and Harness",
+  "cost": "10 GP",
+  "weight": "25 lb.",
+  "weightLb": 25,
+  "tags": [
+    "mount"
+  ],
+  "text": "A saddle comes with a bit, a bridle, reins, and any other equipment needed to use the saddle.",
+  "book": "srd"
+}

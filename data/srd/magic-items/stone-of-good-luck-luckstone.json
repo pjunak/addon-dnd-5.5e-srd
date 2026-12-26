@@ -1,0 +1,14 @@
+{
+  "id": "stone-of-good-luck-luckstone",
+  "kind": "magic-item",
+  "name": "Stone of Good Luck (Luckstone)",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Uncommon",
+  "attunement": true,
+  "tags": [
+    "wondrous-item"
+  ],
+  "text": "While this polished agate is on your person, you gain a +1 bonus to ability checks and saving throws.",
+  "book": "srd"
+}

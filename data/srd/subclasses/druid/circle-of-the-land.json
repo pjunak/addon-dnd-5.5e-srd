@@ -1,0 +1,199 @@
+{
+  "id": "circle-of-the-land",
+  "kind": "subclass",
+  "name": "Circle of the Land",
+  "classId": "druid",
+  "subclassLevel": 3,
+  "spells": [],
+  "spellcasting": null,
+  "features": [
+    {
+      "level": 3,
+      "id": "circle-of-the-land-spells",
+      "name": "Circle of the Land Spells"
+    },
+    {
+      "level": 3,
+      "id": "lands-aid",
+      "name": "Land’s Aid"
+    },
+    {
+      "level": 6,
+      "id": "natural-recovery",
+      "name": "Natural Recovery"
+    },
+    {
+      "level": 10,
+      "id": "natures-ward",
+      "name": "Nature’s Ward"
+    },
+    {
+      "level": 14,
+      "id": "natures-sanctuary",
+      "name": "Nature’s Sanctuary"
+    }
+  ],
+  "grants": {
+    "choices": [
+      {
+        "id": "circle-of-the-land-terrain",
+        "type": "enumerated",
+        "count": 1,
+        "from": [
+          "arid",
+          "polar",
+          "temperate",
+          "tropical"
+        ],
+        "changeOn": "longRest"
+      }
+    ],
+    "choicePackages": [
+      {
+        "choiceId": "circle-of-the-land-terrain",
+        "options": {
+          "arid": {
+            "spells": [
+              {
+                "level": 3,
+                "ids": [
+                  "blur",
+                  "burning-hands",
+                  "fire-bolt"
+                ],
+                "alwaysPrepared": true
+              },
+              {
+                "level": 5,
+                "ids": [
+                  "fireball"
+                ],
+                "alwaysPrepared": true
+              },
+              {
+                "level": 7,
+                "ids": [
+                  "blight"
+                ],
+                "alwaysPrepared": true
+              },
+              {
+                "level": 9,
+                "ids": [
+                  "wall-of-stone"
+                ],
+                "alwaysPrepared": true
+              }
+            ]
+          },
+          "polar": {
+            "spells": [
+              {
+                "level": 3,
+                "ids": [
+                  "fog-cloud",
+                  "hold-person",
+                  "ray-of-frost"
+                ],
+                "alwaysPrepared": true
+              },
+              {
+                "level": 5,
+                "ids": [
+                  "sleet-storm"
+                ],
+                "alwaysPrepared": true
+              },
+              {
+                "level": 7,
+                "ids": [
+                  "ice-storm"
+                ],
+                "alwaysPrepared": true
+              },
+              {
+                "level": 9,
+                "ids": [
+                  "cone-of-cold"
+                ],
+                "alwaysPrepared": true
+              }
+            ]
+          },
+          "temperate": {
+            "spells": [
+              {
+                "level": 3,
+                "ids": [
+                  "misty-step",
+                  "shocking-grasp",
+                  "sleep"
+                ],
+                "alwaysPrepared": true
+              },
+              {
+                "level": 5,
+                "ids": [
+                  "lightning-bolt"
+                ],
+                "alwaysPrepared": true
+              },
+              {
+                "level": 7,
+                "ids": [
+                  "freedom-of-movement"
+                ],
+                "alwaysPrepared": true
+              },
+              {
+                "level": 9,
+                "ids": [
+                  "tree-stride"
+                ],
+                "alwaysPrepared": true
+              }
+            ]
+          },
+          "tropical": {
+            "spells": [
+              {
+                "level": 3,
+                "ids": [
+                  "acid-splash",
+                  "ray-of-sickness",
+                  "web"
+                ],
+                "alwaysPrepared": true
+              },
+              {
+                "level": 5,
+                "ids": [
+                  "stinking-cloud"
+                ],
+                "alwaysPrepared": true
+              },
+              {
+                "level": 7,
+                "ids": [
+                  "polymorph"
+                ],
+                "alwaysPrepared": true
+              },
+              {
+                "level": 9,
+                "ids": [
+                  "insect-plague"
+                ],
+                "alwaysPrepared": true
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "excerpt": "Pick a land type each Long Rest for matching prepared spells and a resistance, plus a Wild Shape-powered burst of damage and healing, spell slot recovery, Poisoned immunity and a protective grove.",
+  "lore": "*Celebrate Connection to the Natural World*\n\nThe Circle of the Land comprises mystics and sages who safeguard ancient knowledge and rites. These Druids meet within sacred circles of trees or standing stones to whisper primal secrets in Druidic. The circle's wisest members preside as the chief priests of their communities.",
+  "text": "",
+  "book": "srd"
+}

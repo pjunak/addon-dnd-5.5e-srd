@@ -1,0 +1,270 @@
+{
+  "id": "druid",
+  "kind": "class",
+  "name": "Druid",
+  "edition": "2024",
+  "hitDie": "d8",
+  "primaryAbility": [
+    "WIS"
+  ],
+  "savingThrows": [
+    "INT",
+    "WIS"
+  ],
+  "startingProficiencies": {
+    "armor": [
+      "light",
+      "shield"
+    ],
+    "weapons": [
+      "simple"
+    ],
+    "tools": [
+      "herbalism-kit"
+    ],
+    "skills": {
+      "choose": 2,
+      "from": [
+        "arcana",
+        "animalHandling",
+        "insight",
+        "medicine",
+        "nature",
+        "perception",
+        "religion",
+        "survival"
+      ]
+    }
+  },
+  "multiclassProficiencies": {
+    "armor": [
+      "light",
+      "shield"
+    ],
+    "weapons": [],
+    "tools": []
+  },
+  "weaponMastery": {
+    "count": 0
+  },
+  "subclassLevel": 3,
+  "spellcasting": {
+    "ability": "WIS",
+    "type": "full",
+    "prepares": "list",
+    "prepared": true,
+    "ritual": true,
+    "startLevel": 1,
+    "preparationChange": {
+      "on": "longRest",
+      "count": "all"
+    }
+  },
+  "acFormulas": [],
+  "classResources": [
+    {
+      "key": "wild-shape",
+      "name": "Wild Shape",
+      "recharge": [
+        {
+          "on": "short",
+          "amount": 1
+        },
+        {
+          "on": "long",
+          "amount": "full"
+        }
+      ],
+      "minLevel": 2,
+      "progression": [
+        {
+          "level": 2,
+          "max": 2
+        },
+        {
+          "level": 6,
+          "max": 3
+        },
+        {
+          "level": 17,
+          "max": 4
+        }
+      ]
+    }
+  ],
+  "progression": [
+    {
+      "level": 1,
+      "features": [
+        "Spellcasting",
+        "Druidic",
+        "Primal Order"
+      ],
+      "cantripsKnown": 2,
+      "preparedSpells": 4
+    },
+    {
+      "level": 2,
+      "features": [
+        "Wild Shape",
+        "Wild Companion"
+      ],
+      "cantripsKnown": 2,
+      "preparedSpells": 5
+    },
+    {
+      "level": 3,
+      "features": [
+        "Druid Subclass"
+      ],
+      "cantripsKnown": 2,
+      "preparedSpells": 6
+    },
+    {
+      "level": 4,
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 7
+    },
+    {
+      "level": 5,
+      "features": [
+        "Wild Resurgence"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 9
+    },
+    {
+      "level": 6,
+      "features": [
+        "Subclass Feature"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 10
+    },
+    {
+      "level": 7,
+      "features": [
+        "Elemental Fury"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 11
+    },
+    {
+      "level": 8,
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 12
+    },
+    {
+      "level": 9,
+      "features": [],
+      "cantripsKnown": 3,
+      "preparedSpells": 14
+    },
+    {
+      "level": 10,
+      "features": [
+        "Subclass Feature"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 15
+    },
+    {
+      "level": 11,
+      "features": [],
+      "cantripsKnown": 4,
+      "preparedSpells": 16
+    },
+    {
+      "level": 12,
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 16
+    },
+    {
+      "level": 13,
+      "features": [],
+      "cantripsKnown": 4,
+      "preparedSpells": 17
+    },
+    {
+      "level": 14,
+      "features": [
+        "Subclass Feature"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 17
+    },
+    {
+      "level": 15,
+      "features": [
+        "Improved Elemental Fury"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 18
+    },
+    {
+      "level": 16,
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 18
+    },
+    {
+      "level": 17,
+      "features": [],
+      "cantripsKnown": 4,
+      "preparedSpells": 19
+    },
+    {
+      "level": 18,
+      "features": [
+        "Beast Spells"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 20
+    },
+    {
+      "level": 19,
+      "features": [
+        "Epic Boon"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 21
+    },
+    {
+      "level": 20,
+      "features": [
+        "Archdruid"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 22
+    }
+  ],
+  "multiclassRequirements": {
+    "WIS": 13
+  },
+  "management": [
+    {
+      "id": "prepared",
+      "label": "Prepared Spells",
+      "type": "spell_preparation",
+      "source": "class_spell_list",
+      "max_formula": "WIS + level",
+      "changeable_on": "long_rest"
+    }
+  ],
+  "grants": {
+    "choices": []
+  },
+  "text": "## Core Druid Traits\n\n| Trait | Details |\n| --- | --- |\n| Primary Ability | Wisdom |\n| Hit Point Die | D8 per Druid level |\n| Saving Throw Proficiencies | Intelligence and Wisdom |\n| Skill Proficiencies | Choose 2: Animal Handling, Arcana, Insight, Medicine, Nature, Perception, Religion, or Survival |\n| Weapon Proficiencies | Simple weapons |\n| Tool Proficiencies | Herbalism Kit |\n| Armor Training | Light armor and Shields |\n| Starting Equipment | Choose A or B: (A) Leather Armor, Shield, Sickle, Druidic Focus (Quarterstaff), Explorer's Pack, Herbalism Kit, and 9 GP; or (B) 50 GP |\n\n## Becoming a Druid\n\n### As a Level 1 Character\n\n- Gain all the traits in the Core Druid Traits table.\n- Gain the Druid's level 1 features, which are listed in the Druid Features table.\n\n### As a Multiclass Character\n\n- Gain the following traits from the Core Druid Traits table: Hit Point Die and training with Light armor and Shields.\n- Gain the Druid's level 1 features, which are listed in the Druid Features table. See the multiclassing rules in \"Character Creation\" to determine your available spell slots.\n\n## Druid Class Features\n\nAs a Druid, you gain the following class features when you reach the specified Druid levels. These features are listed in the Druid Features table.\n\n### Druid Features\n\n| Level | Proficiency Bonus | Class Features | Wild Shape | Cantrips | Prepared Spells | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 | +2 | Spellcasting, Druidic, Primal Order | — | 2 | 4 | 2 | — | — | — | — | — | — | — | — |\n| 2 | +2 | Wild Shape, Wild Companion | 2 | 2 | 5 | 3 | — | — | — | — | — | — | — | — |\n| 3 | +2 | Druid Subclass | 2 | 2 | 6 | 4 | 2 | — | — | — | — | — | — | — |\n| 4 | +2 | Ability Score Improvement | 2 | 3 | 7 | 4 | 3 | — | — | — | — | — | — | — |\n| 5 | +3 | Wild Resurgence | 2 | 3 | 9 | 4 | 3 | 2 | — | — | — | — | — | — |\n| 6 | +3 | Subclass feature | 3 | 3 | 10 | 4 | 3 | 3 | — | — | — | — | — | — |\n| 7 | +3 | Elemental Fury | 3 | 3 | 11 | 4 | 3 | 3 | 1 | — | — | — | — | — |\n| 8 | +3 | Ability Score Improvement | 3 | 3 | 12 | 4 | 3 | 3 | 2 | — | — | — | — | — |\n| 9 | +4 | — | 3 | 3 | 14 | 4 | 3 | 3 | 3 | 1 | — | — | — | — |\n| 10 | +4 | Subclass feature | 3 | 4 | 15 | 4 | 3 | 3 | 3 | 2 | — | — | — | — |\n| 11 | +4 | — | 3 | 4 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 12 | +4 | Ability Score Improvement | 3 | 4 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 13 | +5 | — | 3 | 4 | 17 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 14 | +5 | Subclass feature | 3 | 4 | 17 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 15 | +5 | Improved Elemental Fury | 3 | 4 | 18 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 16 | +5 | Ability Score Improvement | 3 | 4 | 18 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 17 | +6 | — | 4 | 4 | 19 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |\n| 18 | +6 | Beast Spells | 4 | 4 | 20 | 4 | 3 | 3 | 3 | 3 | 1 | 1 | 1 | 1 |\n| 19 | +6 | Epic Boon | 4 | 4 | 21 | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |\n| 20 | +6 | Archdruid | 4 | 4 | 22 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |",
+  "book": "srd"
+}

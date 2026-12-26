@@ -1,0 +1,38 @@
+{
+  "id": "necklace-of-prayer-beads",
+  "kind": "magic-item",
+  "name": "Necklace of Prayer Beads",
+  "edition": "2024",
+  "itemType": "Wondrous Item",
+  "rarity": "Rare",
+  "attunement": true,
+  "attunementPrerequisites": {
+    "any": [
+      {
+        "classes": {
+          "cleric": 1
+        }
+      },
+      {
+        "classes": {
+          "druid": 1
+        }
+      },
+      {
+        "classes": {
+          "paladin": 1
+        }
+      }
+    ]
+  },
+  "tags": [
+    "neck",
+    "jewelry",
+    "wondrous-item"
+  ],
+  "text": "",
+  "book": "srd",
+  "bodyPlacements": [
+    "neck"
+  ]
+}

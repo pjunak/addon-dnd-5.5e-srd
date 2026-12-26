@@ -1,0 +1,32 @@
+{
+  "id": "invocation-ascendant-step",
+  "kind": "feature",
+  "name": "Ascendant Step",
+  "edition": "2024",
+  "classId": "warlock",
+  "level": 5,
+  "localId": "ascendant-step",
+  "category": "invocation",
+  "prerequisite": {
+    "text": "Level 5+ Warlock",
+    "level": 5
+  },
+  "grants": {
+    "castingAbility": {
+      "fixed": "CHA"
+    },
+    "spells": [
+      {
+        "ids": [
+          "levitate"
+        ],
+        "classId": "warlock",
+        "alwaysPrepared": true,
+        "atWill": true
+      }
+    ]
+  },
+  "excerpt": "Cast Levitate on yourself without expending a spell slot.",
+  "text": "You can cast Levitate on yourself without expending a spell slot.",
+  "book": "srd"
+}

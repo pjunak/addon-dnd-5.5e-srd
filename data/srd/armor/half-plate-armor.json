@@ -1,0 +1,21 @@
+{
+  "id": "half-plate-armor",
+  "kind": "armor",
+  "name": "Half Plate Armor",
+  "edition": "2024",
+  "armorType": "medium",
+  "baseAC": 15,
+  "dexCap": 2,
+  "acBonus": 0,
+  "strReq": 0,
+  "stealthDisadvantage": true,
+  "weight": "40 lb.",
+  "weightLb": 40,
+  "cost": "750 GP",
+  "_acSource": "15 + Dex modifier (max 2)",
+  "text": "Takes 5 minutes to don and 1 minute to doff.",
+  "book": "srd",
+  "bodyPlacements": [
+    "body"
+  ]
+}

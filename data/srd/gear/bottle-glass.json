@@ -1,0 +1,11 @@
+{
+  "id": "bottle-glass",
+  "kind": "gear",
+  "name": "Bottle, Glass",
+  "edition": "2024",
+  "cost": "2 GP",
+  "weight": "2 lb.",
+  "weightLb": 2,
+  "text": "A Glass Bottle holds up to 1½ pints.",
+  "book": "srd"
+}

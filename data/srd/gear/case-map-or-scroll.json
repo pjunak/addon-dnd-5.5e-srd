@@ -1,0 +1,14 @@
+{
+  "id": "case-map-or-scroll",
+  "kind": "gear",
+  "name": "Case, Map or Scroll",
+  "edition": "2024",
+  "cost": "1 GP",
+  "weight": "1 lb.",
+  "weightLb": 1,
+  "tags": [
+    "scroll"
+  ],
+  "text": "A Map or Scroll Case holds up to 10 sheets of [[paper|gear]] or 5 sheets of [[parchment|gear]].",
+  "book": "srd"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "phb-variantrule-stable",
+  "kind": "rule",
+  "name": "Stable",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "A creature is Stable if it has 0 Hit Points but isn't required to make Death Saving Throws. *See also* \"Playing the Game\" (\"Damage and Healing\").",
+  "bastionFacility": {
+    "level": 9,
+    "space": "roomy or vast",
+    "hirelings": 1,
+    "order": "trade"
+  }
+}

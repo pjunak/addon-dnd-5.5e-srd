@@ -1,0 +1,12 @@
+{
+  "id": "wizard-memorize-spell",
+  "kind": "feature",
+  "name": "Memorize Spell",
+  "edition": "2024",
+  "classId": "wizard",
+  "level": 5,
+  "localId": "memorize-spell",
+  "excerpt": "After a Short Rest, swap one prepared level 1+ Wizard spell for another level 1+ spell from your spellbook.",
+  "text": "Whenever you finish a Short Rest, you can study your spellbook and replace one of the level 1+ Wizard spells you have prepared for your Spellcasting feature with another level 1+ spell from the book.",
+  "book": "srd"
+}

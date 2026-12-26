@@ -1,0 +1,13 @@
+{
+  "id": "alchemists-supplies",
+  "kind": "tool",
+  "name": "Alchemist's Supplies",
+  "edition": "2024",
+  "cost": "50 GP",
+  "type": "Artisan's Tools",
+  "ability": "Intelligence",
+  "weight": "8 lb.",
+  "weightLb": 8,
+  "text": "**Utilize:** Identify a substance (DC 15), or start a fire (DC 15)\n\n**Craft:** Acid, Alchemist's Fire, Component Pouch, Oil, Paper, Perfume",
+  "book": "srd"
+}

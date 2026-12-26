@@ -1,0 +1,22 @@
+{
+  "id": "club",
+  "kind": "weapon",
+  "name": "Club",
+  "edition": "2024",
+  "category": "simple",
+  "range": "melee",
+  "damage": "1d4",
+  "damageType": "bludgeoning",
+  "properties": [
+    "light"
+  ],
+  "versatileDamage": null,
+  "thrownRange": null,
+  "rangeNormalLong": null,
+  "mastery": "Slow",
+  "weight": "2 lb.",
+  "weightLb": 2,
+  "cost": "1 SP",
+  "text": "",
+  "book": "srd"
+}

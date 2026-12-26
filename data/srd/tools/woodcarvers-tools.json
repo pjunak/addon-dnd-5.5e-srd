@@ -1,0 +1,13 @@
+{
+  "id": "woodcarvers-tools",
+  "kind": "tool",
+  "name": "Woodcarver’s Tools",
+  "edition": "2024",
+  "cost": "1 GP",
+  "type": "Artisan's Tools",
+  "ability": "Dexterity",
+  "weight": "5 lb.",
+  "weightLb": 5,
+  "text": "**Utilize:** Carve a pattern in wood (DC 10)\n\n**Craft:** Club, Greatclub, Quarterstaff, Ranged weapons (except Pistol, Musket, and Sling), Arcane Focus, Arrows, Bolts, Druidic Focus, Ink Pen, Needles",
+  "book": "srd"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "paladin-paladins-smite",
+  "kind": "feature",
+  "name": "Paladin's Smite",
+  "edition": "2024",
+  "classId": "paladin",
+  "level": 2,
+  "localId": "paladins-smite",
+  "grants": {
+    "spells": [
+      {
+        "ids": [
+          "divine-smite"
+        ],
+        "classId": "paladin",
+        "alwaysPrepared": true,
+        "free": "1/long"
+      }
+    ]
+  },
+  "excerpt": "Divine Smite is always prepared, and you can cast it once per Long Rest without expending a spell slot.",
+  "text": "You always have the *Divine Smite* spell prepared. In addition, you can cast it without expending a spell slot, but you must finish a Long Rest before you can cast it in this way again.",
+  "book": "srd"
+}

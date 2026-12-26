@@ -1,0 +1,38 @@
+{
+  "id": "scorpion",
+  "kind": "monster",
+  "name": "Scorpion",
+  "edition": "2024",
+  "cr": "0 (XP 10; PB +2)",
+  "crValue": 0,
+  "creatureType": "Beast",
+  "size": "Tiny",
+  "type": "Tiny Beast",
+  "alignment": "Unaligned",
+  "ac": 11,
+  "hp": "1 (1d4 − 1)",
+  "speed": "10 ft.",
+  "speeds": {
+    "walk": 10
+  },
+  "stats": {
+    "STR": 2,
+    "DEX": 11,
+    "CON": 8,
+    "INT": 1,
+    "WIS": 8,
+    "CHA": 2
+  },
+  "traits": [
+    {
+      "name": "Senses",
+      "text": "Blindsight 10 ft.; Passive Perception 9"
+    },
+    {
+      "name": "Languages",
+      "text": "None"
+    }
+  ],
+  "text": "### Actions\n\n**Sting.** Melee Attack Roll: +2, reach 5 ft. Hit: 1 Piercing damage plus 3 (1d6) Poison damage.",
+  "book": "srd"
+}
