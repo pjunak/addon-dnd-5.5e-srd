@@ -1,0 +1,16 @@
+# Auto detect text files and keep them LF across development platforms.
+* text=auto eol=lf
+
+# Keep generated and authored text stable across development platforms.
+*.mod text eol=lf
+*.sum text eol=lf
+*.ts text eol=lf
+*.mts text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+
+# The compendium content is a per-record JSON tree (data/<book>/<kind>/<id>.json)
+# that the package ships as its rules content set. These are hand-editable,
+# individually reviewable source files, deliberately not marked
+# linguist-generated so GitHub shows their diffs.

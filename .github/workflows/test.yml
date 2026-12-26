@@ -1,0 +1,71 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["**/*.md"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+env:
+  # Host version whose package inspector checks the release archive.
+  HOST_INSPECTOR: github.com/pjunak/ttrpg-codex/cmd/codex-addon-inspect@v0.0.0-20261205185656-cc08600f240a
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+      - uses: actions/setup-go@v7
+        with:
+          go-version: "1.27.4"
+          cache: false
+      - run: npm ci
+      - run: npm run check:dependencies
+      - name: Lint workflows
+        run: >-
+          go run github.com/rhysd/actionlint/cmd/actionlint@v1.7.12
+          -ignore 'unexpected key "queue" for "concurrency" section'
+      - run: npm run check
+      - run: npm run package
+      - name: Verify the build left tracked source unchanged
+        run: |
+          git diff --exit-code
+          test -z "$(git ls-files -- web)"
+      - name: Locate built package
+        id: package
+        run: |
+          archive="$(jq -er '"dist/\(.id)-\(.version).zip"' addon.json)"
+          test -f "$archive"
+          printf 'archive=%s\n' "$archive" >> "$GITHUB_OUTPUT"
+      - name: Inspect release package with the host inspector
+        run: go run "$HOST_INSPECTOR" "${{ steps.package.outputs.archive }}"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: reviewed-package
+          path: ${{ steps.package.outputs.archive }}
+          if-no-files-found: error
+          retention-days: 14
+
+  publish:
+    name: Publish tested commit
+    needs: test
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: pjunak/ttrpg-codex/.github/actions/publish-addon@b9eed4ef7664c561ee7e78117a1982f5577e92a4

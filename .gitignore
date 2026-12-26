@@ -1,0 +1,35 @@
+# ── Dependencies ───────────────────────────────────────────────
+node_modules/
+dist/
+/web/
+
+
+# ── Secrets and private keys ───────────────────────────────────
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+
+# ── OS / editor noise ──────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# NOTE: data/ is COMMITTED source content (the per-record JSON tree the
+# HOST serves via manifest contentDir) — it is intentionally NOT ignored.
+
+# Local agent state, verification output and branch recovery bundles
+.codex/
+.claude/
+test-results/
+playwright-report/
+*.bundle

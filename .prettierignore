@@ -1,0 +1,8 @@
+node_modules/
+web/
+dist/
+contracts/
+data/
+locales/
+src/**/*.d.ts
+sources/
