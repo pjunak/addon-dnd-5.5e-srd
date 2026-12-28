@@ -13,7 +13,7 @@
   "ritual": false,
   "concentration": false,
   "castingTime": "1 hour",
-  "range": "60 Feet",
+  "range": "60 feet",
   "components": [
     "V",
     "S",

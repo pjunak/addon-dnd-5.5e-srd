@@ -75,7 +75,7 @@ void test("a spell card puts its header in tiles and keeps the rules", () => {
     Components: "V, S, M",
     Duration: "Instantaneous",
   });
-  assert.equal(facts(fireball.pairs)["Material"], "A ball of bat guano and sulfur");
+  assert.equal(facts(fireball.pairs)["Material"], "a ball of bat guano and sulfur");
   assert.match(fireball.body ?? "", /^A bright streak/u);
   assert.match(fireball.body ?? "", /\*\*8d6 Fire damage\*\*/u);
   assert.equal(fireball.more, false);
