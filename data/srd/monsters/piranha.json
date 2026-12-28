@@ -38,6 +38,6 @@
       "text": "The piranha can breathe only underwater."
     }
   ],
-  "text": "",
+  "text": "### Actions\n\n**Bite.** *Melee Attack Roll:* +5 (with Advantage if the target doesn't have all its Hit Points), reach 5 ft. *Hit:* 1 Piercing damage.",
   "book": "srd"
 }

@@ -47,13 +47,13 @@
     },
     {
       "name": "Immutable Form",
-      "text": "The golem can’t shape-shift."
+      "text": "The golem can't shape-shift."
     },
     {
       "name": "Magic Resistance",
       "text": "The golem has Advantage on saving throws against spells and other magical effects."
     }
   ],
-  "text": "### Actions\n\n**Slam.** Melee Attack Roll: +9, reach 5 ft. Hit: 10 (1d10 + 5) Bludgeoning damage plus 6 (1d12) Acid damage, and the target’s Hit Point maximum decreases by an amount equal to the Acid damage taken.",
+  "text": "### Actions\n\n**Multiattack.** The golem makes two Slam attacks, or it makes three Slam attacks if it used Hasten this turn.\n\n**Slam.** *Melee Attack Roll:* +9, reach 5 ft. *Hit:* 10 (1d10 + 5) Bludgeoning damage plus 6 (1d12) Acid damage, and the target's Hit Point maximum decreases by an amount equal to the Acid damage taken.\n\n### Bonus Actions\n\n**Hasten (Recharge 5–6).** The golem takes the Dash and Disengage actions.",
   "book": "srd"
 }

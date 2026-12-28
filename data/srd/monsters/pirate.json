@@ -26,6 +26,10 @@
       "text": "Dex +5, Cha +4"
     },
     {
+      "name": "Gear",
+      "text": "Daggers (6), Leather Armor"
+    },
+    {
       "name": "Senses",
       "text": "Passive Perception 11"
     },
@@ -34,6 +38,6 @@
       "text": "Common plus one other language"
     }
   ],
-  "text": "### Actions\n\n**Dagger.** Melee or Ranged Attack Roll: +5, reach 5 ft. or range 20/60 ft. Hit: 5 (1d4 + 3) Piercing damage.\n\n**Enthralling Panache.** Wisdom Saving Throw: DC 12, one creature the pirate can see within 30 feet. Failure: The target has the Charmed condition until the start of the pirate’s next turn.",
+  "text": "### Actions\n\n**Multiattack.** The pirate makes two Dagger attacks. It can replace one attack with a use of Enthralling Panache.\n\n**Dagger.** *Melee or Ranged Attack Roll:* +5, reach 5 ft. or range 20/60 ft. *Hit:* 5 (1d4 + 3) Piercing damage.\n\n**Enthralling Panache.** *Wisdom Saving Throw:* DC 12, one creature the pirate can see within 30 feet. *Failure:* The target has the Charmed condition until the start of the pirate's next turn.",
   "book": "srd"
 }

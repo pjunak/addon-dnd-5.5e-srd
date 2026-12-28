@@ -34,6 +34,6 @@
       "text": "None"
     }
   ],
-  "text": "### Actions\n\n**Tail.** Melee Attack Roll: +6, reach 10 ft. Hit: 9 (1d10 + 4) Bludgeoning damage. If the target is a Huge or smaller creature, it has the Prone condition.",
+  "text": "### Actions\n\n**Multiattack.** The ankylosaurus makes two Tail attacks.\n\n**Tail.** *Melee Attack Roll:* +6, reach 10 ft. *Hit:* 9 (1d10 + 4) Bludgeoning damage. If the target is a Huge or smaller creature, it has the Prone condition.",
   "book": "srd"
 }

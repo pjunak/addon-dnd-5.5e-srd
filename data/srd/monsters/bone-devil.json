@@ -39,7 +39,7 @@
     },
     {
       "name": "Senses",
-      "text": "Darkvision 120 ft.; Passive Perception 12"
+      "text": "Darkvision 120 ft. (unimpeded by magical Darkness); Passive Perception 12"
     },
     {
       "name": "Languages",
@@ -54,6 +54,6 @@
       "text": "The devil has Advantage on saving throws against spells and other magical effects."
     }
   ],
-  "text": "### Actions\n\n**Claw.** Melee Attack Roll: +8, reach 10 ft. Hit: 13 (2d8 + 4) Slashing damage.\n\n**Infernal Sting.** Melee Attack Roll: +8, reach 10 ft. Hit: 15 (2d10 + 4) Piercing damage plus 18 (4d8) Poison damage, and the target has the Poisoned condition until the start of the devil’s next turn. While Poisoned, the target can’t regain Hit Points.",
+  "text": "### Actions\n\n**Multiattack.** The devil makes two Claw attacks and one Infernal Sting attack.\n\n**Claw.** *Melee Attack Roll:* +8, reach 10 ft. *Hit:* 13 (2d8 + 4) Slashing damage.\n\n**Infernal Sting.** *Melee Attack Roll:* +8, reach 10 ft. *Hit:* 15 (2d10 + 4) Piercing damage plus 18 (4d8) Poison damage, and the target has the Poisoned condition until the start of the devil's next turn. While Poisoned, the target can't regain Hit Points.",
   "book": "srd"
 }

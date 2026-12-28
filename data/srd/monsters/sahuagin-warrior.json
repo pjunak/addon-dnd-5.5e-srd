@@ -39,7 +39,7 @@
     },
     {
       "name": "Blood Frenzy",
-      "text": "The sahuagin has Advantage on attack rolls against any creature that doesn’t have all its Hit Points."
+      "text": "The sahuagin has Advantage on attack rolls against any creature that doesn't have all its Hit Points."
     },
     {
       "name": "Limited Amphibiousness",
@@ -50,6 +50,6 @@
       "text": "The sahuagin can magically control sharks within 120 feet of itself, using a special telepathy."
     }
   ],
-  "text": "### Actions\n\n**Claw.** Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) Slashing damage.",
+  "text": "### Actions\n\n**Multiattack.** The sahuagin makes two Claw attacks.\n\n**Claw.** *Melee Attack Roll:* +3, reach 5 ft. *Hit:* 4 (1d6 + 1) Slashing damage.\n\n### Bonus Actions\n\n**Aquatic Charge.** The sahuagin swims up to its Swim Speed straight toward an enemy it can see.",
   "book": "srd"
 }

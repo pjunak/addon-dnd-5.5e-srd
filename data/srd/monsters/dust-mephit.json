@@ -43,9 +43,9 @@
     },
     {
       "name": "Death Burst",
-      "text": "The mephit explodes when it dies. Dexterity Saving Throw: DC 10, each creature in a 5-foot Emanation originating from the mephit. Failure: 5 (2d4) Bludgeoning damage. Success: Half damage."
+      "text": "The mephit explodes when it dies. *Dexterity Saving Throw:* DC 10, each creature in a 5-foot Emanation originating from the mephit. *Failure:* 5 (2d4) Bludgeoning damage. *Success:* Half damage."
     }
   ],
-  "text": "### Actions\n\n**Claw.** Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Slashing damage.\n\n**Blinding Breath (Recharge 6).** Dexterity Saving Throw: DC 10, each creature in a 15-foot Cone. Failure: The target has the Blinded condition until the end of the mephit’s next turn.",
+  "text": "### Actions\n\n**Claw.** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 4 (1d4 + 2) Slashing damage.\n\n**Blinding Breath (Recharge 6).** *Dexterity Saving Throw:* DC 10, each creature in a 15-foot Cone. *Failure:* The target has the Blinded condition until the end of the mephit's next turn.\n\n**Sleep (1/Day).** The mephit casts the *Sleep* spell, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 10).",
   "book": "srd"
 }

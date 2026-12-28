@@ -38,6 +38,6 @@
       "text": "None"
     }
   ],
-  "text": "### Actions\n\n**Fist.** Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Bludgeoning damage.\n\n**Rock (Recharge 6).** Ranged Attack Roll: +5, range 25/50 ft. Hit: 10 (2d6 + 3) Bludgeoning damage.",
+  "text": "### Actions\n\n**Multiattack.** The ape makes two Fist attacks.\n\n**Fist.** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 5 (1d4 + 3) Bludgeoning damage.\n\n**Rock (Recharge 6).** *Ranged Attack Roll:* +5, range 25/50 ft. *Hit:* 10 (2d6 + 3) Bludgeoning damage.",
   "book": "srd"
 }

@@ -46,6 +46,6 @@
       "text": "While in sunlight, the specter has Disadvantage on ability checks and attack rolls."
     }
   ],
-  "text": "### Actions\n\n**Life Drain.** _Melee Attack Roll:_ +4, reach 5 ft. _Hit:_ 7 (2d6) Necrotic damage. If the target is a creature, its Hit Point maximum decreases by an amount equal to the damage taken.",
+  "text": "### Actions\n\n**Life Drain.** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 7 (2d6) Necrotic damage. If the target is a creature, its Hit Point maximum decreases by an amount equal to the damage taken.",
   "book": "srd"
 }

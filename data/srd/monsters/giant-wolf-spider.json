@@ -31,7 +31,7 @@
     },
     {
       "name": "Senses",
-      "text": "Blindsight 10 ft.; Darkvision 60 ft.; Passive Perception 13"
+      "text": "Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 13"
     },
     {
       "name": "Languages",
@@ -42,6 +42,6 @@
       "text": "The spider can climb difficult surfaces, including along ceilings, without needing to make an ability check."
     }
   ],
-  "text": "### Actions\n\n**Bite.** Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Piercing damage plus 5 (2d4) Poison damage.",
+  "text": "### Actions\n\n**Bite.** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 5 (1d4 + 3) Piercing damage plus 5 (2d4) Poison damage.",
   "book": "srd"
 }

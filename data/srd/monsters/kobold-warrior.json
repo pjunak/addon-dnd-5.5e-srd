@@ -22,6 +22,10 @@
   },
   "traits": [
     {
+      "name": "Gear",
+      "text": "Daggers (3)"
+    },
+    {
       "name": "Senses",
       "text": "Darkvision 60 ft.; Passive Perception 8"
     },
@@ -31,13 +35,13 @@
     },
     {
       "name": "Pack Tactics",
-      "text": "The kobold has Advantage on an attack roll against a creature if at least one of the kobold’s allies is within 5 feet of the creature and the ally doesn’t have the Incapacitated condition."
+      "text": "The kobold has Advantage on an attack roll against a creature if at least one of the kobold's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     },
     {
       "name": "Sunlight Sensitivity",
       "text": "While in sunlight, the kobold has Disadvantage on ability checks and attack rolls."
     }
   ],
-  "text": "### Actions\n\n**Dagger.** Melee or Ranged Attack Roll: +4, reach 5 ft. or range 20/60 ft. Hit: 4 (1d4 + 2) Piercing damage.",
+  "text": "### Actions\n\n**Dagger.** *Melee or Ranged Attack Roll:* +4, reach 5 ft. or range 20/60 ft. *Hit:* 4 (1d4 + 2) Piercing damage.",
   "book": "srd"
 }

@@ -46,6 +46,6 @@
       "text": "The hippopotamus can hold its breath for 10 minutes."
     }
   ],
-  "text": "### Actions\n\n**Bite.** Melee Attack Roll: +7, reach 5 ft. Hit: 16 (2d10 + 5) Piercing damage.",
+  "text": "### Actions\n\n**Multiattack.** The hippopotamus makes two Bite attacks.\n\n**Bite.** *Melee Attack Roll:* +7, reach 5 ft. *Hit:* 16 (2d10 + 5) Piercing damage.",
   "book": "srd"
 }

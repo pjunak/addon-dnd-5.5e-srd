@@ -35,7 +35,7 @@
     },
     {
       "name": "Senses",
-      "text": "Blindsight 60 ft.; Darkvision 120 ft.; Passive Perception 26"
+      "text": "Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 26"
     },
     {
       "name": "Languages",
@@ -50,6 +50,6 @@
       "text": "If the dragon fails a saving throw, it can choose to succeed instead."
     }
   ],
-  "text": "### Actions\n\n**Rend.** Melee Attack Roll: +15, reach 15 ft. Hit: 17 (2d8 + 8) Slashing damage plus 9 (2d8) Acid damage.\n\n**Acid Breath (Recharge 5–6).** Dexterity Saving Throw: DC 22, each creature in a 90-foot-long, 10-foot-wide Line. Failure: 67 (15d8) Acid damage. Success: Half damage.\n\n**Cloud of Insects.** Dexterity Saving Throw: DC 21, one creature the dragon can see within 120 feet. Failure: 33 (6d10) Poison damage, and the target has Disadvantage on saving throws to maintain Concentration until the end of its next turn. Failure or Success: The dragon can’t take this action again until the start of its next turn.",
+  "text": "### Actions\n\n**Multiattack.** The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast *Acid Arrow* (level 4 version).\n\n**Rend.** *Melee Attack Roll:* +15, reach 15 ft. *Hit:* 17 (2d8 + 8) Slashing damage plus 9 (2d8) Acid damage.\n\n**Acid Breath (Recharge 5–6).** *Dexterity Saving Throw:* DC 22, each creature in a 90-foot-long, 10-foot-wide Line. *Failure:* 67 (15d8) Acid damage. *Success:* Half damage.\n\n**Spellcasting.** The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 21, +13 to hit with spell attacks):\n\n**At Will:** *Acid Arrow* (level 4 version), *Detect Magic*, *Fear*\n\n**1/Day Each:** *Create Undead*, *Speak with Dead*, *Vitriolic Sphere* (level 5 version)\n\n### Legendary Actions\n\n*Legendary Action Uses: 3 (4 in Lair). Immediately after another creature's turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns.*\n\n**Cloud of Insects.** *Dexterity Saving Throw:* DC 21, one creature the dragon can see within 120 feet. *Failure:* 33 (6d10) Poison damage, and the target has Disadvantage on saving throws to maintain Concentration until the end of its next turn. *Failure or Success:* The dragon can't take this action again until the start of its next turn.\n\n**Frightful Presence.** The dragon uses Spellcasting to cast *Fear*. The dragon can't take this action again until the start of its next turn.\n\n**Pounce.** The dragon moves up to half its Speed, and it makes one Rend attack.",
   "book": "srd"
 }

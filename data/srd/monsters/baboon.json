@@ -35,9 +35,9 @@
     },
     {
       "name": "Pack Tactics",
-      "text": "The baboon has Advantage on an attack roll against a creature if at least one of the baboon’s allies is within 5 feet of the creature and the ally doesn’t have the Incapacitated condition."
+      "text": "The baboon has Advantage on an attack roll against a creature if at least one of the baboon's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     }
   ],
-  "text": "",
+  "text": "### Actions\n\n**Bite.** *Melee Attack Roll:* +1, reach 5 ft. *Hit:* 1 (1d4 − 1) Piercing damage.",
   "book": "srd"
 }

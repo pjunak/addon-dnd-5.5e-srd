@@ -26,6 +26,10 @@
       "text": "Nature +4, Perception +5, Stealth +6, Survival +5"
     },
     {
+      "name": "Gear",
+      "text": "Leather Armor, Longbow, Shortsword"
+    },
+    {
       "name": "Senses",
       "text": "Passive Perception 15"
     },
@@ -34,6 +38,6 @@
       "text": "Common plus one other language"
     }
   ],
-  "text": "### Actions\n\n**Shortsword.** Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage.\n\n**Longbow.** Ranged Attack Roll: +4, range 150/600 ft. Hit: 6 (1d8 + 2) Piercing damage.",
+  "text": "### Actions\n\n**Multiattack.** The scout makes two attacks, using Shortsword and Longbow in any combination.\n\n**Shortsword.** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Piercing damage.\n\n**Longbow.** *Ranged Attack Roll:* +4, range 150/600 ft. *Hit:* 6 (1d8 + 2) Piercing damage.",
   "book": "srd"
 }

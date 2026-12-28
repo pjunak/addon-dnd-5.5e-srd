@@ -26,6 +26,10 @@
       "text": "Str +5, Con +5, Cha +2"
     },
     {
+      "name": "Gear",
+      "text": "Chain Mail, Heavy Crossbow, Warhammer"
+    },
+    {
       "name": "Senses",
       "text": "Passive Perception 10"
     },
@@ -35,9 +39,9 @@
     },
     {
       "name": "Pack Tactics",
-      "text": "The tough has Advantage on an attack roll against a creature if at least one of the tough’s allies is within 5 feet of the creature and the ally doesn’t have the Incapacitated condition."
+      "text": "The tough has Advantage on an attack roll against a creature if at least one of the tough's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     }
   ],
-  "text": "### Actions\n\n**Warhammer.** Melee Attack Roll: +5, reach 5 ft. Hit: 12 (2d8 + 3) Bludgeoning damage. If the target is a Large or smaller creature, the tough pushes the target up to 10 feet straight away from itself.\n\n**Heavy Crossbow.** Ranged Attack Roll: +4, range 100/400 ft. Hit: 13 (2d10 + 2) Piercing damage.",
+  "text": "### Actions\n\n**Multiattack.** The tough makes two attacks, using Warhammer or Heavy Crossbow in any combination.\n\n**Warhammer.** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 12 (2d8 + 3) Bludgeoning damage. If the target is a Large or smaller creature, the tough pushes the target up to 10 feet straight away from itself.\n\n**Heavy Crossbow.** *Ranged Attack Roll:* +4, range 100/400 ft. *Hit:* 13 (2d10 + 2) Piercing damage.",
   "book": "srd"
 }

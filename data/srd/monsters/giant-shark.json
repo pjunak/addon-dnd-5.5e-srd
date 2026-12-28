@@ -42,6 +42,6 @@
       "text": "The shark can breathe only underwater."
     }
   ],
-  "text": "### Actions\n\n**Bite.** Melee Attack Roll: +9 (with Advantage if the target doesn’t have all its Hit Points), reach 5 ft. Hit: 22 (3d10 + 6) Piercing damage.",
+  "text": "### Actions\n\n**Multiattack.** The shark makes two Bite attacks.\n\n**Bite.** *Melee Attack Roll:* +9 (with Advantage if the target doesn't have all its Hit Points), reach 5 ft. *Hit:* 22 (3d10 + 6) Piercing damage.",
   "book": "srd"
 }

@@ -38,6 +38,6 @@
       "text": "The archelon can breathe air and water."
     }
   ],
-  "text": "### Actions\n\n**Bite.** Melee Attack Roll: +6, reach 5 ft. Hit: 14 (3d6 + 4) Piercing damage.",
+  "text": "### Actions\n\n**Multiattack.** The archelon makes two Bite attacks.\n\n**Bite.** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 14 (3d6 + 4) Piercing damage.",
   "book": "srd"
 }

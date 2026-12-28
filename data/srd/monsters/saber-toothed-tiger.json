@@ -45,6 +45,6 @@
       "text": "With a 10-foot running start, the tiger can Long Jump up to 25 feet."
     }
   ],
-  "text": "### Actions\n\n**Rend.** Melee Attack Roll: +6, reach 5 ft. Hit: 11 (2d6 + 4) Slashing damage.",
+  "text": "### Actions\n\n**Multiattack.** The tiger makes two Rend attacks.\n\n**Rend.** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 11 (2d6 + 4) Slashing damage.\n\n### Bonus Actions\n\n**Nimble Escape.** The tiger takes the Disengage or Hide action.",
   "book": "srd"
 }

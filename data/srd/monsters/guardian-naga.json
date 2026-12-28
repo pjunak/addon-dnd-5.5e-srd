@@ -43,9 +43,9 @@
     },
     {
       "name": "Celestial Restoration",
-      "text": "If the naga dies, it returns to life in 1d6 days and regains all its Hit Points unless _Dispel Evil and Good_ is cast on its remains."
+      "text": "If the naga dies, it returns to life in 1d6 days and regains all its Hit Points unless *Dispel Evil and Good* is cast on its remains."
     }
   ],
-  "text": "### Actions\n\n**Multiattack.** The naga makes two Bite attacks. It can replace any attack with a use of Poisonous Spittle.\n\n**Bite.** _Melee Attack Roll:_ +8, reach 10 ft. _Hit:_ 17 (2d12 + 4) Piercing damage plus 22 (4d10) Poison damage.\n\n**Poisonous Spittle.** _Constitution Saving Throw:_ DC 16, one creature the naga can see within 60 feet. _Failure:_ 31 (7d8) Poison damage, and the target has the Blinded condition until the start of the naga's next turn. _Success:_ Half damage only.\n\n**Spellcasting.** The naga casts one of the following spells, requiring no Somatic or Material components and using Wisdom as the spellcasting ability (spell save DC 16): \n **At Will:** _Thaumaturgy_ \n **1/Day Each:** _Clairvoyance_, _Cure Wounds_ (level 6 version), _Flame Strike_ (level 6 version), _Geas_, _True Seeing_",
+  "text": "### Actions\n\n**Multiattack.** The naga makes two Bite attacks. It can replace any attack with a use of Poisonous Spittle.\n\n**Bite.** *Melee Attack Roll:* +8, reach 10 ft. *Hit:* 17 (2d12 + 4) Piercing damage plus 22 (4d10) Poison damage.\n\n**Poisonous Spittle.** *Constitution Saving Throw:* DC 16, one creature the naga can see within 60 feet. *Failure:* 31 (7d8) Poison damage, and the target has the Blinded condition until the start of the naga's next turn. *Success:* Half damage only.\n\n**Spellcasting.** The naga casts one of the following spells, requiring no Somatic or Material components and using Wisdom as the spellcasting ability (spell save DC 16):\n\n**At Will:** *Thaumaturgy*\n\n**1/Day Each:** *Clairvoyance*, *Cure Wounds* (level 6 version), *Flame Strike* (level 6 version), *Geas*, *True Seeing*",
   "book": "srd"
 }

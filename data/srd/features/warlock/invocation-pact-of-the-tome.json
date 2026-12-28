@@ -16,18 +16,7 @@
         "id": "book-of-shadows-cantrips",
         "choose": 3,
         "spellLevel": 0,
-        "from": {
-          "class": [
-            "bard",
-            "cleric",
-            "druid",
-            "paladin",
-            "ranger",
-            "sorcerer",
-            "warlock",
-            "wizard"
-          ]
-        },
+        "from": {},
         "classId": "warlock",
         "alwaysPrepared": true
       },
@@ -36,16 +25,6 @@
         "choose": 2,
         "spellLevel": 1,
         "from": {
-          "class": [
-            "bard",
-            "cleric",
-            "druid",
-            "paladin",
-            "ranger",
-            "sorcerer",
-            "warlock",
-            "wizard"
-          ],
           "ritual": true
         },
         "classId": "warlock",

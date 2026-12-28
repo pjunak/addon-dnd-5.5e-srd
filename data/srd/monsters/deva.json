@@ -54,6 +54,6 @@
       "text": "The deva has Advantage on saving throws against spells and other magical effects."
     }
   ],
-  "text": "### Actions\n\n**Holy Mace.** Melee Attack Roll: +8, reach 5 ft. Hit: 7 (1d6 + 4) Bludgeoning damage plus 18 (4d8) Radiant damage.",
+  "text": "### Actions\n\n**Multiattack.** The deva makes two Holy Mace attacks.\n\n**Holy Mace.** *Melee Attack Roll:* +8, reach 5 ft. *Hit:* 7 (1d6 + 4) Bludgeoning damage plus 18 (4d8) Radiant damage.\n\n**Spellcasting.** The deva casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 17):\n\n**At Will:** *Detect Evil and Good*, *Shapechange* (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)\n\n**1/Day Each:** *Commune*, *Raise Dead*\n\n### Bonus Actions\n\n**Divine Aid (2/Day).** The deva casts *Cure Wounds*, *Lesser Restoration*, or *Remove Curse*, using the same spellcasting ability as Spellcasting.",
   "book": "srd"
 }

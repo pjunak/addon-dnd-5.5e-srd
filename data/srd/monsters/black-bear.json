@@ -39,6 +39,6 @@
       "text": "None"
     }
   ],
-  "text": "### Actions\n\n**Rend.** Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Slashing damage.",
+  "text": "### Actions\n\n**Multiattack.** The bear makes two Rend attacks.\n\n**Rend.** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Slashing damage.",
   "book": "srd"
 }

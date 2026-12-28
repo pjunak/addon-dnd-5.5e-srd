@@ -38,6 +38,6 @@
       "text": "Common, Giant"
     }
   ],
-  "text": "### Actions\n\n**Thunderous Mace.** Melee Attack Roll: +12, reach 10 ft. Hit: 21 (3d8 + 8) Bludgeoning damage plus 7 (2d6) Thunder damage.\n\n**Thundercloud.** Ranged Attack Roll: +12, range 240 ft. Hit: 18 (3d6 + 8) Thunder damage, and the target has the Incapacitated condition until the end of its next turn.",
+  "text": "### Actions\n\n**Multiattack.** The giant makes two attacks, using Thunderous Mace or Thundercloud in any combination. It can replace one attack with a use of Spellcasting to cast *Fog Cloud*.\n\n**Thunderous Mace.** *Melee Attack Roll:* +12, reach 10 ft. *Hit:* 21 (3d8 + 8) Bludgeoning damage plus 7 (2d6) Thunder damage.\n\n**Thundercloud.** *Ranged Attack Roll:* +12, range 240 ft. *Hit:* 18 (3d6 + 8) Thunder damage, and the target has the Incapacitated condition until the end of its next turn.\n\n**Spellcasting.** The giant casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 15):\n\n**At Will:** *Detect Magic*, *Fog Cloud*, *Light*\n\n**1/Day Each:** *Control Weather*, *Gaseous Form*, *Telekinesis*\n\n### Bonus Actions\n\n**Misty Step.** The giant casts the *Misty Step* spell, using the same spellcasting ability as Spellcasting.",
   "book": "srd"
 }

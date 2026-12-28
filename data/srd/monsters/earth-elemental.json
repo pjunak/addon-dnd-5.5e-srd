@@ -31,7 +31,7 @@
     },
     {
       "name": "Senses",
-      "text": "Darkvision 60 ft.; Tremorsense 60 ft.; Passive Perception 10"
+      "text": "Darkvision 60 ft., Tremorsense 60 ft.; Passive Perception 10"
     },
     {
       "name": "Languages",
@@ -39,13 +39,13 @@
     },
     {
       "name": "Earth Glide",
-      "text": "The elemental can burrow through nonmagical, unworked earth and stone. While doing so, the elemental doesn’t disturb the material it moves through."
+      "text": "The elemental can burrow through nonmagical, unworked earth and stone. While doing so, the elemental doesn't disturb the material it moves through."
     },
     {
       "name": "Siege Monster",
       "text": "The elemental deals double damage to objects and structures."
     }
   ],
-  "text": "### Actions\n\n**Slam.** Melee Attack Roll: +8, reach 10 ft. Hit: 14 (2d8 + 5) Bludgeoning damage.\n\n**Rock Launch.** Ranged Attack Roll: +8, range 60 ft. Hit: 8 (1d6 + 5) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition.",
+  "text": "### Actions\n\n**Multiattack.** The elemental makes two attacks, using Slam or Rock Launch in any combination.\n\n**Slam.** *Melee Attack Roll:* +8, reach 10 ft. *Hit:* 14 (2d8 + 5) Bludgeoning damage.\n\n**Rock Launch.** *Ranged Attack Roll:* +8, range 60 ft. *Hit:* 8 (1d6 + 5) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition.",
   "book": "srd"
 }

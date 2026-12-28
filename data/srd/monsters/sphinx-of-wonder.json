@@ -42,6 +42,6 @@
       "text": "The sphinx has Advantage on saving throws against spells and other magical effects."
     }
   ],
-  "text": "### Actions\n\n**Rend.** Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Slashing damage plus 7 (2d6) Radiant damage.",
+  "text": "### Actions\n\n**Rend.** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 5 (1d4 + 3) Slashing damage plus 7 (2d6) Radiant damage.\n\n### Reactions\n\n**Burst of Ingenuity (2/Day).** *Trigger:* The sphinx or another creature within 30 feet makes an ability check or a saving throw. *Response:* The sphinx adds 2 to the roll.",
   "book": "srd"
 }

@@ -26,6 +26,10 @@
       "text": "Athletics +6, Perception +4"
     },
     {
+      "name": "Gear",
+      "text": "Breastplate, Javelins (6), Longsword, Shield"
+    },
+    {
       "name": "Senses",
       "text": "Passive Perception 14"
     },
@@ -34,6 +38,6 @@
       "text": "Common"
     }
   ],
-  "text": "### Actions\n\n**Javelin.** Melee or Ranged Attack Roll: +6, reach 5 ft. or range 30/120 ft. Hit: 14 (3d6 + 4) Piercing damage.\n\n**Longsword.** Melee Attack Roll: +6, reach 5 ft. Hit: 15 (2d10 + 4) Slashing damage.",
+  "text": "### Actions\n\n**Multiattack.** The guard makes two attacks, using Javelin or Longsword in any combination.\n\n**Javelin.** *Melee or Ranged Attack Roll:* +6, reach 5 ft. or range 30/120 ft. *Hit:* 14 (3d6 + 4) Piercing damage.\n\n**Longsword.** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 15 (2d10 + 4) Slashing damage.",
   "book": "srd"
 }

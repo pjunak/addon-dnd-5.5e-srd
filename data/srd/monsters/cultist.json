@@ -30,6 +30,10 @@
       "text": "Deception +2, Religion +2"
     },
     {
+      "name": "Gear",
+      "text": "Leather Armor, Sickle"
+    },
+    {
       "name": "Senses",
       "text": "Passive Perception 10"
     },
@@ -38,6 +42,6 @@
       "text": "Common"
     }
   ],
-  "text": "### Actions\n\n**Ritual Sickle.** Melee Attack Roll: +3, reach 5 ft. Hit: 3 (1d4 + 1) Slashing damage plus 1 Necrotic damage.",
+  "text": "### Actions\n\n**Ritual Sickle.** *Melee Attack Roll:* +3, reach 5 ft. *Hit:* 3 (1d4 + 1) Slashing damage plus 1 Necrotic damage.",
   "book": "srd"
 }

@@ -31,7 +31,7 @@
     },
     {
       "name": "Senses",
-      "text": "Darkvision 120 ft.; Passive Perception 10"
+      "text": "Darkvision 120 ft. (unimpeded by magical Darkness); Passive Perception 10"
     },
     {
       "name": "Languages",
@@ -39,9 +39,9 @@
     },
     {
       "name": "Hellish Restoration",
-      "text": "If the lemure dies in the Nine Hells, it revives with all its Hit Points in 1d10 days unless it is killed by a creature under the effects of a Bless spell or its remains are sprinkled with Holy Water."
+      "text": "If the lemure dies in the Nine Hells, it revives with all its Hit Points in 1d10 days unless it is killed by a creature under the effects of a *Bless* spell or its remains are sprinkled with Holy Water."
     }
   ],
-  "text": "### Actions\n\n**Vile Slime.** Melee Attack Roll: +2, reach 5 ft. Hit: 2 (1d4) Poison damage.",
+  "text": "### Actions\n\n**Vile Slime.** *Melee Attack Roll:* +2, reach 5 ft. *Hit:* 2 (1d4) Poison damage.",
   "book": "srd"
 }

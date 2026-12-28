@@ -43,9 +43,9 @@
     },
     {
       "name": "Flyby",
-      "text": "The owl doesn’t provoke an Opportunity Attack when it flies out of an enemy’s reach."
+      "text": "The owl doesn't provoke an Opportunity Attack when it flies out of an enemy's reach."
     }
   ],
-  "text": "### Actions\n\n**Talons.** Melee Attack Roll: +4, reach 5 ft. Hit: 7 (1d10 + 2) Slashing damage.",
+  "text": "### Actions\n\n**Talons.** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 7 (1d10 + 2) Slashing damage.\n\n**Spellcasting.** The owl casts one of the following spells, requiring no spell components and using Wisdom as the spellcasting ability:\n\n**At Will:** *Detect Evil and Good*, *Detect Magic*\n\n**1/Day:** *Clairvoyance*",
   "book": "srd"
 }

@@ -30,14 +30,18 @@
       "text": "Arcana +6, History +6, Perception +4"
     },
     {
+      "name": "Gear",
+      "text": "Wand"
+    },
+    {
       "name": "Senses",
       "text": "Passive Perception 14"
     },
     {
       "name": "Languages",
-      "text": "Common and any three languages"
+      "text": "Common plus three other languages"
     }
   ],
-  "text": "### Actions\n\n**Arcane Burst.** Melee or Ranged Attack Roll: +6, reach 5 ft. or range 120 ft. Hit: 16 (3d8 + 3) Force damage.",
+  "text": "### Actions\n\n**Multiattack.** The mage makes three Arcane Burst attacks.\n\n**Arcane Burst.** *Melee or Ranged Attack Roll:* +6, reach 5 ft. or range 120 ft. *Hit:* 16 (3d8 + 3) Force damage.\n\n**Spellcasting.** The mage casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 14):\n\n**At Will:** *Detect Magic*, *Light*, *Mage Armor* (included in AC), *Mage Hand*, *Prestidigitation*\n\n**2/Day Each:** *Fireball* (level 4 version), *Invisibility*\n\n**1/Day Each:** *Cone of Cold*, *Fly*\n\n### Bonus Actions\n\n**Misty Step (3/Day).** The mage casts *Misty Step*, using the same spellcasting ability as Spellcasting.\n\n### Reactions\n\n**Protective Magic (3/Day).** The mage casts *Counterspell* or *Shield* in response to the spell's trigger, using the same spellcasting ability as Spellcasting.",
   "book": "srd"
 }

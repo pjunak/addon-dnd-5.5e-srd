@@ -39,9 +39,9 @@
     },
     {
       "name": "Incubus Form",
-      "text": "When the succubus finishes a Long Rest, it can shape-shift into an Incubus, using that stat block instead of this one."
+      "text": "When the succubus finishes a Long Rest, it can shape-shift into an **Incubus**, using that stat block instead of this one."
     }
   ],
-  "text": "### Actions\n\n**Fiendish Touch.** Melee Attack Roll: +7, reach 5 ft. Hit: 16 (2d10 + 5) Psychic damage.\n\n**Draining Kiss.** Constitution Saving Throw: DC 15, one creature Charmed by the succubus within 5 feet. Failure: 13 (3d8) Psychic damage. Success: Half damage. Failure or Success: The target’s Hit Point maximum decreases by an amount equal to the damage taken.",
+  "text": "### Actions\n\n**Multiattack.** The succubus makes one Fiendish Touch attack and uses Charm or Draining Kiss.\n\n**Fiendish Touch.** *Melee Attack Roll:* +7, reach 5 ft. *Hit:* 16 (2d10 + 5) Psychic damage.\n\n**Charm.** The succubus casts Dominate Person (level 8 version), requiring no spell components and using Charisma as the spellcasting ability (spell save DC 15).\n\n**Draining Kiss.** *Constitution Saving Throw:* DC 15, one creature Charmed by the succubus within 5 feet. *Failure:* 13 (3d8) Psychic damage. *Success:* Half damage. *Failure or Success:* The target's Hit Point maximum decreases by an amount equal to the damage taken.\n\n### Bonus Actions\n\n**Shape-Shift.** The succubus shape-shifts into a Medium or Small Humanoid, or it returns to its true form. Its game statistics are the same in each form, except its Fly Speed is available only in its true form. Any equipment it is wearing or carrying isn't transformed.",
   "book": "srd"
 }

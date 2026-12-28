@@ -35,7 +35,7 @@
     },
     {
       "name": "Senses",
-      "text": "Blindsight 10 ft.; Darkvision 60 ft.; Passive Perception 14"
+      "text": "Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 14"
     },
     {
       "name": "Languages",
@@ -43,9 +43,9 @@
     },
     {
       "name": "Ice Walk",
-      "text": "The dragon can move across and climb icy surfaces without needing to make an ability check. Additionally, Difficult Terrain composed of ice or snow doesn’t cost it extra movement."
+      "text": "The dragon can move across and climb icy surfaces without needing to make an ability check. Additionally, Difficult Terrain composed of ice or snow doesn't cost it extra movement."
     }
   ],
-  "text": "### Actions\n\n**Rend.** Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Slashing damage plus 2 (1d4) Cold damage.\n\n**Cold Breath (Recharge 5–6).** Constitution Saving Throw: DC 12, each creature in a 15-foot Cone. Failure: 22 (5d8) Cold damage. Success: Half damage.",
+  "text": "### Actions\n\n**Multiattack.** The dragon makes two Rend attacks.\n\n**Rend.** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 6 (1d8 + 2) Slashing damage plus 2 (1d4) Cold damage.\n\n**Cold Breath (Recharge 5–6).** *Constitution Saving Throw:* DC 12, each creature in a 15-foot Cone. *Failure:* 22 (5d8) Cold damage. *Success:* Half damage.",
   "book": "srd"
 }

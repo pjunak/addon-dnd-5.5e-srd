@@ -43,9 +43,9 @@
     },
     {
       "name": "Jumper",
-      "text": "The cat’s jump distance is determined using its Dexterity rather than its Strength."
+      "text": "The cat's jump distance is determined using its Dexterity rather than its Strength."
     }
   ],
-  "text": "",
+  "text": "### Actions\n\n**Scratch.** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 1 Slashing damage.",
   "book": "srd"
 }

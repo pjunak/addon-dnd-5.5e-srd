@@ -39,13 +39,13 @@
     },
     {
       "name": "Pack Tactics",
-      "text": "The shark has Advantage on an attack roll against a creature if at least one of the shark’s allies is within 5 feet of the creature and the ally doesn’t have the Incapacitated condition."
+      "text": "The shark has Advantage on an attack roll against a creature if at least one of the shark's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     },
     {
       "name": "Water Breathing",
       "text": "The shark can breathe only underwater."
     }
   ],
-  "text": "### Actions\n\n**Bite.** Melee Attack Roll: +4, reach 5 ft. Hit: 7 (2d4 + 2) Piercing damage.",
+  "text": "### Actions\n\n**Bite.** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 7 (2d4 + 2) Piercing damage.",
   "book": "srd"
 }

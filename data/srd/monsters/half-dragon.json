@@ -35,7 +35,7 @@
     },
     {
       "name": "Senses",
-      "text": "Blindsight 10 ft.; Darkvision 60 ft.; Passive Perception 15"
+      "text": "Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 15"
     },
     {
       "name": "Languages",
@@ -43,9 +43,9 @@
     },
     {
       "name": "Draconic Origin",
-      "text": "The half-dragon is related to a type of dragon associated with one of the following damage types (DM’s choice): Acid, Cold, Fire, Lightning, or Poison. This choice affects other aspects of the stat block."
+      "text": "The half-dragon is related to a type of dragon associated with one of the following damage types (DM's choice): Acid, Cold, Fire, Lightning, or Poison. This choice affects other aspects of the stat block."
     }
   ],
-  "text": "### Actions\n\n**Claw.** Melee Attack Roll: +7, reach 10 ft. Hit: 6 (1d4 + 4) Slashing damage plus 7 (2d6) damage of the type chosen for the Draconic Origin trait.\n\n**Dragon’s Breath (Recharge 5–6).** Dexterity Saving Throw: DC 14, each creature in a 30-foot Cone. Failure: 28 (8d6) damage of the type chosen for the Draconic Origin trait. Success: Half damage.",
+  "text": "### Actions\n\n**Multiattack.** The half-dragon makes two Claw attacks.\n\n**Claw.** *Melee Attack Roll:* +7, reach 10 ft. *Hit:* 6 (1d4 + 4) Slashing damage plus 7 (2d6) damage of the type chosen for the Draconic Origin trait.\n\n**Dragon's Breath (Recharge 5–6).** *Dexterity Saving Throw:* DC 14, each creature in a 30-foot Cone. *Failure:* 28 (8d6) damage of the type chosen for the Draconic Origin trait. *Success:* Half damage.\n\n### Bonus Actions\n\n**Leap.** The half-dragon jumps up to 30 feet by spending 10 feet of movement.",
   "book": "srd"
 }

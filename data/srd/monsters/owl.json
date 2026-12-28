@@ -39,9 +39,9 @@
     },
     {
       "name": "Flyby",
-      "text": "The owl doesn’t provoke an Opportunity Attack when it flies out of an enemy’s reach."
+      "text": "The owl doesn't provoke an Opportunity Attack when it flies out of an enemy's reach."
     }
   ],
-  "text": "",
+  "text": "### Actions\n\n**Talons.** *Melee Attack Roll:* +3, reach 5 ft. *Hit:* 1 Slashing damage.",
   "book": "srd"
 }

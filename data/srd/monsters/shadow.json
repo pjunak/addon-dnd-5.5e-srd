@@ -54,6 +54,6 @@
       "text": "While in sunlight, the shadow has Disadvantage on D20 Tests."
     }
   ],
-  "text": "### Actions\n\n**Draining Swipe.** Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Necrotic damage, and the target’s Strength score decreases by 1d4. The target dies if this reduces that score to 0. If a Humanoid is slain by this attack, a Shadow rises from the corpse 1d4 hours later.",
+  "text": "### Actions\n\n**Draining Swipe.** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Necrotic damage, and the target's Strength score decreases by 1d4. The target dies if this reduces that score to 0. If a Humanoid is slain by this attack, a **Shadow** rises from the corpse 1d4 hours later.\n\n### Bonus Actions\n\n**Shadow Stealth.** While in Dim Light or Darkness, the shadow takes the Hide action.",
   "book": "srd"
 }

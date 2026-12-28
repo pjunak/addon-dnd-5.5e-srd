@@ -35,7 +35,7 @@
     },
     {
       "name": "Senses",
-      "text": "Blindsight 30 ft.; Darkvision 120 ft.; Passive Perception 16"
+      "text": "Blindsight 30 ft., Darkvision 120 ft.; Passive Perception 16"
     },
     {
       "name": "Languages",
@@ -46,6 +46,6 @@
       "text": "The dragon can breathe air and water."
     }
   ],
-  "text": "### Actions\n\n**Rend.** Melee Attack Roll: +7, reach 10 ft. Hit: 9 (2d4 + 4) Slashing damage plus 3 (1d6) Acid damage.\n\n**Acid Breath (Recharge 5–6).** Dexterity Saving Throw: DC 14, each creature in a 30-foot-long, 5-foot-wide Line. Failure: 49 (14d6) Acid damage. Success: Half damage.",
+  "text": "### Actions\n\n**Multiattack.** The dragon makes three Rend attacks.\n\n**Rend.** *Melee Attack Roll:* +7, reach 10 ft. *Hit:* 9 (2d4 + 4) Slashing damage plus 3 (1d6) Acid damage.\n\n**Acid Breath (Recharge 5–6).** *Dexterity Saving Throw:* DC 14, each creature in a 30-foot-long, 5-foot-wide Line. *Failure:* 49 (14d6) Acid damage. *Success:* Half damage.",
   "book": "srd"
 }

@@ -26,6 +26,10 @@
       "text": "Deception +5, Insight +4, Persuasion +5"
     },
     {
+      "name": "Gear",
+      "text": "Breastplate, Rapier"
+    },
+    {
       "name": "Senses",
       "text": "Passive Perception 12"
     },
@@ -34,6 +38,6 @@
       "text": "Common plus two other languages"
     }
   ],
-  "text": "### Actions\n\n**Rapier.** Melee Attack Roll: +3, reach 5 ft. Hit: 5 (1d8 + 1) Piercing damage.",
+  "text": "### Actions\n\n**Rapier.** *Melee Attack Roll:* +3, reach 5 ft. *Hit:* 5 (1d8 + 1) Piercing damage.\n\n### Reactions\n\n**Parry.** *Trigger:* The noble is hit by a melee attack roll while holding a weapon. *Response:* The noble adds 2 to its AC against that attack, possibly causing it to miss.",
   "book": "srd"
 }

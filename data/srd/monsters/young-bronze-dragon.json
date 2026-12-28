@@ -35,7 +35,7 @@
     },
     {
       "name": "Senses",
-      "text": "Blindsight 30 ft.; Darkvision 120 ft.; Passive Perception 17"
+      "text": "Blindsight 30 ft., Darkvision 120 ft.; Passive Perception 17"
     },
     {
       "name": "Languages",
@@ -46,6 +46,6 @@
       "text": "The dragon can breathe air and water."
     }
   ],
-  "text": "### Actions\n\n**Rend.** Melee Attack Roll: +8, reach 10 ft. Hit: 16 (2d10 + 5) Slashing damage.\n\n**Lightning Breath (Recharge 5–6).** Dexterity Saving Throw: DC 15, each creature in a 60-foot-long, 5-foot-wide Line. Failure: 49 (9d10) Lightning damage. Success: Half damage.\n\n**Repulsion Breath.** Strength Saving Throw: DC 15, each creature in a 30-foot Cone. Failure: The target is pushed up to 40 feet straight away from the dragon and has the Prone condition.",
+  "text": "### Actions\n\n**Multiattack.** The dragon makes three Rend attacks. It can replace one attack with a use of Repulsion Breath.\n\n**Rend.** *Melee Attack Roll:* +8, reach 10 ft. *Hit:* 16 (2d10 + 5) Slashing damage.\n\n**Lightning Breath (Recharge 5–6).** *Dexterity Saving Throw:* DC 15, each creature in a 60-foot-long, 5-foot-wide Line. *Failure:* 49 (9d10) Lightning damage. *Success:* Half damage.\n\n**Repulsion Breath.** *Strength Saving Throw:* DC 15, each creature in a 30-foot Cone. *Failure:* The target is pushed up to 40 feet straight away from the dragon and has the Prone condition.",
   "book": "srd"
 }

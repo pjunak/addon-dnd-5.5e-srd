@@ -34,6 +34,6 @@
       "text": "None"
     }
   ],
-  "text": "### Actions\n\n**Slam.** Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Bludgeoning damage.",
+  "text": "### Actions\n\n**Multiattack.** The armor makes two Slam attacks.\n\n**Slam.** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Bludgeoning damage.",
   "book": "srd"
 }

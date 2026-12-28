@@ -22,6 +22,10 @@
   },
   "traits": [
     {
+      "name": "Gear",
+      "text": "Greatclub, Javelins (3)"
+    },
+    {
       "name": "Senses",
       "text": "Darkvision 60 ft.; Passive Perception 8"
     },
@@ -30,6 +34,6 @@
       "text": "Common, Giant"
     }
   ],
-  "text": "### Actions\n\n**Greatclub.** Melee Attack Roll: +6, reach 5 ft. Hit: 13 (2d8 + 4) Bludgeoning damage.\n\n**Javelin.** Melee or Ranged Attack Roll: +6, reach 5 ft. or range 30/120 ft. Hit: 11 (2d6 + 4) Piercing damage.",
+  "text": "### Actions\n\n**Greatclub.** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 13 (2d8 + 4) Bludgeoning damage.\n\n**Javelin.** *Melee or Ranged Attack Roll:* +6, reach 5 ft. or range 30/120 ft. *Hit:* 11 (2d6 + 4) Piercing damage.",
   "book": "srd"
 }

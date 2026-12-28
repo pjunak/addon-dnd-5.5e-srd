@@ -30,6 +30,10 @@
       "text": "Blinded, Charmed, Deafened, Frightened, Stunned, Unconscious"
     },
     {
+      "name": "Gear",
+      "text": "Battleaxe, Morningstar"
+    },
+    {
       "name": "Senses",
       "text": "Darkvision 60 ft.; Passive Perception 14"
     },
@@ -38,6 +42,6 @@
       "text": "Giant"
     }
   ],
-  "text": "### Actions\n\n**Battleaxe.** Melee Attack Roll: +7, reach 5 ft. Hit: 14 (2d8 + 5) Slashing damage. If the target is a Large or smaller creature, it has the Prone condition.\n\n**Morningstar.** Melee Attack Roll: +7, reach 5 ft. Hit: 14 (2d8 + 5) Piercing damage, and the target has Disadvantage on the next attack roll it makes before the end of its next turn.",
+  "text": "### Actions\n\n**Multiattack.** The ettin makes one Battleaxe attack and one Morningstar attack.\n\n**Battleaxe.** *Melee Attack Roll:* +7, reach 5 ft. *Hit:* 14 (2d8 + 5) Slashing damage. If the target is a Large or smaller creature, it has the Prone condition.\n\n**Morningstar.** *Melee Attack Roll:* +7, reach 5 ft. *Hit:* 14 (2d8 + 5) Piercing damage, and the target has Disadvantage on the next attack roll it makes before the end of its next turn.",
   "book": "srd"
 }

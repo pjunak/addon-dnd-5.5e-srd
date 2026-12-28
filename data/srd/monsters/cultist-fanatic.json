@@ -30,6 +30,10 @@
       "text": "Deception +3, Persuasion +3, Religion +2"
     },
     {
+      "name": "Gear",
+      "text": "Holy Symbol, Leather Armor"
+    },
+    {
       "name": "Senses",
       "text": "Passive Perception 12"
     },
@@ -38,6 +42,6 @@
       "text": "Common"
     }
   ],
-  "text": "### Actions\n\n**Pact Blade.** Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Slashing damage plus 7 (2d6) Necrotic damage.",
+  "text": "### Actions\n\n**Pact Blade.** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 6 (1d8 + 2) Slashing damage plus 7 (2d6) Necrotic damage.\n\n**Spellcasting.** The cultist casts one of the following spells, using Wisdom as the spellcasting ability (spell save DC 12, +4 to hit with spell attacks):\n\n**At Will:** *Light*, *Thaumaturgy*\n\n**2/Day:** *Command*\n\n**1/Day:** *Hold Person*\n\n### Bonus Actions\n\n**Spiritual Weapon (2/Day).** The cultist casts the *Spiritual Weapon* spell, using the same spellcasting ability as Spellcasting.",
   "book": "srd"
 }

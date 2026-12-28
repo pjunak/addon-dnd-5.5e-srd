@@ -30,6 +30,10 @@
       "text": "Stealth +6, Survival +3"
     },
     {
+      "name": "Gear",
+      "text": "Chain Shirt, Javelins (6), Morningstar"
+    },
+    {
       "name": "Senses",
       "text": "Darkvision 60 ft.; Passive Perception 11"
     },
@@ -39,9 +43,9 @@
     },
     {
       "name": "Abduct",
-      "text": "The bugbear needn’t spend extra movement to move a creature it is grappling."
+      "text": "The bugbear needn't spend extra movement to move a creature it is grappling."
     }
   ],
-  "text": "### Actions\n\n**Javelin.** Melee or Ranged Attack Roll: +5, reach 10 ft. or range 30/120 ft. Hit: 13 (3d6 + 3) Piercing damage.\n\n**Morningstar.** Melee Attack Roll: +5 (with Advantage if the target is Grappled by the bugbear), reach 10 ft. Hit: 12 (2d8 + 3) Piercing damage.\n\n**Quick Grapple.** Dexterity Saving Throw: DC 13, one Medium or smaller creature the bugbear can see within 10 feet. Failure: The target has the Grappled condition (escape DC 13).",
+  "text": "### Actions\n\n**Multiattack.** The bugbear makes two Javelin or Morningstar attacks.\n\n**Javelin.** *Melee or Ranged Attack Roll:* +5, reach 10 ft. or range 30/120 ft. *Hit:* 13 (3d6 + 3) Piercing damage.\n\n**Morningstar.** *Melee Attack Roll:* +5 (with Advantage if the target is Grappled by the bugbear), reach 10 ft. *Hit:* 12 (2d8 + 3) Piercing damage.\n\n### Bonus Actions\n\n**Quick Grapple.** *Dexterity Saving Throw:* DC 13, one Medium or smaller creature the bugbear can see within 10 feet. *Failure:* The target has the Grappled condition (escape DC 13).",
   "book": "srd"
 }

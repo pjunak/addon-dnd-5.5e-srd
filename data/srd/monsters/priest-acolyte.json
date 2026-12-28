@@ -26,6 +26,10 @@
       "text": "Medicine +4, Religion +2"
     },
     {
+      "name": "Gear",
+      "text": "Chain Shirt, Holy Symbol, Mace"
+    },
+    {
       "name": "Senses",
       "text": "Passive Perception 12"
     },
@@ -34,6 +38,6 @@
       "text": "Common"
     }
   ],
-  "text": "### Actions\n\n**Mace.** Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Bludgeoning damage plus 2 (1d4) Radiant damage.\n\n**Radiant Flame.** Ranged Attack Roll: +4, range 60 ft. Hit: 7 (2d6) Radiant damage.",
+  "text": "### Actions\n\n**Mace.** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Bludgeoning damage plus 2 (1d4) Radiant damage.\n\n**Radiant Flame.** *Ranged Attack Roll:* +4, range 60 ft. *Hit:* 7 (2d6) Radiant damage.\n\n**Spellcasting.** The priest casts one of the following spells, using Wisdom as the spellcasting ability:\n\n**At Will:** *Light, Thaumaturgy*\n\n### Bonus Actions\n\n**Divine Aid (1/Day).** The priest casts *Bless, Healing Word,* or *Sanctuary,* using the same spellcasting ability as Spellcasting.",
   "book": "srd"
 }

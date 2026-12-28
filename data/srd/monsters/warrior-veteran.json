@@ -26,6 +26,10 @@
       "text": "Athletics +5, Perception +2"
     },
     {
+      "name": "Gear",
+      "text": "Greatsword, Heavy Crossbow, Splint Armor"
+    },
+    {
       "name": "Senses",
       "text": "Passive Perception 12"
     },
@@ -34,6 +38,6 @@
       "text": "Common plus one other language"
     }
   ],
-  "text": "### Actions\n\n**Greatsword.** Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage.\n\n**Heavy Crossbow.** Ranged Attack Roll: +3, range 100/400 ft. Hit: 12 (2d10 + 1) Piercing damage.",
+  "text": "### Actions\n\n**Multiattack.** The warrior makes two Greatsword or Heavy Crossbow attacks.\n\n**Greatsword.** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 10 (2d6 + 3) Slashing damage.\n\n**Heavy Crossbow.** *Ranged Attack Roll:* +3, range 100/400 ft. *Hit:* 12 (2d10 + 1) Piercing damage.\n\n### Reactions\n\n**Parry.** *Trigger:* The warrior is hit by a melee attack roll while holding a weapon. *Response:* The warrior adds 2 to its AC against that attack, possibly causing it to miss.",
   "book": "srd"
 }

@@ -43,9 +43,9 @@
     },
     {
       "name": "Standing Leap",
-      "text": "The frog’s Long Jump is up to 10 feet and its High Jump is up to 5 feet with or without a running start."
+      "text": "The frog's Long Jump is up to 10 feet and its High Jump is up to 5 feet with or without a running start."
     }
   ],
-  "text": "",
+  "text": "### Actions\n\n**Bite.** *Melee Attack Roll:* +3, reach 5 ft. *Hit:* 1 Piercing damage.",
   "book": "srd"
 }

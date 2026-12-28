@@ -35,9 +35,9 @@
     },
     {
       "name": "Flyby",
-      "text": "The pteranodon doesn’t provoke an Opportunity Attack when it flies out of an enemy’s reach."
+      "text": "The pteranodon doesn't provoke an Opportunity Attack when it flies out of an enemy's reach."
     }
   ],
-  "text": "### Actions\n\n**Bite.** Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Piercing damage.",
+  "text": "### Actions\n\n**Bite.** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 6 (1d8 + 2) Piercing damage.",
   "book": "srd"
 }

@@ -28,7 +28,9 @@ function words(text: string): string[] {
     .replace(/\bDM(s?)\b/gu, "GM$1")
     .replace(/[’‘]/gu, "'")
     .replace(/\[\[([^\]|\\]+)(?:\\?\|[^\]]*)?\]\]/gu, "$1")
-    .replace(/<[^>]+>/gu, " ")
+    .replace(/<[^>]+>|&\w+;/gu, " ")
+    // Ability score rows, which the SRD's own tables lay out differently.
+    .replace(/^\|.*\bsave\b.*\|$/gmu, " ")
     .normalize("NFKD")
     .replace(/\p{M}/gu, "")
     .toLowerCase()

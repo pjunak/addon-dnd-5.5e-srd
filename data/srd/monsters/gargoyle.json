@@ -39,9 +39,9 @@
     },
     {
       "name": "Flyby",
-      "text": "The gargoyle doesn’t provoke an Opportunity Attack when it flies out of an enemy’s reach."
+      "text": "The gargoyle doesn't provoke an Opportunity Attack when it flies out of an enemy's reach."
     }
   ],
-  "text": "### Actions\n\n**Claw.** Melee Attack Roll: +4, reach 5 ft. Hit: 7 (2d4 + 2) Slashing damage.",
+  "text": "### Actions\n\n**Multiattack.** The gargoyle makes two Claw attacks.\n\n**Claw.** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 7 (2d4 + 2) Slashing damage.",
   "book": "srd"
 }

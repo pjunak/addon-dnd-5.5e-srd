@@ -31,9 +31,9 @@
     },
     {
       "name": "Flyby",
-      "text": "The snake doesn’t provoke an Opportunity Attack when it flies out of an enemy’s reach."
+      "text": "The snake doesn't provoke an Opportunity Attack when it flies out of an enemy's reach."
     }
   ],
-  "text": "### Actions\n\n**Bite.** Melee Attack Roll: +4, reach 5 ft. Hit: 1 Piercing damage plus 5 (2d4) Poison damage.",
+  "text": "### Actions\n\n**Bite.** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 1 Piercing damage plus 5 (2d4) Poison damage.",
   "book": "srd"
 }

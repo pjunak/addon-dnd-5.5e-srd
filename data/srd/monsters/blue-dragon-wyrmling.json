@@ -35,13 +35,13 @@
     },
     {
       "name": "Senses",
-      "text": "Blindsight 10 ft.; Darkvision 60 ft.; Passive Perception 14"
+      "text": "Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 14"
     },
     {
       "name": "Languages",
       "text": "Draconic"
     }
   ],
-  "text": "### Actions\n\n**Rend.** Melee Attack Roll: +5, reach 5 ft. Hit: 8 (1d10 + 3) Slashing damage plus 3 (1d6) Lightning damage.\n\n**Lightning Breath (Recharge 5–6).** Dexterity Saving Throw: DC 12, each creature in a 30-foot-long, 5-foot-wide Line. Failure: 21 (6d6) Lightning damage. Success: Half damage.",
+  "text": "### Actions\n\n**Multiattack.** The dragon makes two Rend attacks.\n\n**Rend.** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 8 (1d10 + 3) Slashing damage plus 3 (1d6) Lightning damage.\n\n**Lightning Breath (Recharge 5–6).** *Dexterity Saving Throw:* DC 12, each creature in a 30-foot-long, 5-foot-wide Line. *Failure:* 21 (6d6) Lightning damage. *Success:* Half damage.",
   "book": "srd"
 }

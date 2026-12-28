@@ -26,6 +26,10 @@
       "text": "Deception +10, Insight +8, Perception +8"
     },
     {
+      "name": "Vulnerabilities",
+      "text": "Piercing damage from weapons wielded by creatures under the effect of a *Bless* spell"
+    },
+    {
       "name": "Immunities",
       "text": "Charmed, Frightened"
     },
@@ -46,6 +50,6 @@
       "text": "If the rakshasa dies outside the Nine Hells, its body turns to ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
     }
   ],
-  "text": "### Actions\n\n**Multiattack.** The rakshasa makes three Cursed Touch attacks.\n\n**Cursed Touch.** _Melee Attack Roll:_ +10, reach 5 ft. _Hit:_ 12 (2d6 + 5) Slashing damage plus 19 (3d12) Necrotic damage. If the target is a creature, it is cursed. While cursed, the target gains no benefit from finishing a Short or Long Rest.\n\n**Baleful Command (Recharge 5–6).** _Wisdom Saving Throw:_ DC 18, each enemy in a 30-foot Emanation originating from the rakshasa. _Failure:_ 28 (8d6) Psychic damage, and the target has the Frightened and Incapacitated conditions until the start of the rakshasa's next turn.\n\n**Spellcasting.** The rakshasa casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 18): \n **At Will:** _Detect Magic, Detect Thoughts, Disguise Self, Mage Hand, Minor Illusion_ \n **1/Day Each:** _Fly, Invisibility, Major Image, Plane Shift_",
+  "text": "### Actions\n\n**Multiattack.** The rakshasa makes three Cursed Touch attacks.\n\n**Cursed Touch.** *Melee Attack Roll:* +10, reach 5 ft. *Hit:* 12 (2d6 + 5) Slashing damage plus 19 (3d12) Necrotic damage. If the target is a creature, it is cursed. While cursed, the target gains no benefit from finishing a Short or Long Rest.\n\n**Baleful Command (Recharge 5–6).** *Wisdom Saving Throw:* DC 18, each enemy in a 30-foot Emanation originating from the rakshasa. *Failure:* 28 (8d6) Psychic damage, and the target has the Frightened and Incapacitated conditions until the start of the rakshasa's next turn.\n\n**Spellcasting.** The rakshasa casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 18):\n\n**At Will:** *Detect Magic, Detect Thoughts, Disguise Self, Mage Hand, Minor Illusion*\n\n**1/Day Each:** *Fly, Invisibility, Major Image, Plane Shift*",
   "book": "srd"
 }

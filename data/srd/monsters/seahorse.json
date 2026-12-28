@@ -42,6 +42,6 @@
       "text": "The seahorse can breathe only underwater."
     }
   ],
-  "text": "",
+  "text": "### Actions\n\n**Bubble Dash.** While underwater, the seahorse moves up to its Swim Speed without provoking Opportunity Attacks.",
   "book": "srd"
 }
