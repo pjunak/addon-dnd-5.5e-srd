@@ -57,9 +57,6 @@
         "unquantifiable_modifiers": [
           "Wood Elf lineage: Wood Elf Magic"
         ],
-        "bonuses": {
-          "speed": 5
-        },
         "speedBonus": 5,
         "spells": [
           {

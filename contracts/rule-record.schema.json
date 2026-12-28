@@ -1102,7 +1102,7 @@
       ]
     },
     "grants": {
-      "$comment": "Copied from github.com/pjunak/addon-dnd-engine@v0.0.0-20261123221943-03cc68bf6ea3 contracts/grants.schema.json by tools/engine-grants.mts; do not edit.",
+      "$comment": "Copied from github.com/pjunak/addon-dnd-engine@v0.0.0-20261228220003-fb6a42435837 contracts/grants.schema.json by tools/engine-grants.mts; do not edit.",
       "$defs": {
         "ACBonusGrant": {
           "additionalProperties": false,
@@ -1838,12 +1838,6 @@
             "attunementLimit": {
               "type": "integer"
             },
-            "bonuses": {
-              "additionalProperties": {
-                "type": "integer"
-              },
-              "type": "object"
-            },
             "carryingSizeSteps": {
               "type": "integer"
             },
@@ -2556,12 +2550,6 @@
         },
         "attunementLimit": {
           "type": "integer"
-        },
-        "bonuses": {
-          "additionalProperties": {
-            "type": "integer"
-          },
-          "type": "object"
         },
         "carryingSizeSteps": {
           "type": "integer"
