@@ -81,7 +81,7 @@ English records ([`data/SCHEMA.md`](data/SCHEMA.md) → `i18n`). The Markdown
 parser is bundled in `web/`; there are no browser CDN dependencies.
 
 The host-owned route query carries navigation state. For example,
-`/addons/dnd-2024-compendium/compendium?kind=spell&id=shield` distinguishes the
+`/addons/dnd-5-5e-srd/compendium?kind=spell&id=shield` distinguishes the
 spell from the armor with the same ID. `q`, `book`, per-kind facets and `sort`
 survive detail navigation and Back; refresh does not reset an unchanged view.
 Typed links in both Compendium Markdown and campaign articles/previews use
@@ -145,7 +145,7 @@ npm run package
 
 `npm run build` compiles the TypeScript sources to ignored `web/` output.
 `npm run package` performs that build itself before creating
-`dist/dnd-2024-compendium-4.0.0.zip` with only the manifest, notices,
+`dist/dnd-5-5e-srd-<version>.zip` with only the manifest, notices,
 contracts, content, locale catalog, and compiled browser assets. It generates a complete
 SHA-256 inventory before creating the archive. File order, timestamps and modes
 are fixed so identical content produces the same ZIP hash. `web/`, `dist/` and dependencies remain untracked;
@@ -156,7 +156,7 @@ needed), at the version CI pins as `HOST_INSPECTOR` in
 `.github/workflows/test.yml`:
 
 ```text
-go run github.com/pjunak/ttrpg-codex/cmd/codex-addon-inspect@<version> dist/dnd-2024-compendium-<version>.zip
+go run github.com/pjunak/ttrpg-codex/cmd/codex-addon-inspect@<version> dist/dnd-5-5e-srd-<version>.zip
 ```
 
 The inspector compiles the manifest, content schema, and service schemas;

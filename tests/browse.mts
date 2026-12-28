@@ -98,7 +98,7 @@ void test("durable typed routes round-trip filters and keep colliding record IDs
     filters: { book: "hb", level: "1", ritual: "no" },
     sort: "name",
   };
-  const href = selectionHref("/addons/dnd-2024-compendium/compendium", selection);
+  const href = selectionHref("/addons/dnd-5-5e-srd/compendium", selection);
   assert.deepEqual(parseSelection([...new URLSearchParams(href.split("?")[1])]), selection);
   assert.equal(
     parseSelection([
@@ -168,8 +168,8 @@ void test("class reading composes owned and generic features in level order", ()
 });
 void test("Markdown links stay on safe targets and never guess ambiguous wiki names", () => {
   assert.equal(
-    safeLink("/addons/dnd-2024-compendium/compendium?kind=spell&id=shield"),
-    "/addons/dnd-2024-compendium/compendium?kind=spell&id=shield",
+    safeLink("/addons/dnd-5-5e-srd/compendium?kind=spell&id=shield"),
+    "/addons/dnd-5-5e-srd/compendium?kind=spell&id=shield",
   );
   assert.equal(safeLink("https://example.test/rules"), "https://example.test/rules");
   assert.equal(safeLink("javascript:alert(1)"), undefined);

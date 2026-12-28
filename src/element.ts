@@ -28,7 +28,7 @@ export function registerRuntime(generation: string, runtime: Runtime): () => voi
 }
 export function defineCompendiumElement(generation: string): string {
   // Custom element definitions cannot be replaced when a reviewed package changes.
-  const tag = `dnd-2024-compendium-page-${generation}`;
+  const tag = `dnd-5-5e-srd-page-${generation}`;
   if (customElements.get(tag)) return tag;
   class CompendiumPageElement extends HTMLElement {
     #repository!: ContentRepository;
@@ -94,7 +94,7 @@ export function defineCompendiumElement(generation: string): string {
       return this.#context?.contribution.id === "bestiary.route";
     }
     get #base(): string {
-      return `/addons/${this.#context?.addon.id ?? "dnd-2024-compendium"}/${this.#bestiary ? "bestiary" : "compendium"}`;
+      return `/addons/${this.#context?.addon.id ?? "dnd-5-5e-srd"}/${this.#bestiary ? "bestiary" : "compendium"}`;
     }
     set codexContribution(context: ContributionContext) {
       this.#context = context;

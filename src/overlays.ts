@@ -3,7 +3,7 @@ import type { RuleRecord } from "./records.js";
 /** The content kind of record translation overlays (data/SCHEMA.md → i18n). */
 export const overlayKind = "i18n";
 /** The record fields an overlay may translate. */
-export const overlayFields = ["name", "text", "lore"] as const;
+const overlayFields = ["name", "text", "lore"] as const;
 export type OverlayField = (typeof overlayFields)[number];
 
 /** One language's validated overlay: `"<kind>:<id>.<field>"` → translated text. */
@@ -17,7 +17,7 @@ const kindPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/u;
 const idPattern = /^[A-Za-z0-9]+(?:[-_.][A-Za-z0-9]+)*$/u;
 
 /** The entry key that translates `field` of the record `kind:id`. */
-export function overlayKey(kind: string, id: string, field: OverlayField): string {
+function overlayKey(kind: string, id: string, field: OverlayField): string {
   return `${kind}:${id}.${field}`;
 }
 
@@ -101,7 +101,7 @@ export function baseRecord(record: RuleRecord): RuleRecord {
  * record no overlay touches is returned unchanged. Only string fields the
  * record already has are replaced, so IDs, kinds and mechanics never change.
  */
-export function localizeRecord(record: RuleRecord, chain: readonly Overlay[]): RuleRecord {
+function localizeRecord(record: RuleRecord, chain: readonly Overlay[]): RuleRecord {
   let localized: Record<string, unknown> | undefined;
   for (const field of overlayFields) {
     if (typeof record[field] !== "string") continue;

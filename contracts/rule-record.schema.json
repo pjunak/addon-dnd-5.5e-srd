@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://junak.eu/ttrpg-codex/addons/dnd-2024-compendium/rule-record.schema.json",
+  "$id": "https://junak.eu/ttrpg-codex/addons/dnd-5-5e-srd/rule-record.schema.json",
   "title": "D&D 2024 compendium record",
   "type": "object",
   "required": [

@@ -1,6 +1,6 @@
 # D&D 5.5e Compendium (SRD) add-on
 
-This public repository contains the `dnd-2024-compendium` data add-on for TTRPG
+This public repository contains the `dnd-5-5e-srd` data add-on for TTRPG
 Codex: the open rules (SRD 5.2.1) as a per-record JSON tree, a localized browse
 UI, wiki-link kinds, and the versioned `dnd5e.rules-data` service consumed by
 compatible rules engines.
@@ -105,7 +105,7 @@ rejects it.
 - Render coherent loading, empty, unavailable, retry, and error states.
 - English UI lives in `locales/en.json` and defines the keys; keep
   `locales/cs.json` complete (a test checks it) and translate manifest strings
-  in its `manifest` section, not `config.labels`.
+  in its `manifest` section.
 - Record overlays must preserve IDs, kinds, and structural mechanics. See
   `data/SCHEMA.md` for allowed overlay fields.
 - Keep the `compendium` and `bestiary` contribution paths and the rules-data
@@ -118,9 +118,9 @@ Use Node 26.
 ```text
 npm run check:fast     # source and SRD text guards, types, Oxlint, Prettier
 npm run check          # build plus all data, provider and browse tests
-npm run package        # dist/dnd-2024-compendium-<version>.zip
+npm run package        # dist/dnd-5-5e-srd-<version>.zip
 npm run sync:engine-grants  # after bumping the Engine pin in tools/engine-grants.mts
-go run github.com/pjunak/ttrpg-codex/cmd/codex-addon-inspect@<HOST_INSPECTOR version in .github/workflows/test.yml> dist/dnd-2024-compendium-<version>.zip
+go run github.com/pjunak/ttrpg-codex/cmd/codex-addon-inspect@<HOST_INSPECTOR version in .github/workflows/test.yml> dist/dnd-5-5e-srd-<version>.zip
 ```
 
 `npm run check:dependencies` audits the lockfile (needs network). `web/` and

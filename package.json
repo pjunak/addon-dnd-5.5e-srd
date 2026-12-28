@@ -1,6 +1,6 @@
 {
-  "name": "@ttrpg-codex/dnd-2024-compendium",
-  "version": "4.1.0",
+  "name": "@ttrpg-codex/dnd-5-5e-srd",
+  "version": "5.0.0",
   "private": true,
   "license": "MIT",
   "type": "module",

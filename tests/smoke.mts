@@ -7,6 +7,10 @@ const manifest = parseJsonFixture(
   await readFile(new URL("../addon.json", import.meta.url), "utf8"),
 );
 
+const { version: packageVersion } = JSON.parse(
+  await readFile(new URL("../package.json", import.meta.url), "utf8"),
+) as { version: string };
+
 interface MutableBrowserGlobals {
   HTMLElement?: unknown;
   customElements?: unknown;
@@ -20,7 +24,7 @@ interface SmokeBinding {
 
 void test("manifest publishes immutable rules data without a worker", () => {
   assert.equal(manifest.packageFormat, 1);
-  assert.equal(manifest.version, "4.1.0");
+  assert.equal(manifest.version, packageVersion);
   assert.equal(manifest.compatibility.addonApi, "^3.0.0");
   assert.equal(manifest.runtime.worker, undefined);
   assert.equal(manifest.runtime.ui.entry, "web/index.js");
@@ -29,7 +33,7 @@ void test("manifest publishes immutable rules data without a worker", () => {
       id: "rules",
       root: "data",
       schema: "contracts/rule-record.schema.json",
-      revision: "4.1.0",
+      revision: packageVersion,
       groups: {
         field: "book",
         additionalField: "availableIn",
@@ -122,13 +126,12 @@ void test("compiled entry binds both routes and cleans up without loading conten
       bindings
         .filter((entry: SmokeBinding) => entry.binding.kind === "element")
         .every(
-          (entry: SmokeBinding) =>
-            entry.binding.tag === `dnd-2024-compendium-page-${"a".repeat(64)}`,
+          (entry: SmokeBinding) => entry.binding.tag === `dnd-5-5e-srd-page-${"a".repeat(64)}`,
         ),
     );
     assert.equal(bindings[2].binding.kind, "model-provider");
     assert.equal(catalogCalls, 0, "content stays lazy until a route is mounted");
-    assert.ok(definitions.has(`dnd-2024-compendium-page-${"a".repeat(64)}`));
+    assert.ok(definitions.has(`dnd-5-5e-srd-page-${"a".repeat(64)}`));
 
     disposable.dispose();
     assert.ok(bindings.every((entry: SmokeBinding) => entry.disposed));

@@ -5,16 +5,14 @@ import type { ContributionElementContext } from "./codex/browser-sdk.js";
 
 export type {
   AddonContext,
-  ContentCatalog,
   ContentQueryResult,
   ContentRecord,
-  ContentSet,
   ContentSetDescription,
   Disposable,
 } from "./codex/browser-sdk.js";
 
 /** `addon-route-context.v1`, given to route and wiki elements. */
-export interface RouteHostContext {
+interface RouteHostContext {
   readonly contractVersion: "addon-route-context.v1";
   readonly locale: string;
   readonly query: readonly (readonly [string, string])[];
