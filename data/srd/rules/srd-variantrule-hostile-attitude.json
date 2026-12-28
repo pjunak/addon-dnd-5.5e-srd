@@ -1,0 +1,13 @@
+{
+  "id": "srd-variantrule-hostile-attitude",
+  "kind": "rule",
+  "name": "Hostile [Attitude]",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "A Hostile creature views you unfavorably. You have Disadvantage on an ability check to influence a Hostile creature."
+}

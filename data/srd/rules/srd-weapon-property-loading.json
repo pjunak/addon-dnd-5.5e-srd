@@ -1,0 +1,13 @@
+{
+  "id": "srd-weapon-property-loading",
+  "kind": "rule",
+  "name": "Loading",
+  "edition": "2024",
+  "book": "srd",
+  "category": "weapon-property",
+  "tags": [
+    "rule",
+    "weapon-property"
+  ],
+  "text": "You can fire only one piece of ammunition from a Loading weapon when you use an action, a Bonus Action, or a Reaction to fire it, regardless of the number of attacks you can normally make."
+}

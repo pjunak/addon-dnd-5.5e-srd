@@ -1,0 +1,13 @@
+{
+  "id": "srd-variantrule-damage-roll",
+  "kind": "rule",
+  "name": "Damage Roll",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "A damage roll is a die roll, adjusted by any applicable modifiers, that deals damage to a target."
+}

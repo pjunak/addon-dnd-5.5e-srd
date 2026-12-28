@@ -153,7 +153,7 @@ function weaponTerm(
   key: string,
   name: string,
 ): string {
-  const id = `phb-weapon-${group}-${key.toLowerCase().replace(/[^a-z0-9]+/gu, "-")}`;
+  const id = `srd-weapon-${group}-${key.toLowerCase().replace(/[^a-z0-9]+/gu, "-")}`;
   return lookup("rule", id) ? `[[${name}|rule:${id}]]` : name;
 }
 const ruleTerms: Readonly<Record<string, string>> = {

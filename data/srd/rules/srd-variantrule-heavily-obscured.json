@@ -1,0 +1,13 @@
+{
+  "id": "srd-variantrule-heavily-obscured",
+  "kind": "rule",
+  "name": "Heavily Obscured",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "You have the Blinded condition while trying to see something in a Heavily Obscured space."
+}

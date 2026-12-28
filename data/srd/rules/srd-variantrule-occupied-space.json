@@ -1,0 +1,13 @@
+{
+  "id": "srd-variantrule-occupied-space",
+  "kind": "rule",
+  "name": "Occupied Space",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "A space is occupied if a creature is in it or if it is completely filled by objects."
+}

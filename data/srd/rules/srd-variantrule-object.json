@@ -1,0 +1,13 @@
+{
+  "id": "srd-variantrule-object",
+  "kind": "rule",
+  "name": "Object",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "An object is a nonliving, distinct thing. Composite things, like buildings, comprise more than one object."
+}

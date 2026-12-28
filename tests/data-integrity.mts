@@ -1850,3 +1850,17 @@ void test("data: rules text does not restate structured fields (SCHEMA.md, Rules
   }
   assert.deepEqual(bad, []);
 });
+
+test("IDs follow the open names", () => {
+  const hyphenated = (name: string): string => slug(name.replace(/['’]/gu, "-"));
+  const joined = (name: string): string => slug(name.replace(/['’]/gu, ""));
+  const composed = new Set(["feature", "rule", "ruleset", "skill", "book"]);
+  const wrong = ALL.map((r) => r.rec)
+    .filter((rec) =>
+      composed.has(String(rec.kind))
+        ? /^(?:phb|dmg|mm)-/u.test(String(rec.id))
+        : ![hyphenated(String(rec.name)), joined(String(rec.name))].includes(String(rec.id)),
+    )
+    .map((rec) => `${rec.kind}:${rec.id} (${rec.name})`);
+  assert.deepEqual(wrong, []);
+});

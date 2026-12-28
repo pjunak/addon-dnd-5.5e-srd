@@ -1,0 +1,13 @@
+{
+  "id": "srd-variantrule-attitude",
+  "kind": "rule",
+  "name": "Attitude",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "A monster has a starting attitude toward a player character: Friendly, Hostile, or Indifferent. *See also* \"Friendly,\" \"Hostile,\" \"Indifferent,\" and \"Influence.\""
+}

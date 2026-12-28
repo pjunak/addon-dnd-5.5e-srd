@@ -1,0 +1,13 @@
+{
+  "id": "srd-variantrule-creature",
+  "kind": "rule",
+  "name": "Creature",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "Any being in the game, including a player's character, is a creature."
+}

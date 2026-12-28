@@ -121,8 +121,8 @@ except for `book` records—a valid `book`. Identity is `(kind, id)`. A genuine
 reprint uses `availableIn` while retaining the original `book`; it is not
 duplicated. Detailed record shapes live in [`data/SCHEMA.md`](data/SCHEMA.md).
 
-Some IDs start with `phb-`, `dmg-` or `mm-`, or carry an older name of a spell
-or item. They stay as they are because saved characters refer to them.
+An ID is the slug of the record's open name, and a rule's ID starts with `srd-`.
+Saved characters and links refer to IDs, so change one only to correct it.
 
 The manifest preserves `book` and `availableIn` as source-group metadata. The
 host indexes the complete set and applies the instance's enabled-book policy

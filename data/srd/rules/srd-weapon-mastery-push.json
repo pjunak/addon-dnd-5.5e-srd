@@ -1,0 +1,13 @@
+{
+  "id": "srd-weapon-mastery-push",
+  "kind": "rule",
+  "name": "Push",
+  "edition": "2024",
+  "book": "srd",
+  "category": "weapon-mastery",
+  "tags": [
+    "rule",
+    "weapon-mastery"
+  ],
+  "text": "If you hit a creature with this weapon, you can push the creature up to 10 feet straight away from yourself if it is Large or smaller."
+}

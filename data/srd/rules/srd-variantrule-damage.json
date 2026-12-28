@@ -1,0 +1,13 @@
+{
+  "id": "srd-variantrule-damage",
+  "kind": "rule",
+  "name": "Damage",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "Damage represents harm that causes a creature or an object to lose Hit Points."
+}

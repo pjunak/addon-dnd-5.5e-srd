@@ -134,7 +134,7 @@ those paths and the package builder does not include an `images/` tree. No
 images ship today.
 
 **Conventions.** Every record has a stable safe-token `id` (a few published IDs
-are camelCase; IDs never change), **unique within its kind** — the browser
+are camelCase; it is the slug of the open name and changes only to correct it), **unique within its kind** — the browser
 keeps the kind with the ID, so `spell:shield` and `armor:shield` do not collide
 — plus `kind`, `name` (English source text), an optional informational
 `edition` (a printing year from `'2024'` to `'2026'`; it is not consistent
@@ -790,8 +790,8 @@ handling belong to the [Engine contract](../../addon-dnd-engine/contract/README.
 ```
 
 Each weapon property and mastery has its own short rule record (category
-`weapon-property` or `weapon-mastery`, id `phb-weapon-property-<name>` or
-`phb-weapon-mastery-<name>`), so a weapon's card links to its definitions.
+`weapon-property` or `weapon-mastery`, id `srd-weapon-property-<name>` or
+`srd-weapon-mastery-<name>`), so a weapon's card links to its definitions.
 
 ## `ruleset`  (machine-facing system constants; not browse content)
 One complete record per edition (`data/srd/rulesets/dnd-2024.json`). A

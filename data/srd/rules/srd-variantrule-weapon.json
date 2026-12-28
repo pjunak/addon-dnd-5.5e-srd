@@ -1,0 +1,13 @@
+{
+  "id": "srd-variantrule-weapon",
+  "kind": "rule",
+  "name": "Weapon",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "A weapon is an object that is in the Simple or Martial weapon category. *See also* \"Equipment\" (\"Weapons\")."
+}

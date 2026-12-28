@@ -1,0 +1,13 @@
+{
+  "id": "srd-weapon-property-two-handed",
+  "kind": "rule",
+  "name": "Two-Handed",
+  "edition": "2024",
+  "book": "srd",
+  "category": "weapon-property",
+  "tags": [
+    "rule",
+    "weapon-property"
+  ],
+  "text": "A Two-Handed weapon requires two hands when you attack with it."
+}

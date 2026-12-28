@@ -1,0 +1,13 @@
+{
+  "id": "srd-variantrule-monster",
+  "kind": "rule",
+  "name": "Monster",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "A monster is a creature controlled by the DM, even if the creature is benevolent. *See also* \"Creature\" and \"NPC.\""
+}

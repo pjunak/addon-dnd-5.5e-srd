@@ -109,22 +109,22 @@ void test("equipment, class, subclass and species cards come from their fields",
   assert.equal(longbow.subtitle, "Martial · Ranged");
   assert.equal(
     facts(longbow.pairs)["Properties"],
-    "[[Ammunition|rule:phb-weapon-property-ammunition]] (150/600 ft.; Arrow), " +
-      "[[Heavy|rule:phb-weapon-property-heavy]], [[Two-Handed|rule:phb-weapon-property-two-handed]]",
+    "[[Ammunition|rule:srd-weapon-property-ammunition]] (150/600 ft.; Arrow), " +
+      "[[Heavy|rule:srd-weapon-property-heavy]], [[Two-Handed|rule:srd-weapon-property-two-handed]]",
   );
   assert.equal(longbow.body, undefined);
   // Mastery and properties open their definitions; the price sits in the corner.
   const staffWeapon = card("weapon", "quarterstaff");
   assert.deepEqual(facts(staffWeapon.tiles), {
     Damage: "1d6 bludgeoning (1d8)",
-    "Weapon Mastery": "[[Topple|rule:phb-weapon-mastery-topple]]",
+    "Weapon Mastery": "[[Topple|rule:srd-weapon-mastery-topple]]",
     Weight: "4 lb.",
   });
   assert.equal(staffWeapon.footnote, "Cost: 2 SP");
-  const topple = card("rule", "phb-weapon-mastery-topple");
+  const topple = card("rule", "srd-weapon-mastery-topple");
   assert.equal(topple.subtitle, "Weapon Mastery");
   assert.match(topple.body ?? "", /^If you hit a creature with this weapon, you can force/u);
-  assert.equal(card("rule", "phb-weapon-property-heavy").body?.includes("Improvised"), false);
+  assert.equal(card("rule", "srd-weapon-property-heavy").body?.includes("Improvised"), false);
   const parchment = card("gear", "parchment");
   assert.equal(parchment.tiles, undefined);
   assert.equal(parchment.footnote, "Cost: 1 SP");
@@ -168,7 +168,7 @@ void test("the body runs headings in, stops at a paragraph and says when there i
   assert.deepEqual(long, { body: "First paragraph.", cut: true });
   const sentence = rulesBody("One. Two. Three is long.", "X", 10);
   assert.deepEqual(sentence, { body: "One. Two. …", cut: true });
-  const rule = card("rule", "phb-guide-combat");
+  const rule = card("rule", "srd-guide-combat");
   assert.equal(rule.more, true);
 });
 

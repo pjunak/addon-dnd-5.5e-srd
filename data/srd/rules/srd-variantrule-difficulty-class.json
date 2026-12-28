@@ -1,0 +1,13 @@
+{
+  "id": "srd-variantrule-difficulty-class",
+  "kind": "rule",
+  "name": "Difficulty Class",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "A Difficulty Class (DC) is the target number for an ability check or a saving throw."
+}

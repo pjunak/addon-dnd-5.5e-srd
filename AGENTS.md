@@ -91,12 +91,11 @@ rejects it.
 - Add `data/srd/<kind-directory>/<id>.json` with matching `id`, singular
   `kind`, and `"book": "srd"`.
 - Add browse labels only when introducing a new kind.
-- Preserve stable IDs and documented field shapes; downstream saved choices
-  reference them.
+- Keep documented field shapes and IDs stable; saved choices reference them.
+  An ID follows the open name and never the name or code of a closed book. Fix a
+  wrong one and let the owner repair affected characters by hand.
 - Class progression labels do not replace feature-record identity. Keep
   progression/feature alignment green in `tests/data-integrity.mts`.
-- Preserve stable IDs even when they carry an old name or a `phb-`/`dmg-`
-  prefix.
 
 ## UI and localization
 

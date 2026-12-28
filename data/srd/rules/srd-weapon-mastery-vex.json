@@ -1,0 +1,13 @@
+{
+  "id": "srd-weapon-mastery-vex",
+  "kind": "rule",
+  "name": "Vex",
+  "edition": "2024",
+  "book": "srd",
+  "category": "weapon-mastery",
+  "tags": [
+    "rule",
+    "weapon-mastery"
+  ],
+  "text": "If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before the end of your next turn."
+}

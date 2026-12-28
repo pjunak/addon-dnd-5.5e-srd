@@ -1,0 +1,13 @@
+{
+  "id": "srd-weapon-mastery-sap",
+  "kind": "rule",
+  "name": "Sap",
+  "edition": "2024",
+  "book": "srd",
+  "category": "weapon-mastery",
+  "tags": [
+    "rule",
+    "weapon-mastery"
+  ],
+  "text": "If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn."
+}

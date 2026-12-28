@@ -1,0 +1,13 @@
+{
+  "id": "srd-variantrule-spell",
+  "kind": "rule",
+  "name": "Spell",
+  "edition": "2024",
+  "book": "srd",
+  "category": "variantrule",
+  "tags": [
+    "rule",
+    "variantrule"
+  ],
+  "text": "A spell is a magical effect that has the characteristics described in \"Spells.\""
+}
