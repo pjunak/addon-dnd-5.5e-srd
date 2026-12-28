@@ -217,3 +217,33 @@ void test("preview answers with the resolved record's card, or without one", asy
     /Invalid reference/,
   );
 });
+
+void test("a source that answers its own links keeps them", async () => {
+  const own = [
+    { kind: "book", id: "homebrew", name: "Homebrew", ownLinks: ["magic-item"] },
+    { kind: "magic-item", id: "hb.lamp", name: "Odd Lamp", book: "homebrew" },
+    { kind: "spell", id: "hb.glint", name: "Glint", book: "homebrew" },
+  ] satisfies RuleRecord[];
+  const repository: Repository = {
+    records: own,
+    load: async () => {},
+    state: { status: "ready", revision: "test", count: own.length },
+    localized: () => ({ records: own, get: () => undefined }),
+  };
+  const { matches } = (await provide(
+    repository,
+    {
+      contractVersion: "wiki-links.v1",
+      operation: "resolve",
+      references: [
+        { label: "Odd Lamp", hint: "magic-item:hb.lamp" },
+        { label: "Glint", hint: "" },
+      ],
+    },
+    new AbortController().signal,
+  )) as ResolveResult;
+  assert.deepEqual(
+    matches.map((match) => match.index),
+    [1],
+  );
+});

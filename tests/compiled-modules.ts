@@ -9,4 +9,5 @@ export * as compiledOverlays from "#web/overlays";
 export * as compiledPreview from "#web/preview";
 export * as compiledRecords from "#web/records";
 export * as compiledReferences from "#web/references";
+export * as compiledSupplements from "#web/supplements";
 export * as compiledTree from "#web/tree";

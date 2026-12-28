@@ -1,4 +1,10 @@
-import type { ContentSet, ContentSetDescription } from "./sdk.js";
+import type { RuleSource } from "./sources.js";
+import {
+  applySupplements,
+  parseSupplement,
+  supplementKind,
+  type Supplement,
+} from "./supplements.js";
 import type { RuleRecord } from "./records.js";
 import {
   localizeRecords,
@@ -20,25 +26,35 @@ export type RepositoryState =
   | { readonly status: "failed"; readonly message: string }
   | { readonly status: "disposed" };
 
+interface LoadedSource {
+  readonly revision: string;
+  readonly records: readonly RuleRecord[];
+  readonly supplements: readonly { readonly id: string; readonly supplement: Supplement }[];
+  readonly overlays: readonly Overlay[];
+  readonly identities: readonly string[];
+}
+
+/** One list of the rules of every source: this add-on's own, further books and homebrew. */
 export class ContentRepository {
-  readonly #set: ContentSet<RuleRecord>;
-  readonly #describe: () => Promise<ContentSetDescription>;
+  readonly #own: RuleSource;
+  readonly #others: (() => Promise<readonly RuleSource[]>) | undefined;
   readonly #signal: AbortSignal;
   readonly #listeners = new Set<() => void>();
   #state: RepositoryState = Object.freeze({ status: "idle" });
   #records: readonly RuleRecord[] = Object.freeze([]);
   #byIdentity = new Map<string, RuleRecord>();
   #overlays: ReadonlyMap<string, Overlay> = new Map();
+  #unavailable: readonly string[] = Object.freeze([]);
   #localized = new Map<string, LocalizedRecords>();
   #loadPromise: Promise<void> | undefined;
 
   constructor(options: {
-    readonly set: ContentSet<RuleRecord>;
-    readonly describe: () => Promise<ContentSetDescription>;
+    readonly own: RuleSource;
+    readonly others?: () => Promise<readonly RuleSource[]>;
     readonly signal: AbortSignal;
   }) {
-    this.#set = options.set;
-    this.#describe = options.describe;
+    this.#own = options.own;
+    this.#others = options.others;
     this.#signal = options.signal;
   }
 
@@ -54,6 +70,11 @@ export class ContentRepository {
   /** The valid overlays by language tag. Invalid overlays are left out. */
   get overlays(): ReadonlyMap<string, Overlay> {
     return this.#overlays;
+  }
+
+  /** Add-ons whose rules could not be read; the page names them. */
+  get unavailable(): readonly string[] {
+    return this.#unavailable;
   }
 
   /**
@@ -122,10 +143,7 @@ export class ContentRepository {
     if (this.#state.status === "disposed") {
       return;
     }
-    this.#records = Object.freeze([]);
-    this.#byIdentity.clear();
-    this.#overlays = new Map();
-    this.#localized.clear();
+    this.#clear();
     this.#state = Object.freeze({ status: "disposed" });
     this.#publish();
     this.#listeners.clear();
@@ -134,86 +152,142 @@ export class ContentRepository {
   async #loadAll(): Promise<void> {
     try {
       this.#signal.throwIfAborted();
-      const description = await this.#describe();
-      const records: RuleRecord[] = [];
-      const overlays = new Map<string, Overlay>();
-      let total = 0;
-      const identities = new Set<string>();
-      const cursors = new Set<string>();
-      let cursor: string | undefined;
-      let revision: string | undefined;
-      do {
-        this.#signal.throwIfAborted();
-        const page = await this.#set.query({
-          limit: 200,
-          signal: this.#signal,
-          ...(cursor === undefined ? {} : { cursor }),
-        });
-        if (revision !== undefined && revision !== page.revision) {
-          throw new Error("Content revision changed while loading");
+      const own = this.#read(this.#own);
+      const others = this.#readOthers();
+      // The add-on's own rules must load; other sources only add to them.
+      const loaded: LoadedSource[] = [await own];
+      const unavailable: string[] = [];
+      const identities = new Set(loaded[0]!.identities);
+      for (const { addonId, source } of await others) {
+        if (!source || source.identities.some((key) => identities.has(key))) {
+          unavailable.push(addonId);
+          continue;
         }
-        revision = page.revision;
-        for (const envelope of page.records) {
-          const record = validateRecord(envelope.value, envelope.kind, envelope.id);
-          const key = identity(record.kind, record.id);
-          if (identities.has(key)) {
-            throw new Error(`Duplicate compendium record ${record.kind}:${record.id}`);
-          }
-          identities.add(key);
-          total += 1;
-          if (record.kind !== overlayKind) {
-            records.push(Object.freeze(record));
-            continue;
-          }
-          // A malformed overlay is left out; English stays readable.
-          try {
-            const overlay = parseOverlay(record);
-            overlays.set(overlay.locale, overlay);
-          } catch {
-            continue;
-          }
-        }
-        if (total > description.recordCount) {
-          throw new Error("Content query returned more records than its catalog declares");
-        }
-        cursor = page.nextCursor;
-        if (cursor !== undefined && cursors.has(cursor)) {
-          throw new Error("Content query repeated a pagination cursor");
-        }
-        if (cursor !== undefined) {
-          cursors.add(cursor);
-        }
-      } while (cursor !== undefined);
-
-      if (total !== description.recordCount || revision !== description.revision) {
-        throw new Error("Content query does not match its catalog description");
+        for (const key of source.identities) identities.add(key);
+        loaded.push(source);
       }
       this.#signal.throwIfAborted();
       if (this.#state.status === "disposed") {
         return;
       }
+      const supplements = loaded
+        .flatMap((source) => source.supplements)
+        .sort((left, right) => (left.id < right.id ? -1 : 1));
+      const records = applySupplements(
+        loaded.flatMap((source) => source.records),
+        supplements.map((entry) => entry.supplement),
+      );
       this.#records = Object.freeze(records);
       this.#byIdentity = new Map(
         records.map((record) => [identity(record.kind, record.id), record]),
       );
-      this.#overlays = overlays;
+      this.#overlays = mergeOverlays(loaded.flatMap((source) => source.overlays));
+      this.#unavailable = Object.freeze(unavailable);
       this.#localized.clear();
       this.#state = Object.freeze({
         status: "ready",
-        revision: description.revision,
+        revision: loaded.map((source) => source.revision).join("+"),
         count: records.length,
       });
     } catch (cause: unknown) {
       if (this.#state.status === "disposed" || this.#signal.aborted) {
         return;
       }
-      this.#records = Object.freeze([]);
-      this.#byIdentity.clear();
-      this.#overlays = new Map();
-      this.#localized.clear();
+      this.#clear();
       this.#state = Object.freeze({ status: "failed", message: safeMessage(cause) });
     }
     this.#publish();
+  }
+
+  /** Each other source, or none where it could not be read. */
+  async #readOthers(): Promise<readonly { addonId: string; source?: LoadedSource }[]> {
+    if (!this.#others) return [];
+    let sources: readonly RuleSource[];
+    try {
+      sources = await this.#others();
+    } catch {
+      return [{ addonId: "dnd5e.rules-data" }];
+    }
+    return Promise.all(
+      sources.map(async (source) => {
+        try {
+          return { addonId: source.addonId, source: await this.#read(source) };
+        } catch {
+          return { addonId: source.addonId };
+        }
+      }),
+    );
+  }
+
+  async #read(source: RuleSource): Promise<LoadedSource> {
+    const description = await source.describe();
+    const records: RuleRecord[] = [];
+    const supplements: LoadedSource["supplements"][number][] = [];
+    const overlays: Overlay[] = [];
+    const identities = new Set<string>();
+    const cursors = new Set<string>();
+    let cursor: string | undefined;
+    let revision: string | undefined;
+    do {
+      this.#signal.throwIfAborted();
+      const page = await source.query({
+        limit: 200,
+        signal: this.#signal,
+        ...(cursor === undefined ? {} : { cursor }),
+      });
+      if (revision !== undefined && revision !== page.revision) {
+        throw new Error("Content revision changed while loading");
+      }
+      revision = page.revision;
+      for (const envelope of page.records) {
+        const record = validateRecord(envelope.value, envelope.kind, envelope.id);
+        const key = identity(record.kind, record.id);
+        if (identities.has(key)) {
+          throw new Error(`Duplicate compendium record ${record.kind}:${record.id}`);
+        }
+        identities.add(key);
+        if (record.kind === supplementKind) {
+          supplements.push({ id: record.id, supplement: parseSupplement(record) });
+        } else if (record.kind === overlayKind) {
+          // A malformed overlay is left out; English stays readable.
+          try {
+            overlays.push(parseOverlay(record));
+          } catch {
+            continue;
+          }
+        } else if (record["unlisted"] !== true) {
+          records.push(Object.freeze(record));
+        }
+      }
+      if (identities.size > description.recordCount) {
+        throw new Error("Content query returned more records than its catalog declares");
+      }
+      cursor = page.nextCursor;
+      if (cursor !== undefined && cursors.has(cursor)) {
+        throw new Error("Content query repeated a pagination cursor");
+      }
+      if (cursor !== undefined) {
+        cursors.add(cursor);
+      }
+    } while (cursor !== undefined);
+    if (identities.size !== description.recordCount || revision !== description.revision) {
+      throw new Error("Content query does not match its catalog description");
+    }
+    return {
+      revision: description.revision,
+      records,
+      supplements,
+      overlays,
+      identities: [...identities].filter((key) => !key.startsWith(`${overlayKind}\u0000`)),
+    };
+  }
+
+  #clear(): void {
+    this.#records = Object.freeze([]);
+    this.#byIdentity.clear();
+    this.#overlays = new Map();
+    this.#unavailable = Object.freeze([]);
+    this.#localized.clear();
   }
 
   #publish(): void {
@@ -225,6 +299,16 @@ export class ContentRepository {
       }
     }
   }
+}
+
+/** Overlays of one language from several sources become one. */
+function mergeOverlays(overlays: readonly Overlay[]): ReadonlyMap<string, Overlay> {
+  const merged = new Map<string, Overlay>();
+  for (const overlay of overlays) {
+    const entries = [...(merged.get(overlay.locale)?.entries ?? []), ...overlay.entries];
+    merged.set(overlay.locale, { locale: overlay.locale, entries: new Map(entries) });
+  }
+  return merged;
 }
 
 function validateRecord(value: RuleRecord, kind: string, id: string): RuleRecord {

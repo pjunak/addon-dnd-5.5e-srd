@@ -254,6 +254,15 @@ export function defineCompendiumElement(generation: string): string {
       shell.append(drawer, pane);
       this.append(shell);
       this.#renderTree();
+      if (repository.unavailable.length > 0) {
+        const notice = el(
+          "p",
+          "codex-notice",
+          this.#t("source.partial", { names: repository.unavailable.join(", ") }),
+        );
+        notice.dataset.uiState = "error";
+        pane.append(notice);
+      }
       const { kind, id } = this.#selection;
       const localized = repository.localized(language),
         lookup = (kind: string, id: string) => localized.get(kind, id);

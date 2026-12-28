@@ -1,4 +1,4 @@
-import { baseRecord } from "./overlays.js";
+import { namesOf } from "./supplements.js";
 
 export interface RuleRecord {
   readonly id: string;
@@ -61,11 +61,8 @@ export function matchesSearch(record: RuleRecord, terms: readonly string[]): boo
   if (terms.length === 0) return true;
   let text = searchCache.get(record);
   if (text === undefined) {
-    // A translated record also matches its English name.
-    const english = baseRecord(record).name;
-    text = normalizeSearch(
-      english === record.name ? flattenText(record) : `${flattenText(record)} ${english}`,
-    );
+    // A translated or renamed record also matches its other names.
+    text = normalizeSearch([flattenText(record), ...namesOf(record).slice(1)].join(" "));
     searchCache.set(record, text);
   }
   return terms.every((term) => text.includes(term));

@@ -32,13 +32,19 @@ semantics remain in this package.
 | Campaign wiki links, host search and preview cards | `src/references.ts`, `src/preview.ts` |
 | Library tree, result lists and reading view | `src/tree.ts`, `src/list.ts`, `src/details.ts` |
 | DOM Markdown and UI message catalogs | `src/markdown.ts`, `src/i18n.ts`, `locales/` |
+| Other sources and what they add to open entries | `src/sources.ts`, `src/supplements.ts` |
 | Record translation overlays | `src/overlays.ts`, `data/i18n/` |
 | Route UI and lifecycle | `src/element.ts` and `src/index.ts` |
 | Consumer access | Brokered `dnd5e.rules-data` v3 content service |
 | Package construction | `tools/package.ts` |
 
-The browser reads the `rules` content set only through the generation-scoped
-`context.content` API. It never fetches package paths or holds host-internal
+The browser shows the rules of every active source in one list: its own content
+set through the generation-scoped `context.content` API, and every other
+`dnd5e.rules-data` provider, such as further books or homebrew, through the
+service broker (`src/sources.ts`). A book can also complete open entries with
+its own names or lore ([supplements](data/SCHEMA.md), `src/supplements.ts`). A
+source that cannot be read is named on the page; the open rules still work. The
+browser never fetches package paths or holds host-internal
 objects. The same inspected immutable index is exposed to compatible rules
 engines through the service broker's fixed `catalog`, `get`, and `query`
 methods. Consumers select the `dnd5e.rules-data` contract and never identify

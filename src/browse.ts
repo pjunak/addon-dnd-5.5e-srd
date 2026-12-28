@@ -9,6 +9,7 @@ import {
   type RuleRecord,
 } from "./records.js";
 import type { Translate } from "./i18n.js";
+import { namesOf } from "./supplements.js";
 
 export const kinds = [
   ["class", "classes"],
@@ -156,11 +157,11 @@ export function selectedRecords(
   const scores = new Map<RuleRecord, number>();
   if (search)
     for (const record of matches) {
-      const name = normalizeSearch(record.name);
-      scores.set(
-        record,
-        name === search ? 0 : name.startsWith(search) ? 1 : name.includes(search) ? 2 : 3,
-      );
+      const ranks = namesOf(record).map((value) => {
+        const name = normalizeSearch(value);
+        return name === search ? 0 : name.startsWith(search) ? 1 : name.includes(search) ? 2 : 3;
+      });
+      scores.set(record, Math.min(...ranks));
     }
   const score = (record: RuleRecord): number => scores.get(record) ?? 0;
   return matches.sort(

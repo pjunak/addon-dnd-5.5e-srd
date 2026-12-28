@@ -53,15 +53,15 @@ function repositoryOf(values: readonly Record<string, unknown>[]) {
     kinds[String(value["kind"])] = (kinds[String(value["kind"])] ?? 0) + 1;
   return new ContentRepository({
     signal: new AbortController().signal,
-    describe: async () => ({
-      id: "rules",
-      revision: "r1",
-      schemaSha256: "a".repeat(64),
-      recordCount: values.length,
-      kinds,
-    }),
-    set: {
-      get: async () => assert.fail("not used"),
+    own: {
+      addonId: "own",
+      describe: async () => ({
+        id: "rules",
+        revision: "r1",
+        schemaSha256: "a".repeat(64),
+        recordCount: values.length,
+        kinds,
+      }),
       query: async () => ({ revision: "r1", records: values.map(envelope) }),
     },
   });

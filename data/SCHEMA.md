@@ -934,6 +934,39 @@ Tools additionally carry two structured facet fields (browse filters):
   "text": "…prose…" }
 ```
 
+### `supplement` — what one source adds to another's entries
+
+A book often says more about an entry the SRD already has: its own name for a
+spell, its lore, or its class on the spell's list. The entry exists once, in the
+source that owns it, and the book ships a supplement:
+```jsonc
+{ "id": "more-spell-list", "kind": "supplement", "name": "Tinker spells", "book": "more",
+  "target": { "kind": "spell", "ids": ["fireball", "shield"] },
+  "set": { "lore": "…" },               // replaces whole top-level fields
+  "add": { "classes": ["tinker"] } }    // appends what a top-level list lacks
+```
+`set` and `add` never name `id`, `kind` or `book`: the entry keeps its owner and
+identity, so saved characters and links do not change. Supplements apply in ID
+order, `set` before `add`. An entry no enabled source has is ignored, and turning
+the supplement's book off removes the change. The Engine applies the same rules
+([contract](../../addon-dnd-engine/contract/README.md#supplements)). A renamed
+entry still answers to its first name in search and links. The open rules ship no
+supplements; they are for sources that build on them.
+
+### Records of other sources
+
+The browser lists the records of every active `dnd5e.rules-data` provider
+together. Two optional fields let a provider steer that:
+
+- `unlisted: true` on a record keeps it out of the list, search and links while
+  sheets can still use it, such as homebrew the DM has not revealed.
+- `ownLinks: ["magic-item"]` on a `book` record names the kinds of that book
+  whose links its own add-on answers. The host leaves a link with two answers
+  unresolved, so the Compendium then stays silent.
+
+A provider that cannot be read, or that repeats an entry another source has, is
+left out as a whole and named on the page.
+
 ### `i18n` (data/i18n/) — record translation overlays, NOT browse content
 One record per language ships in the `rules` content set like every record
 and, like every record, needs a `name`. It has no `book`, so source selection

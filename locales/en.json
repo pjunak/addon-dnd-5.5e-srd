@@ -73,6 +73,7 @@
       "filter.cr": "CR",
       "filter.book": "Book",
       "source.unavailable": "{id} (unavailable source)",
+      "source.partial": "The rules of these add-ons could not be read: {names}.",
       "source.chooseAvailable": "This source is unavailable. Choose another source or clear the filters.",
       "costTier.t1": "Under 1 gp",
       "costTier.t2": "1–under 10 gp",

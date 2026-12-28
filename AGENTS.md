@@ -33,6 +33,8 @@ addon.json             API-v3 manifest, content set, routes, and service
 contracts/             content record and broker method JSON Schemas
 src/index.ts           composition root and lifecycle registration
 src/content-repository.ts  generation snapshot and local identity index
+src/sources.ts         own content and every other rules-data provider
+src/supplements.ts     applies what other sources add to entries
 src/records.ts         pure normalized querying and stable ordering
 src/overlays.ts        pure record translation overlays (data/i18n)
 src/element.ts         DOM-safe compendium and bestiary route element

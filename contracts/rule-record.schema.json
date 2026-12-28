@@ -270,6 +270,21 @@
         ],
         "properties": {
           "kind": {
+            "const": "supplement"
+          }
+        }
+      },
+      "then": {
+        "$ref": "#/$defs/supplement"
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "kind"
+        ],
+        "properties": {
+          "kind": {
             "const": "ruleset"
           }
         }
@@ -2754,6 +2769,89 @@
       "required": [],
       "title": "Rules record grants (dnd5e.rules-engine 6)",
       "type": "object"
+    },
+    "supplement": {
+      "$comment": "What one source adds to entries another source owns; see data/SCHEMA.md.",
+      "required": [
+        "book",
+        "target"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "set"
+          ]
+        },
+        {
+          "required": [
+            "add"
+          ]
+        }
+      ],
+      "properties": {
+        "target": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "ids"
+          ],
+          "properties": {
+            "kind": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+              "not": {
+                "enum": [
+                  "supplement",
+                  "i18n",
+                  "book",
+                  "ruleset"
+                ]
+              }
+            },
+            "ids": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              }
+            }
+          }
+        },
+        "set": {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "not": {
+              "enum": [
+                "id",
+                "kind",
+                "book"
+              ]
+            }
+          }
+        },
+        "add": {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "not": {
+              "enum": [
+                "id",
+                "kind",
+                "book"
+              ]
+            }
+          },
+          "additionalProperties": {
+            "type": "array",
+            "minItems": 1
+          }
+        }
+      }
     }
   }
 }

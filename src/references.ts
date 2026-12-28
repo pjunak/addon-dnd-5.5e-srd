@@ -2,7 +2,7 @@ import { emptySelection, kinds, selectedRecords } from "./browse.js";
 import { normalizeSearch, type RuleRecord } from "./records.js";
 import type { ContentRepository } from "./content-repository.js";
 import type { Translate } from "./i18n.js";
-import { baseRecord } from "./overlays.js";
+import { namesOf } from "./supplements.js";
 import { recordPreview } from "./preview.js";
 
 type ReferenceRepository = Pick<ContentRepository, "load" | "records" | "state" | "localized">;
@@ -64,12 +64,34 @@ export function resolveWiki(
       (!kind || record.kind === kind) &&
       (id
         ? record.id === id
-        : // English link labels keep resolving when the reader sees a translation.
-          [record.name, baseRecord(record).name, record.id].some(
-            (value) => normalizeSearch(value) === label,
-          )),
+        : // English and original labels keep resolving after a translation or a rename.
+          [...namesOf(record), record.id].some((value) => normalizeSearch(value) === label)),
   );
   return matches.length === 1 ? matches[0] : undefined;
+}
+
+const linkable = new WeakMap<readonly RuleRecord[], readonly RuleRecord[]>();
+/**
+ * The records this add-on answers links to. A source whose add-on answers for
+ * some kinds itself says so on its book record (`ownLinks`), because the host
+ * leaves a link with two answers unresolved.
+ */
+function linkedRecords(records: readonly RuleRecord[]): readonly RuleRecord[] {
+  let result = linkable.get(records);
+  if (!result) {
+    const own = new Set(
+      records.flatMap((record) =>
+        record.kind === "book" && Array.isArray(record["ownLinks"])
+          ? record["ownLinks"].map((kind) => `${record.id}\u0000${String(kind)}`)
+          : [],
+      ),
+    );
+    result = own.size
+      ? records.filter((record) => !own.has(`${record.book ?? ""}\u0000${record.kind}`))
+      : records;
+    linkable.set(records, result);
+  }
+  return result;
 }
 
 export async function provideReferences(
@@ -87,7 +109,7 @@ export async function provideReferences(
     await ready(repository, signal);
     const { locale, t } = language();
     const view = repository.localized(locale);
-    const record = resolveWiki(view.records, reference["label"], reference["hint"]);
+    const record = resolveWiki(linkedRecords(view.records), reference["label"], reference["hint"]);
     return {
       contractVersion: "wiki-links.v1",
       ...(record ? { preview: recordPreview(record, (kind, id) => view.get(kind, id), t) } : {}),
@@ -110,7 +132,7 @@ export async function provideReferences(
     const selection = { ...emptySelection(), search: query };
     return {
       contractVersion: "wiki-links.v1",
-      matches: selectedRecords(repository.records, selection)
+      matches: selectedRecords(linkedRecords(repository.records), selection)
         .slice(0, limit)
         .map((record, index) => ({
           index,
@@ -131,7 +153,7 @@ export async function provideReferences(
     contractVersion: "wiki-links.v1",
     matches: references.flatMap((reference, index) => {
       const record = resolveWiki(
-        repository.records,
+        linkedRecords(repository.records),
         reference["label"] as string,
         reference["hint"] as string,
       );

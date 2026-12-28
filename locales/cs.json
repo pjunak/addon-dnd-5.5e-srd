@@ -84,6 +84,7 @@
       "filter.cr": "Nebezpečnost",
       "filter.book": "Příručka",
       "source.unavailable": "{id} (nedostupná příručka)",
+      "source.partial": "Pravidla z těchto doplňků se nepodařilo načíst: {names}.",
       "source.chooseAvailable": "Tato příručka není dostupná. Vyberte jinou příručku nebo vymažte filtry.",
       "costTier.t1": "Méně než 1 zl",
       "costTier.t2": "1 až 10 zl",

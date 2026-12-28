@@ -20,7 +20,7 @@ interface SmokeBinding {
 
 void test("manifest publishes immutable rules data without a worker", () => {
   assert.equal(manifest.packageFormat, 1);
-  assert.equal(manifest.version, "4.0.0");
+  assert.equal(manifest.version, "4.1.0");
   assert.equal(manifest.compatibility.addonApi, "^3.0.0");
   assert.equal(manifest.runtime.worker, undefined);
   assert.equal(manifest.runtime.ui.entry, "web/index.js");
@@ -29,7 +29,7 @@ void test("manifest publishes immutable rules data without a worker", () => {
       id: "rules",
       root: "data",
       schema: "contracts/rule-record.schema.json",
-      revision: "4.0.0",
+      revision: "4.1.0",
       groups: {
         field: "book",
         additionalField: "availableIn",
@@ -44,6 +44,15 @@ void test("manifest publishes immutable rules data without a worker", () => {
       version: "3.0.0",
       transport: "content",
       schema: "contracts/rules-data.service.json",
+    },
+  ]);
+  assert.deepEqual(manifest.services.consumes, [
+    {
+      contract: "dnd5e.rules-data",
+      range: "^3.0.0",
+      cardinality: "many",
+      required: false,
+      selection: "all-compatible",
     },
   ]);
   assert.deepEqual(manifest.rules.supports, ["dnd-2024"]);
