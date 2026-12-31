@@ -11,6 +11,14 @@
     "jewelry",
     "wondrous-item"
   ],
+  "grants": {
+    "damageImmunities": [
+      "poison"
+    ],
+    "conditionImmunities": [
+      "poisoned"
+    ]
+  },
   "text": "This delicate silver chain has a brilliant-cut black gem pendant. While you wear it, you have Immunity to the Poisoned condition and Poison damage.",
   "book": "srd",
   "bodyPlacements": [

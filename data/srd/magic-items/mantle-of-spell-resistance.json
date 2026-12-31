@@ -11,6 +11,15 @@
     "wondrous-item",
     "outerwear"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "advantages": [
+      {
+        "on": "save",
+        "when": "against spells"
+      }
+    ]
+  },
   "text": "You have Advantage on saving throws against spells while you wear this cloak.",
   "book": "srd",
   "bodyPlacements": [

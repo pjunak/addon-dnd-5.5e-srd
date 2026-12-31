@@ -11,6 +11,50 @@
     "wondrous-item",
     "outerwear"
   ],
+  "characterMechanics": "complete",
+  "characterEffects": [
+    {
+      "target": "armorClass",
+      "mode": "add",
+      "value": 1
+    },
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "STR"
+    },
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "DEX"
+    },
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "CON"
+    },
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "INT"
+    },
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "WIS"
+    },
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "CHA"
+    }
+  ],
   "text": "You gain a +1 bonus to Armor Class and saving throws while you wear this cloak.",
   "book": "srd",
   "bodyPlacements": [

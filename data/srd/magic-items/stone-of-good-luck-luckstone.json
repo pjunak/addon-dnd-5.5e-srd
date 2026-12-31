@@ -9,6 +9,44 @@
   "tags": [
     "wondrous-item"
   ],
+  "characterEffects": [
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "STR"
+    },
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "DEX"
+    },
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "CON"
+    },
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "INT"
+    },
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "WIS"
+    },
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "CHA"
+    }
+  ],
   "text": "While this polished agate is on your person, you gain a +1 bonus to ability checks and saving throws.",
   "book": "srd"
 }

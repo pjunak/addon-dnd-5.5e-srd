@@ -9,6 +9,13 @@
   "tags": [
     "armor"
   ],
+  "baseItem": {
+    "kind": "armor",
+    "ids": [
+      "half-plate-armor",
+      "plate-armor"
+    ]
+  },
   "text": "While you’re wearing this armor, you can take a Magic action and use a command word to gain the effect of the [[Etherealness|spell]] spell. The spell ends immediately if you remove the armor or take a Magic action to repeat the command word. This property of the armor can’t be used again until the next dawn.",
   "book": "srd",
   "bodyPlacements": [

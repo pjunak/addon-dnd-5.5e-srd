@@ -11,6 +11,15 @@
     "wondrous-item",
     "head"
   ],
+  "characterMechanics": "complete",
+  "characterEffects": [
+    {
+      "target": "abilityScore",
+      "mode": "minimum",
+      "value": 19,
+      "key": "INT"
+    }
+  ],
   "text": "Your Intelligence is 19 while you wear this headband. It has no effect on you if your Intelligence is 19 or higher without it.",
   "book": "srd",
   "bodyPlacements": [

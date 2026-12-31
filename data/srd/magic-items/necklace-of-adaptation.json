@@ -11,6 +11,14 @@
     "jewelry",
     "wondrous-item"
   ],
+  "grants": {
+    "advantages": [
+      {
+        "on": "save",
+        "when": "to avoid or end the Poisoned condition"
+      }
+    ]
+  },
   "text": "While wearing this necklace, you can breathe normally in any environment, and you have Advantage on saving throws made to avoid or end the Poisoned condition.",
   "book": "srd",
   "bodyPlacements": [

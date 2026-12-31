@@ -9,6 +9,20 @@
   "tags": [
     "wondrous-item"
   ],
+  "grants": {
+    "advantages": [
+      {
+        "on": "check",
+        "abilities": [
+          "WIS"
+        ],
+        "skills": [
+          "perception"
+        ],
+        "when": "that rely on sight"
+      }
+    ]
+  },
   "text": "These crystal lenses fit over the eyes. While wearing them, you have Advantage on Wisdom (Perception) checks that rely on sight. In conditions of clear visibility, you can make out details of even extremely distant creatures and objects as small as 2 feet across.",
   "book": "srd",
   "bodyPlacements": [

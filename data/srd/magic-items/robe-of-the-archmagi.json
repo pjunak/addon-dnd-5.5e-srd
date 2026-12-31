@@ -30,6 +30,26 @@
     "body",
     "wondrous-item"
   ],
+  "characterEffects": [
+    {
+      "target": "spellAttack",
+      "mode": "add",
+      "value": 2
+    },
+    {
+      "target": "spellSaveDC",
+      "mode": "add",
+      "value": 2
+    }
+  ],
+  "grants": {
+    "advantages": [
+      {
+        "on": "save",
+        "when": "against spells and other magical effects"
+      }
+    ]
+  },
   "text": "This elegant garment is made from exquisite cloth and adorned with runes.\n\nYou gain these benefits while wearing the robe.\n\n***Armor.*** If you aren’t wearing armor, your base Armor Class is 15 plus your Dexterity modifier.\n\n***Magic Resistance.*** You have Advantage on saving throws against spells and other magical effects.\n\n***War Mage.*** Your spell save DC and spell attack bonus each increase by 2.",
   "book": "srd",
   "bodyPlacements": [

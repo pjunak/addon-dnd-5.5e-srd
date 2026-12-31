@@ -1801,7 +1801,7 @@ void test("magic gear: every baseItem names records of its kind", () => {
     if (base === undefined) continue;
     assert.equal(rec.kind, "magic-item", `${path}: only magic items have a base`);
     if (base.bonus !== undefined)
-      assert.equal(rec.characterMechanics, "complete", `${path}: a bonus needs complete mechanics`);
+      assert.notEqual(rec.characterMechanics, "narrative", `${path}: a bonus is mechanical`);
     const matches = ALL.map((entry) => entry.rec).filter((candidate) => {
       if (candidate.kind !== base.kind) return false;
       const armorType = String(candidate.armorType ?? "");
@@ -1824,12 +1824,17 @@ void test("magic gear: every baseItem names records of its kind", () => {
     assert.ok(matches.length > 0, `${path}: no ${base.kind} matches its baseItem`);
     declared[rec.id] = matches.map((match) => String(match.id)).sort(compareText);
   }
-  // The DMG's +1, +2 and +3 weapon, armor and shield.
-  assert.deepEqual(Object.keys(declared).sort(compareText), [
-    "armor-1-2-or-3",
-    "shield-1-2-or-3",
-    "weapon-1-2-or-3",
-  ]);
+  // Every magic weapon, armor and staff but ammunition has a base.
+  for (const { rec, path } of ALL) {
+    const itemType = String(rec.itemType ?? "");
+    if (rec.kind !== "magic-item" || itemType === "Weapon (Any Ammunition)") continue;
+    if (/^(?:Weapon|Armor) \(|^Staff$/.test(itemType))
+      assert.ok(declared[String(rec.id)], `${path}: ${itemType} needs a baseItem`);
+  }
+  assert.deepEqual(declared["elven-chain"], ["chain-mail", "chain-shirt"]);
+  assert.deepEqual(declared["staff-of-power"], ["quarterstaff"]);
+  assert.ok(!declared["mithral-armor"]!.includes("hide-armor"));
+  assert.ok(!declared["flame-tongue"]!.includes("longbow"));
   assert.deepEqual(declared["shield-1-2-or-3"], ["shield"]);
   assert.ok(declared["weapon-1-2-or-3"]!.includes("longsword"));
   assert.ok(declared["armor-1-2-or-3"]!.includes("plate-armor"));

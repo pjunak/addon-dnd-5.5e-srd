@@ -15,18 +15,17 @@ The complete `constants.character` profile declares `maximumLevel`,
 recorded dice and duplicate attunement. The D&D 2024 profile is
 `rulesetVersion` 4, the first version the Engine accepts.
 
-Magic items may declare `characterMechanics: "complete"` and
-`characterEffects: [{target, key?, mode, value}]`. The engine's
-[typed effects contract](../../addon-dnd-engine/contract/README.md) owns the
-vocabulary. `characterMechanics: "narrative"` permits a purely narrative item
-with no effects. Undeclared magic-item mechanics require an explicit source
-definition or linked DM adjudication before equipped/attuned use. Ordinary
-ownership remains possible. Ring of Protection and Amulet of Health use this
-contract, with the same provenance as every other source record.
+Magic items may declare `characterEffects: [{target, key?, mode, value}]`. The
+engine's [typed effects contract](../../addon-dnd-engine/contract/README.md)
+owns the vocabulary. `characterMechanics` says how much of the item the record
+expresses: `"complete"` for everything that changes the sheet's numbers, and
+`"narrative"` for an item that changes none and declares no effects. Without
+it, the declared part applies and the sheet tells the player that the rest is
+in the item's text. Declare what the item always does while it is in effect;
+leave anything conditional, chosen per copy or rolled to the text.
 
-A complete magic item may also declare `grants` for what fixed numbers cannot
-express. `complete` then means effects and/or grants, and `narrative` declares
-neither. The grants reuse the feature vocabulary, limited to an allowlist the
+A magic item may also declare `grants` for what fixed numbers cannot
+express. The grants reuse the feature vocabulary, limited to an allowlist the
 Engine's [item grants contract](../../addon-dnd-engine/contract/README.md#item-grants)
 owns; any other field or key makes the item's source need correction:
 
@@ -57,8 +56,6 @@ belong to its inventory instance, and its spells never use spell slots:
 }
 ```
 
-No Compendium record declares item `grants` yet.
-
 A magic item may declare `baseItem`, the weapon or armor it is; the Engine's
 [magic weapons and armor contract](../../addon-dnd-engine/contract/README.md#magic-weapons-and-armor)
 owns the shape and its rules. `kind` is `weapon` or `armor`. The base records
@@ -66,18 +63,17 @@ are either `ids` or every record of that kind matching all of `categories`,
 `ranges` and `properties` (weapons), `armorTypes` (armor, including `shield`)
 and `except`. `bonus` is a number from 1 to 10, or a list the owner picks from
 on the sheet, along with the base when several records match. On a weapon it
-adds to attack and damage rolls, on armor and shields to AC, and it needs
-`characterMechanics: "complete"`. The record schema checks the shape at
-install. The +1/+2/+3 weapon, armor and shield declare it; one record
-each covers every base type and bonus, as the SRD prints them:
+adds to attack and damage rolls, on armor and shields to AC. The record schema
+checks the shape at install. Every magic weapon, armor and staff declares it (a
+staff is a Quarterstaff). The +1/+2/+3 weapon, armor and shield are one record
+each for every base type and bonus, as the SRD prints them:
 
 ```jsonc
 "characterMechanics": "complete",
 "baseItem": { "kind": "weapon", "categories": ["simple", "martial"], "bonus": [1, 2, 3] }
 ```
 
-The other magic weapons and armor do not declare a base yet, and Ammunition,
-+1, +2, or +3 stays prose: the Engine has no ammunition attacks.
+Magic ammunition stays prose: the Engine has no ammunition attacks.
 
 `spellcasting.levelReplacements` is the number of known/prepared spell
 replacements available per class level after first level. Its absence grants
@@ -1048,5 +1044,5 @@ capability rather than an item. Unsupported requirements use `{"text":"…"}`
 and require explicit DM adjudication; omission is not a way to encode a
 restriction. 
 
-Prerequisite eligibility does not declare an item's effects implemented.
-`characterMechanics`, typed effects and DM authority remain separate gates.
+Prerequisite eligibility does not declare an item's effects implemented; that
+is what `characterMechanics` says.

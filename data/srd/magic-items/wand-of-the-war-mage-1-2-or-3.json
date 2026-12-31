@@ -12,6 +12,16 @@
   "tags": [
     "wand"
   ],
+  "spellcastingFocus": {
+    "appliesTo": [
+      "spellAttack"
+    ],
+    "bonus": [
+      1,
+      2,
+      3
+    ]
+  },
   "text": "While holding this wand, you gain a bonus to spell attack rolls determined by the wand's rarity. In addition, you ignore Half Cover when making a spell attack roll.",
   "book": "srd"
 }

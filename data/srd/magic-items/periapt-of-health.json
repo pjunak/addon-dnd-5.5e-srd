@@ -11,6 +11,14 @@
     "jewelry",
     "wondrous-item"
   ],
+  "grants": {
+    "advantages": [
+      {
+        "on": "save",
+        "when": "to avoid or end the Poisoned condition"
+      }
+    ]
+  },
   "text": "While wearing this pendant, you can take a Magic action to regain 2d4 + 2 Hit Points. Once used, this property can’t be used again until the next dawn.\n\nIn addition, you have Advantage on saving throws to avoid or end the Poisoned condition while you wear this pendant.",
   "book": "srd",
   "bodyPlacements": [

@@ -10,6 +10,57 @@
     "sword",
     "weapon"
   ],
+  "baseItem": {
+    "kind": "weapon",
+    "ids": [
+      "glaive",
+      "greatsword",
+      "longsword",
+      "rapier",
+      "scimitar",
+      "sickle",
+      "shortsword"
+    ],
+    "bonus": 1
+  },
+  "characterEffects": [
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "STR"
+    },
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "DEX"
+    },
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "CON"
+    },
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "INT"
+    },
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "WIS"
+    },
+    {
+      "target": "savingThrow",
+      "mode": "add",
+      "value": 1,
+      "key": "CHA"
+    }
+  ],
   "text": "You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon. While the weapon is on your person, you also gain a +1 bonus to saving throws.\n\n***Luck.*** If the weapon is on your person, you can call on its luck (no action required) to reroll one failed D20 Test if you don’t have the Incapacitated condition. You must use the second roll. Once used, this property can’t be used again until the next dawn.\n\n***Wish.*** The weapon has 1d3 charges. While holding it, you can expend 1 charge and cast [[Wish|spell]] from it. Once used, this property can’t be used again until the next dawn. The weapon loses this property if it has no charges.",
   "book": "srd"
 }
