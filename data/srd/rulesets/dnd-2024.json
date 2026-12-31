@@ -306,6 +306,21 @@
       "budget": 3,
       "perAbilityMax": 2
     },
-    "speciesAbilityGrant": false
+    "speciesAbilityGrant": false,
+    "languages": {
+      "known": ["common"],
+      "choose": 2,
+      "from": [
+        "common-sign-language",
+        "draconic",
+        "dwarvish",
+        "elvish",
+        "giant",
+        "gnomish",
+        "goblin",
+        "halfling",
+        "orc"
+      ]
+    }
   }
 }

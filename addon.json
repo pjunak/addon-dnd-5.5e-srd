@@ -3,7 +3,7 @@
   "packageFormat": 1,
   "id": "dnd-5-5e-srd",
   "name": "D&D 5.5e Compendium (SRD)",
-  "version": "5.1.0",
+  "version": "5.2.0",
   "description": "The open 2024 rules (SRD 5.2.1) as structured data, with a compendium browser.",
   "compatibility": {
     "host": ">=2.1.0 <3.0.0",
@@ -91,7 +91,7 @@
       "id": "rules",
       "root": "data",
       "schema": "contracts/rule-record.schema.json",
-      "revision": "5.1.0",
+      "revision": "5.2.0",
       "groups": {
         "catalogKind": "book",
         "field": "book",

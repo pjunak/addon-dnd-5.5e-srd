@@ -842,6 +842,35 @@
         },
         "speciesAbilityGrant": {
           "$ref": "#/$defs/originAbilityGrant"
+        },
+        "languages": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "known",
+            "choose",
+            "from"
+          ],
+          "properties": {
+            "known": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string"
+              }
+            },
+            "choose": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "from": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string"
+              }
+            }
+          }
         }
       }
     },

@@ -414,7 +414,9 @@ activation with `while` (an activation ID or a list) is an option chosen each
 time that activation is used: it keeps its own toggle and `exclusiveGroup`,
 but applies only while one of those activations is on, and the same choice
 returns with it (Rage of the Wilds while Rage, Elemental Epitome while
-Elemental Attunement). Targeted creature effects and encounter automation
+Elemental Attunement). An activation with `perWeapon: true` affects one held
+weapon that its modifiers `match`, with a toggle for each such weapon (Sacred
+Weapon, Pact of the Blade); it needs Rules Engine 6.10.0. Targeted creature effects and encounter automation
 remain prose.
 
 ### Class feature mechanics
@@ -839,10 +841,13 @@ publish every computation and Builder field in its own provider.
       "categoryAbilityCaps": { "epicBoon": 30 }
     },
     "backgroundAbilityGrant": { "budget": 3, "perAbilityMax": 2 },
-    "speciesAbilityGrant": false
+    "speciesAbilityGrant": false,
+    "languages": { "known": ["common"], "choose": 2, "from": ["draconic", "elvish"] }
   }
 }
 ```
+`builder.languages` is optional: the languages every character knows and how
+many more are chosen at creation. It needs Rules Engine 6.10.0.
 Feat prerequisites use the Engine's predicate vocabulary, combined by listing
 several keys (all must hold) or with `all`/`any`: `level` (character level),
 `abilities` (`{"STR": 13}`), `classes` (`{"wizard": 1}`), `feature` (an

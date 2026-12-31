@@ -1024,6 +1024,15 @@ function rulesetProblems(ruleset: UncheckedJsonObject): string[] {
       `${grant} must be false or a valid budget`,
     );
   }
+  const languages = ruleset.builder?.languages;
+  check(
+    languages === undefined ||
+      (atLeast(languages.choose, 0) &&
+        languages.choose <= languages.from.length &&
+        new Set([...languages.known, ...languages.from]).size ===
+          languages.known.length + languages.from.length),
+    "languages must be distinct and offer enough options",
+  );
   return problems;
 }
 
@@ -1102,6 +1111,10 @@ void test("ruleset: the checks refuse each profile the Engine refuses", () => {
     [
       "speciesAbilityGrant must be false or a valid budget",
       (r) => (r.builder.speciesAbilityGrant = true),
+    ],
+    [
+      "languages must be distinct and offer enough options",
+      (r) => r.builder.languages.from.push("common"),
     ],
   ];
   for (const [problem, mutate] of cases) {
@@ -1208,6 +1221,10 @@ void test("Powerful Build affects carrying size and Sacred Weapon excludes unarm
     ({ rec }) => rec.kind === "feature" && rec.id === "oath-of-devotion-sacred-weapon",
   )!.rec;
   assert.deepEqual(sacred.activations[0].modifiers[0].match, [{ range: "melee", unarmed: false }]);
+  const pact = ALL.find(
+    ({ rec }) => rec.kind === "feature" && rec.id === "invocation-pact-of-the-blade",
+  )!.rec;
+  for (const { activations } of [sacred, pact]) assert.equal(activations[0].perWeapon, true);
 });
 
 void test("Unrestricted advancements preserve the Fighting Style feature prerequisites", () => {

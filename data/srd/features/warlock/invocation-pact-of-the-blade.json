@@ -10,7 +10,8 @@
   "activations": [
     {
       "id": "pact-weapon",
-      "name": "Pact Weapon (Charisma)",
+      "name": "Pact Weapon",
+      "perWeapon": true,
       "modifiers": [
         {
           "target": "weaponAbility",

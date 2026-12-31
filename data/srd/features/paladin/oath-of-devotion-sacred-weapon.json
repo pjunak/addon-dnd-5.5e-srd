@@ -11,6 +11,7 @@
     {
       "id": "sacred-weapon",
       "name": "Sacred Weapon",
+      "perWeapon": true,
       "resource": "channel-divinity",
       "modifiers": [
         {
