@@ -2,6 +2,7 @@
   "id": "cultist",
   "kind": "monster",
   "name": "Cultist",
+  "group": "Cultists",
   "edition": "2024",
   "cr": "1/8 (XP 25; PB +2)",
   "crValue": 0.125,

@@ -3,6 +3,7 @@ import { el, link, ruleLink } from "./dom.js";
 import { renderMarkdown, type RecordLink } from "./markdown.js";
 import {
   compareRecords,
+  creatureGroup,
   normalizeSearch,
   scalarText,
   sourcesOf,
@@ -340,6 +341,18 @@ export function renderDetail(
     );
   }
   root.append(badges);
+  const group = creatureGroup(record, records);
+  if (group.length) {
+    const cluster = el("div", "codex-cluster");
+    cluster.append(el("span", "codex-kicker", scalarText(record.group)));
+    for (const block of group)
+      if (block.id === record.id) {
+        const current = el("span", "codex-badge codex-badge-accent", block.name);
+        current.setAttribute("aria-current", "true");
+        cluster.append(current);
+      } else cluster.append(ruleLink(block.name, block.kind, block.id));
+    root.append(cluster);
+  }
   const facts = el("dl", "codex-fact-grid codex-fact-grid-spaced");
   const fact = (label: string, value: string | HTMLElement): void => {
     const box = el("div", "codex-fact"),
@@ -488,6 +501,7 @@ export function renderDetail(
             (r) =>
               r.kind === record.kind &&
               r.id !== record.id &&
+              !group.includes(r) &&
               r[relatedField] === record[relatedField],
           )
           .slice()

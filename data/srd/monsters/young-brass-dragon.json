@@ -2,6 +2,7 @@
   "id": "young-brass-dragon",
   "kind": "monster",
   "name": "Young Brass Dragon",
+  "group": "Brass Dragons",
   "edition": "2024",
   "cr": "6 (XP 2,300; PB +3)",
   "crValue": 6,

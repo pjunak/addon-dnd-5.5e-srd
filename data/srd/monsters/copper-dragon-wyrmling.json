@@ -2,6 +2,7 @@
   "id": "copper-dragon-wyrmling",
   "kind": "monster",
   "name": "Copper Dragon Wyrmling",
+  "group": "Copper Dragons",
   "edition": "2024",
   "cr": "1 (XP 200; PB +2)",
   "crValue": 1,

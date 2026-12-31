@@ -2,6 +2,7 @@
   "id": "vampire-spawn",
   "kind": "monster",
   "name": "Vampire Spawn",
+  "group": "Vampires",
   "edition": "2024",
   "cr": "5 (XP 1,800; PB +3)",
   "crValue": 5,

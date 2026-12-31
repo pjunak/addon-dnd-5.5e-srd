@@ -2,6 +2,7 @@
   "id": "pirate",
   "kind": "monster",
   "name": "Pirate",
+  "group": "Pirates",
   "edition": "2024",
   "cr": "1 (XP 200; PB +2)",
   "crValue": 1,

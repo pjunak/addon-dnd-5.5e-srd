@@ -2,6 +2,7 @@
   "id": "sphinx-of-lore",
   "kind": "monster",
   "name": "Sphinx of Lore",
+  "group": "Sphinxes",
   "edition": "2024",
   "cr": "11 (XP 7,200, or 8,400 in lair; PB +4)",
   "crValue": 11,

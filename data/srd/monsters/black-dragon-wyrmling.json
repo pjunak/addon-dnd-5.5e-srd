@@ -2,6 +2,7 @@
   "id": "black-dragon-wyrmling",
   "kind": "monster",
   "name": "Black Dragon Wyrmling",
+  "group": "Black Dragons",
   "edition": "2024",
   "cr": "2 (XP 450; PB +2)",
   "crValue": 2,

@@ -2,6 +2,7 @@
   "id": "vampire-familiar",
   "kind": "monster",
   "name": "Vampire Familiar",
+  "group": "Vampires",
   "edition": "2024",
   "cr": "3 (XP 700; PB +2)",
   "crValue": 3,

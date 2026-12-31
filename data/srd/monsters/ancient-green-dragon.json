@@ -2,6 +2,7 @@
   "id": "ancient-green-dragon",
   "kind": "monster",
   "name": "Ancient Green Dragon",
+  "group": "Green Dragons",
   "edition": "2024",
   "cr": "22 (XP 41,000, or 50,000 in lair; PB +7)",
   "crValue": 22,

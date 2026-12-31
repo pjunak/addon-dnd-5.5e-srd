@@ -2,6 +2,7 @@
   "id": "blue-dragon-wyrmling",
   "kind": "monster",
   "name": "Blue Dragon Wyrmling",
+  "group": "Blue Dragons",
   "edition": "2024",
   "cr": "3 (XP 700; PB +2)",
   "crValue": 3,

@@ -2,6 +2,7 @@
   "id": "guard-captain",
   "kind": "monster",
   "name": "Guard Captain",
+  "group": "Guards",
   "edition": "2024",
   "cr": "4 (XP 1,100; PB +2)",
   "crValue": 4,

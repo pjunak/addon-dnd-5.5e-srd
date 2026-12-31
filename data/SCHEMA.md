@@ -719,6 +719,7 @@ owns validation, saved guidance and custom-item authority.
   "ac": 17, "hp": "150 (20d10 + 40)", "speed": "10 ft., Swim 40 ft.",
   "stats": { "STR": 21, "DEX": 9, "CON": 15, "INT": 18, "WIS": 15, "CHA": 18 },
   "cr": "10 (XP 5,900; PB +4)", "crValue": 10,                // display string + numeric facet
+  "group": "Goblins",                                         // only for a creature with several stat blocks: the heading they share
   "statBlockRole": "companion",                               // optional; companion records use crValue:null
   "traits": [ { "name": "Amphibious", "text": "…" } ],
   "text": "…stat-block prose…"                                 // actions/spellcasting stay prose

@@ -2,6 +2,7 @@
   "id": "animated-armor",
   "kind": "monster",
   "name": "Animated Armor",
+  "group": "Animated Objects",
   "edition": "2024",
   "cr": "1 (XP 200; PB +2)",
   "crValue": 1,

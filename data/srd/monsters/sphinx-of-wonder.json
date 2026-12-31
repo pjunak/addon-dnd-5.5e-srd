@@ -2,6 +2,7 @@
   "id": "sphinx-of-wonder",
   "kind": "monster",
   "name": "Sphinx of Wonder",
+  "group": "Sphinxes",
   "edition": "2024",
   "cr": "1 (XP 200; PB +2)",
   "crValue": 1,

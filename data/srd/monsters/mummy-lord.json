@@ -2,6 +2,7 @@
   "id": "mummy-lord",
   "kind": "monster",
   "name": "Mummy Lord",
+  "group": "Mummies",
   "edition": "2024",
   "cr": "15 (XP 13,000, or 15,000 in lair; PB +5)",
   "crValue": 15,

@@ -2,6 +2,7 @@
   "id": "silver-dragon-wyrmling",
   "kind": "monster",
   "name": "Silver Dragon Wyrmling",
+  "group": "Silver Dragons",
   "edition": "2024",
   "cr": "2 (450 XP; PB +2)",
   "crValue": 2,

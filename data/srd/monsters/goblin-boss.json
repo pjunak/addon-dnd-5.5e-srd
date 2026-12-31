@@ -2,6 +2,7 @@
   "id": "goblin-boss",
   "kind": "monster",
   "name": "Goblin Boss",
+  "group": "Goblins",
   "edition": "2024",
   "cr": "1 (XP 200; PB +2)",
   "crValue": 1,

@@ -2,6 +2,7 @@
   "id": "tough-boss",
   "kind": "monster",
   "name": "Tough Boss",
+  "group": "Toughs",
   "edition": "2024",
   "cr": "4 (XP 1,100; PB +2)",
   "crValue": 4,

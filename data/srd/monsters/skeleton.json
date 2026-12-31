@@ -2,6 +2,7 @@
   "id": "skeleton",
   "kind": "monster",
   "name": "Skeleton",
+  "group": "Skeletons",
   "edition": "2024",
   "cr": "1/4 (XP 50; PB +2)",
   "crValue": 0.25,

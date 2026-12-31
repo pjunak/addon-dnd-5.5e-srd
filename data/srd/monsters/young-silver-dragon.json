@@ -2,6 +2,7 @@
   "id": "young-silver-dragon",
   "kind": "monster",
   "name": "Young Silver Dragon",
+  "group": "Silver Dragons",
   "edition": "2024",
   "cr": "9 (XP 5,000; PB +4)",
   "crValue": 9,

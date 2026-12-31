@@ -57,9 +57,19 @@ function coverage(text: string): { share: number; missing: string } {
   };
 }
 
+/** The creature heading each stat block is printed under, where it has more than one. */
+const groups = new Map<string, string>();
+for (const section of readFileSync(join(sources, "monsters-A-Z.md"), "utf8").split(/^## /mu)) {
+  const blocks = [...section.matchAll(/^### (.+?)\s*$/gmu)].map((match) => match[1]!);
+  if (blocks.length > 1)
+    for (const block of blocks) groups.set(block, section.slice(0, section.indexOf("\n")).trim());
+}
+
 interface Prose {
   readonly kind: string;
   readonly id: string;
+  readonly name?: string;
+  readonly group?: string;
   readonly text?: string;
   readonly lore?: string;
   readonly traits?: readonly { readonly name: string; readonly text?: string }[];
@@ -80,6 +90,10 @@ for (const path of readdirSync(records, { recursive: true, encoding: "utf8" })) 
       .filter((trait) => !statistic.test(trait.name))
       .map((trait): [string, string | undefined] => [`trait ${trait.name}`, trait.text]),
   ];
+  if (record.kind === "monster" && record.group !== groups.get(record.name ?? ""))
+    problems.push(
+      `${where} group: ${record.group ?? "none"}; the SRD prints it under ${groups.get(record.name ?? "") ?? "its own heading"}`,
+    );
   for (const [field, text] of parts) {
     if (!text) continue;
     checked++;

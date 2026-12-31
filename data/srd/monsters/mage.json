@@ -2,6 +2,7 @@
   "id": "mage",
   "kind": "monster",
   "name": "Mage",
+  "group": "Mages",
   "edition": "2024",
   "cr": "6 (XP 2,300; PB +3)",
   "crValue": 6,

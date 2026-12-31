@@ -2,6 +2,7 @@
   "id": "adult-black-dragon",
   "kind": "monster",
   "name": "Adult Black Dragon",
+  "group": "Black Dragons",
   "edition": "2024",
   "cr": "14 (XP 11,500, or 13,000 in lair; PB +5)",
   "crValue": 14,

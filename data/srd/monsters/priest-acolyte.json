@@ -2,6 +2,7 @@
   "id": "priest-acolyte",
   "kind": "monster",
   "name": "Priest Acolyte",
+  "group": "Priests",
   "edition": "2024",
   "cr": "1/4 (XP 50; PB +2)",
   "crValue": 0.25,

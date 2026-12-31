@@ -2,6 +2,7 @@
   "id": "animated-flying-sword",
   "kind": "monster",
   "name": "Animated Flying Sword",
+  "group": "Animated Objects",
   "edition": "2024",
   "cr": "1/4 (XP 50; PB +2)",
   "crValue": 0.25,

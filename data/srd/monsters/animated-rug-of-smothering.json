@@ -2,6 +2,7 @@
   "id": "animated-rug-of-smothering",
   "kind": "monster",
   "name": "Animated Rug of Smothering",
+  "group": "Animated Objects",
   "edition": "2024",
   "cr": "2 (XP 450; PB +2)",
   "crValue": 2,

@@ -2,6 +2,7 @@
   "id": "adult-green-dragon",
   "kind": "monster",
   "name": "Adult Green Dragon",
+  "group": "Green Dragons",
   "edition": "2024",
   "cr": "15 (XP 13,000, or 15,000 in lair; PB +5)",
   "crValue": 15,

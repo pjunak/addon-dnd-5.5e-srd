@@ -2,6 +2,7 @@
   "id": "adult-brass-dragon",
   "kind": "monster",
   "name": "Adult Brass Dragon",
+  "group": "Brass Dragons",
   "edition": "2024",
   "cr": "13 (XP 10,000, or 11,500 in lair; PB +5)",
   "crValue": 13,

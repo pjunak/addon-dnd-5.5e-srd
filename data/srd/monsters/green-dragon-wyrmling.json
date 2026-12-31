@@ -2,6 +2,7 @@
   "id": "green-dragon-wyrmling",
   "kind": "monster",
   "name": "Green Dragon Wyrmling",
+  "group": "Green Dragons",
   "edition": "2024",
   "cr": "2 (XP 450; PB +2)",
   "crValue": 2,

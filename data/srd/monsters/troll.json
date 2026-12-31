@@ -2,6 +2,7 @@
   "id": "troll",
   "kind": "monster",
   "name": "Troll",
+  "group": "Troll",
   "edition": "2024",
   "cr": "5 (XP 1,800; PB +3)",
   "crValue": 5,

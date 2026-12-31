@@ -53,6 +53,36 @@ const records: RuleRecord[] = [
   { kind: "book", id: "phb", name: "Player’s Handbook" },
   { kind: "book", id: "hb", name: "House Rules" },
 ];
+void test("a creature's stat blocks sit together in the tree, weakest first", () => {
+  const monster = (id: string, name: string, crValue: number, group?: string): RuleRecord => ({
+    kind: "monster",
+    id,
+    name,
+    crValue,
+    creatureType: "Fey",
+    ...(group ? { group } : {}),
+  });
+  const pool = [
+    monster("imp", "Imp", 1),
+    monster("boss", "Chief Boggart", 1, "Boggarts"),
+    monster("scout", "Boggart Scout", 0.25, "Boggarts"),
+    monster("lone", "Lone Sprite", 0, "Sprites"),
+  ];
+  const bestiary = libraryTree(pool, translator(catalogI18n("en")), "domains").find(
+    (node) => node.id === "domain:bestiary",
+  )!;
+  assert.deepEqual(
+    bestiary.children![0]!.children![0]!.children!.map((node) => [
+      node.label,
+      node.children?.map((child) => child.label),
+    ]),
+    [
+      ["Boggarts", ["Boggart Scout", "Chief Boggart"]],
+      ["Imp", undefined],
+      ["Lone Sprite", undefined],
+    ],
+  );
+});
 void test("deep search intersects all terms and sorts exact names before prose hits", () => {
   assert.deepEqual(
     selectedRecords(records, { ...emptySelection("spell"), search: "shield" }).map(

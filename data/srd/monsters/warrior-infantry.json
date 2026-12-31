@@ -2,6 +2,7 @@
   "id": "warrior-infantry",
   "kind": "monster",
   "name": "Warrior Infantry",
+  "group": "Warriors",
   "edition": "2024",
   "cr": "1/8 (XP 25; PB +2)",
   "crValue": 0.125,

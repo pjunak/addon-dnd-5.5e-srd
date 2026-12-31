@@ -2,6 +2,7 @@
   "id": "violet-fungus",
   "kind": "monster",
   "name": "Violet Fungus",
+  "group": "Fungi",
   "edition": "2024",
   "cr": "1/4 (XP 50; PB +2)",
   "crValue": 0.25,

@@ -2,6 +2,7 @@
   "id": "young-green-dragon",
   "kind": "monster",
   "name": "Young Green Dragon",
+  "group": "Green Dragons",
   "edition": "2024",
   "cr": "8 (XP 3,900; PB +3)",
   "crValue": 8,

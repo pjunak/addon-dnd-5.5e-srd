@@ -2,6 +2,7 @@
   "id": "adult-blue-dragon",
   "kind": "monster",
   "name": "Adult Blue Dragon",
+  "group": "Blue Dragons",
   "edition": "2024",
   "cr": "16 (XP 15,000, or 18,000 in lair; PB +5)",
   "crValue": 16,

@@ -2,6 +2,7 @@
   "id": "bandit-captain",
   "kind": "monster",
   "name": "Bandit Captain",
+  "group": "Bandits",
   "edition": "2024",
   "cr": "2 (XP 450; PB +2)",
   "crValue": 2,

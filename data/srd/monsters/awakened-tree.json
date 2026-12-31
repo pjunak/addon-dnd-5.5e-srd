@@ -2,6 +2,7 @@
   "id": "awakened-tree",
   "kind": "monster",
   "name": "Awakened Tree",
+  "group": "Awakened Plants",
   "edition": "2024",
   "cr": "2 (XP 450; PB +2)",
   "crValue": 2,

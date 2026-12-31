@@ -2,6 +2,7 @@
   "id": "adult-silver-dragon",
   "kind": "monster",
   "name": "Adult Silver Dragon",
+  "group": "Silver Dragons",
   "edition": "2024",
   "cr": "16 (XP 15,000, or 18,000 in lair; PB +5)",
   "crValue": 16,

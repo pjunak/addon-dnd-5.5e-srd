@@ -1,7 +1,14 @@
 import { domains, kinds, optionLabel, type Selection } from "./browse.js";
 import { button, el, link } from "./dom.js";
 import { createCompendiumIcon, kindIconName, type CompendiumIconName } from "./icons.js";
-import { compareRecords, recordLookup, scalarText, sourcesOf, type RuleRecord } from "./records.js";
+import {
+  compareRecords,
+  compareStrength,
+  recordLookup,
+  scalarText,
+  sourcesOf,
+  type RuleRecord,
+} from "./records.js";
 import type { RecordLink } from "./markdown.js";
 import type { Translate } from "./i18n.js";
 
@@ -41,6 +48,26 @@ export function libraryTree(
     kind: record.kind,
     recordId: record.id,
   });
+  /** Stat blocks printed under one creature sit together, weakest first. */
+  const creatures = (members: readonly RuleRecord[], prefix: string): readonly LibraryNode[] => {
+    const together = new Map<string, RuleRecord[]>();
+    for (const r of members) {
+      const group = scalarText(r.group) || `\u0000${r.id}`;
+      together.set(group, [...(together.get(group) ?? []), r]);
+    }
+    return [...together]
+      .map(([group, blocks]): LibraryNode =>
+        blocks.length === 1
+          ? leaf(blocks[0]!, prefix)
+          : {
+              id: `${prefix}:group:${group}`,
+              label: group,
+              count: blocks.length,
+              children: blocks.sort(compareStrength).map((r) => leaf(r, `${prefix}:${group}`)),
+            },
+      )
+      .sort((a, b) => a.label.localeCompare(b.label, "en", { numeric: true }));
+  };
   const ownedFeatures = (record: RuleRecord): readonly RuleRecord[] =>
     records
       .filter(
@@ -114,7 +141,10 @@ export function libraryTree(
           id: `${id}:${value}`,
           label: value ? optionLabel(field, value, lookup, t, kind) : t("tree.group.other"),
           count: subset.length,
-          children: subset.map((r) => leaf(r, `${id}:${value}`)),
+          children:
+            kind === "monster"
+              ? creatures(subset, `${id}:${value}`)
+              : subset.map((r) => leaf(r, `${id}:${value}`)),
         };
       });
     }

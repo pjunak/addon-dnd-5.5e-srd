@@ -2,6 +2,7 @@
   "id": "warrior-veteran",
   "kind": "monster",
   "name": "Warrior Veteran",
+  "group": "Warriors",
   "edition": "2024",
   "cr": "3 (XP 700; PB +2)",
   "crValue": 3,

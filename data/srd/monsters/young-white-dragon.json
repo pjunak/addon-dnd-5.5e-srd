@@ -2,6 +2,7 @@
   "id": "young-white-dragon",
   "kind": "monster",
   "name": "Young White Dragon",
+  "group": "White Dragons",
   "edition": "2024",
   "cr": "6 (2,300 XP; PB +3)",
   "crValue": 6,

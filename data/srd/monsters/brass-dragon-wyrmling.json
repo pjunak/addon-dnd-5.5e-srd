@@ -2,6 +2,7 @@
   "id": "brass-dragon-wyrmling",
   "kind": "monster",
   "name": "Brass Dragon Wyrmling",
+  "group": "Brass Dragons",
   "edition": "2024",
   "cr": "1 (XP 200; PB +2)",
   "crValue": 1,

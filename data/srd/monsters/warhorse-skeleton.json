@@ -2,6 +2,7 @@
   "id": "warhorse-skeleton",
   "kind": "monster",
   "name": "Warhorse Skeleton",
+  "group": "Skeletons",
   "edition": "2025",
   "book": "srd",
   "size": "Large",

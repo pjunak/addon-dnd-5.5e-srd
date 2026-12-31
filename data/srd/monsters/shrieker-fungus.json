@@ -2,6 +2,7 @@
   "id": "shrieker-fungus",
   "kind": "monster",
   "name": "Shrieker Fungus",
+  "group": "Fungi",
   "edition": "2024",
   "cr": "0 (XP 0; PB +2)",
   "crValue": 0,

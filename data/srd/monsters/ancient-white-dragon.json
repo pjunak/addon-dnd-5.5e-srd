@@ -2,6 +2,7 @@
   "id": "ancient-white-dragon",
   "kind": "monster",
   "name": "Ancient White Dragon",
+  "group": "White Dragons",
   "edition": "2024",
   "cr": "20 (XP 25,000, or 33,000 in lair; PB +6)",
   "crValue": 20,

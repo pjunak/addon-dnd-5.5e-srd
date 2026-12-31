@@ -2,6 +2,7 @@
   "id": "young-blue-dragon",
   "kind": "monster",
   "name": "Young Blue Dragon",
+  "group": "Blue Dragons",
   "edition": "2024",
   "cr": "9 (XP 5,000; PB +4)",
   "crValue": 9,

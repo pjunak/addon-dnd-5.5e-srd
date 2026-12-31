@@ -2,6 +2,7 @@
   "id": "young-bronze-dragon",
   "kind": "monster",
   "name": "Young Bronze Dragon",
+  "group": "Bronze Dragons",
   "edition": "2024",
   "cr": "8 (XP 3,900; PB +3)",
   "crValue": 8,

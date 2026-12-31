@@ -2,6 +2,7 @@
   "id": "gold-dragon-wyrmling",
   "kind": "monster",
   "name": "Gold Dragon Wyrmling",
+  "group": "Gold Dragons",
   "edition": "2024",
   "cr": "3 (700 XP; PB +2)",
   "crValue": 3,

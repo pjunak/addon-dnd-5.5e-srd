@@ -2,6 +2,7 @@
   "id": "ancient-black-dragon",
   "kind": "monster",
   "name": "Ancient Black Dragon",
+  "group": "Black Dragons",
   "edition": "2024",
   "cr": "21 (XP 33,000, or 41,000 in lair; PB +7)",
   "crValue": 21,

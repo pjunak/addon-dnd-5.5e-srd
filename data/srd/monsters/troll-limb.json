@@ -2,6 +2,7 @@
   "id": "troll-limb",
   "kind": "monster",
   "name": "Troll Limb",
+  "group": "Troll",
   "edition": "2024",
   "cr": "1/2 (XP 100; PB +2)",
   "crValue": 0.5,

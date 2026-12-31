@@ -2,6 +2,7 @@
   "id": "young-copper-dragon",
   "kind": "monster",
   "name": "Young Copper Dragon",
+  "group": "Copper Dragons",
   "edition": "2024",
   "cr": "7 (XP 2,900; PB +3)",
   "crValue": 7,

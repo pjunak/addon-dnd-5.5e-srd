@@ -2,6 +2,7 @@
   "id": "awakened-shrub",
   "kind": "monster",
   "name": "Awakened Shrub",
+  "group": "Awakened Plants",
   "edition": "2024",
   "cr": "0 (XP 10; PB +2)",
   "crValue": 0,

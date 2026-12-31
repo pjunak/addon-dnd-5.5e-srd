@@ -51,6 +51,20 @@ export function compareRecords(left: RuleRecord, right: RuleRecord): number {
   );
 }
 
+/** The stat blocks printed under one creature, such as Goblins, weakest first; empty for a creature with one. */
+export function creatureGroup(
+  record: RuleRecord,
+  records: readonly RuleRecord[],
+): readonly RuleRecord[] {
+  const group = scalarText(record.group);
+  if (record.kind !== "monster" || !group) return [];
+  const members = records.filter((r) => r.kind === "monster" && scalarText(r.group) === group);
+  return members.length > 1 ? members.sort(compareStrength) : [];
+}
+export function compareStrength(left: RuleRecord, right: RuleRecord): number {
+  return Number(left.crValue ?? 0) - Number(right.crValue ?? 0) || compareRecords(left, right);
+}
+
 /** A search's normalized terms; every one must appear in a matching record. */
 export function searchTerms(search: string): readonly string[] {
   return normalizeSearch(search).split(/\s+/u).filter(Boolean);

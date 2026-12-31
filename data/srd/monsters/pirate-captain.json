@@ -2,6 +2,7 @@
   "id": "pirate-captain",
   "kind": "monster",
   "name": "Pirate Captain",
+  "group": "Pirates",
   "edition": "2024",
   "cr": "6 (XP 2,300; PB +3)",
   "crValue": 6,

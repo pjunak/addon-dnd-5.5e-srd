@@ -2,6 +2,7 @@
   "id": "young-gold-dragon",
   "kind": "monster",
   "name": "Young Gold Dragon",
+  "group": "Gold Dragons",
   "edition": "2024",
   "cr": "10 (XP 5,900; PB +4)",
   "crValue": 10,

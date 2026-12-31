@@ -2,6 +2,7 @@
   "id": "sphinx-of-valor",
   "kind": "monster",
   "name": "Sphinx of Valor",
+  "group": "Sphinxes",
   "edition": "2024",
   "cr": "17 (XP 18,000, or 20,000 in lair; PB +6)",
   "crValue": 17,

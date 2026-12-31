@@ -2,6 +2,7 @@
   "id": "red-dragon-wyrmling",
   "kind": "monster",
   "name": "Red Dragon Wyrmling",
+  "group": "Red Dragons",
   "edition": "2024",
   "cr": "4 (XP 1,100; PB +2)",
   "crValue": 4,
