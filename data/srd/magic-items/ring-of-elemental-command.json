@@ -9,6 +9,244 @@
   "tags": [
     "ring"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "advantages": [
+      {
+        "on": "attack",
+        "when": "against Elementals"
+      }
+    ],
+    "resources": [
+      {
+        "key": "charges",
+        "name": "Charges",
+        "fixed": 5,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": {
+              "roll": "1d4+1"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "air",
+      "name": "Air",
+      "grants": {
+        "languages": [
+          "primordial"
+        ],
+        "resistances": [
+          "lightning"
+        ],
+        "speeds": {
+          "fly": "speed"
+        },
+        "spells": [
+          {
+            "ids": [
+              "chain-lightning"
+            ],
+            "resource": {
+              "key": "charges",
+              "cost": 3
+            },
+            "saveDC": 18
+          },
+          {
+            "ids": [
+              "feather-fall"
+            ],
+            "atWill": true
+          },
+          {
+            "ids": [
+              "gust-of-wind"
+            ],
+            "resource": {
+              "key": "charges",
+              "cost": 2
+            },
+            "saveDC": 18
+          },
+          {
+            "ids": [
+              "wind-wall"
+            ],
+            "resource": "charges",
+            "saveDC": 18
+          }
+        ]
+      }
+    },
+    {
+      "id": "earth",
+      "name": "Earth",
+      "grants": {
+        "languages": [
+          "primordial"
+        ],
+        "resistances": [
+          "acid"
+        ],
+        "spells": [
+          {
+            "ids": [
+              "earthquake"
+            ],
+            "resource": {
+              "key": "charges",
+              "cost": 5
+            },
+            "saveDC": 18
+          },
+          {
+            "ids": [
+              "stone-shape"
+            ],
+            "resource": {
+              "key": "charges",
+              "cost": 2
+            }
+          },
+          {
+            "ids": [
+              "stoneskin"
+            ],
+            "resource": {
+              "key": "charges",
+              "cost": 3
+            }
+          },
+          {
+            "ids": [
+              "wall-of-stone"
+            ],
+            "resource": {
+              "key": "charges",
+              "cost": 3
+            },
+            "saveDC": 18
+          }
+        ]
+      }
+    },
+    {
+      "id": "fire",
+      "name": "Fire",
+      "grants": {
+        "languages": [
+          "primordial"
+        ],
+        "damageImmunities": [
+          "fire"
+        ],
+        "spells": [
+          {
+            "ids": [
+              "burning-hands"
+            ],
+            "resource": "charges",
+            "saveDC": 18
+          },
+          {
+            "ids": [
+              "fireball"
+            ],
+            "resource": {
+              "key": "charges",
+              "cost": 2
+            },
+            "saveDC": 18
+          },
+          {
+            "ids": [
+              "fire-storm"
+            ],
+            "resource": {
+              "key": "charges",
+              "cost": 4
+            },
+            "saveDC": 18
+          },
+          {
+            "ids": [
+              "wall-of-fire"
+            ],
+            "resource": {
+              "key": "charges",
+              "cost": 3
+            },
+            "saveDC": 18
+          }
+        ]
+      }
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "grants": {
+        "languages": [
+          "primordial"
+        ],
+        "speeds": {
+          "swim": 60
+        },
+        "spells": [
+          {
+            "ids": [
+              "create-or-destroy-water"
+            ],
+            "resource": "charges"
+          },
+          {
+            "ids": [
+              "ice-storm"
+            ],
+            "resource": {
+              "key": "charges",
+              "cost": 2
+            },
+            "saveDC": 18
+          },
+          {
+            "ids": [
+              "tsunami"
+            ],
+            "resource": {
+              "key": "charges",
+              "cost": 5
+            },
+            "saveDC": 18
+          },
+          {
+            "ids": [
+              "wall-of-ice"
+            ],
+            "resource": {
+              "key": "charges",
+              "cost": 3
+            },
+            "saveDC": 18
+          },
+          {
+            "ids": [
+              "water-walk"
+            ],
+            "resource": {
+              "key": "charges",
+              "cost": 2
+            }
+          }
+        ]
+      }
+    }
+  ],
   "text": "Each *Ring of Elemental Command* is linked to one of the four Elemental Planes. The DM chooses or randomly determines the linked plane. For example, a *Ring of Elemental Command* (air) is linked to the Elemental Plane of Air.\n\nEvery *Ring of Elemental Command* has the following two properties:\n\n**Elemental Bane.** While wearing the ring, you have Advantage on attack rolls against Elementals and they have Disadvantage on attack rolls against you.\n\n**Elemental Compulsion.** While wearing the ring, you can take a Magic action to try to compel an Elemental you see within 60 feet of yourself. The Elemental makes a DC 18 Wisdom saving throw. On a failed save, the Elemental has the Charmed condition until the start your next turn, and you determine what it does with its move and action on its next turn.\n\n***Elemental Focus.*** While wearing the ring, you benefit from additional properties corresponding to the ring’s linked Elemental Plane:\n\n**Air.** You know Auran, you have Resistance to Lightning damage, and you have a Fly Speed equal to your Speed and can hover.\n\n**Earth.** You know Terran, and you have Resistance to Acid damage. Terrain composed of rubble, rocks, or dirt isn’t Difficult Terrain for you. In addition, you can move through solid earth or rock as if those areas were Difficult Terrain without disturbing the matter through which you pass. If you end your turn in solid earth or rock, you are shunted out to the nearest unoccupied space you last occupied.\n\n**Fire.** You know Ignan, and you have Immunity to Fire damage.\n\n**Water.** You know Aquan, you gain a Swim Speed of 60 feet, and you can breathe underwater.\n\n***Spellcasting.*** The ring has 5 charges and regains 1d4 + 1 expended charges daily at dawn. While wearing the ring, you can cast a spell from it. Choose the spell from the list of available spells based on the Elemental Plane the ring is linked to, as shown in the following table. The table indicates how many charges you must expend to cast the spell, which has a save DC of 18.\n\n| Plane | Spells (Charges) |\n| --- | --- |\n| Air | [[Chain Lightning\\|spell]] (3 charges), [[Feather Fall\\|spell]] (0 charges), [[Gust of Wind\\|spell]] (2 charges), [[Wind Wall\\|spell]] (1 charge) |\n| Earth | [[Earthquake\\|spell]] (5 charges), [[Stone Shape\\|spell]] (2 charges), [[Stoneskin\\|spell]] (3 charges), [[Wall of Stone\\|spell]] (3 charges) |\n| Fire | [[Burning Hands\\|spell]] (1 charge), [[Fireball\\|spell]] (2 charges), [[Fire Storm\\|spell]] (4 charges), [[Wall of Fire\\|spell]] (3 charges) |\n| Water | [[Create or Destroy Water\\|spell]] (1 charge), [[Ice Storm\\|spell]] (2 charges), [[Tsunami\\|spell]] (5 charges), [[Wall of Ice\\|spell]] (3 charges), [[Water Walk\\|spell]] (2 charges) |",
   "book": "srd",
   "bodyPlacements": [

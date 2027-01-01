@@ -13,6 +13,7 @@
   "bodyPlacements": [
     "other"
   ],
+  "characterMechanics": "complete",
   "grants": {
     "resistances": [
       "force"

@@ -11,6 +11,49 @@
     "wondrous-item",
     "head"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "resources": [
+      {
+        "key": "detect-thoughts",
+        "name": "Detect Thoughts",
+        "fixed": 1,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": "full"
+          }
+        ]
+      },
+      {
+        "key": "suggestion",
+        "name": "Suggestion",
+        "fixed": 1,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": "full"
+          }
+        ]
+      }
+    ],
+    "spells": [
+      {
+        "ids": [
+          "detect-thoughts"
+        ],
+        "resource": "detect-thoughts",
+        "saveDC": 13
+      },
+      {
+        "ids": [
+          "suggestion"
+        ],
+        "resource": "suggestion",
+        "saveDC": 13
+      }
+    ]
+  },
   "text": "While wearing this helm, you have telepathy with a range of 30 feet, and you can cast [[Detect Thoughts|spell]] or [[Suggestion|spell]] (save DC 13) from the helm. Once either spell is cast from the helm, that spell can’t be cast from it again until the next dawn.",
   "book": "srd",
   "bodyPlacements": [

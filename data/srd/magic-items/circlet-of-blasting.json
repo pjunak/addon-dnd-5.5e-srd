@@ -11,6 +11,30 @@
     "wondrous-item",
     "head"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "resources": [
+      {
+        "key": "scorching-ray",
+        "name": "Scorching Ray",
+        "fixed": 1,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": "full"
+          }
+        ]
+      }
+    ],
+    "spells": [
+      {
+        "ids": [
+          "scorching-ray"
+        ],
+        "resource": "scorching-ray"
+      }
+    ]
+  },
   "text": "While wearing this circlet, you can cast [[Scorching Ray|spell]] with it (+5 to hit). The circlet can’t cast this spell again until the next dawn.",
   "book": "srd",
   "bodyPlacements": [

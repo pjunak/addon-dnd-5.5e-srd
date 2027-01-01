@@ -11,11 +11,54 @@
     "wondrous-item",
     "waist"
   ],
+  "characterMechanics": "complete",
+  "characterEffects": [
+    {
+      "target": "abilityScore",
+      "key": "CON",
+      "mode": "add",
+      "value": 2,
+      "limit": 20
+    }
+  ],
   "grants": {
     "languages": [
       "dwarvish"
+    ],
+    "advantages": [
+      {
+        "on": "check",
+        "abilities": [
+          "CHA"
+        ],
+        "skills": [
+          "persuasion"
+        ],
+        "when": "with dwarves and duergar"
+      }
     ]
   },
+  "byWearer": [
+    {
+      "notSpecies": [
+        "dwarf"
+      ],
+      "grants": {
+        "senses": {
+          "darkvision": 60
+        },
+        "resistances": [
+          "poison"
+        ],
+        "advantages": [
+          {
+            "on": "save",
+            "when": "to avoid or end the Poisoned condition"
+          }
+        ]
+      }
+    }
+  ],
   "text": "While wearing this belt, you gain the following benefits:\n\n**Dwarvish.** You know Dwarvish.\n\n**Friend of Dwarvenkind.** You have Advantage on Charisma (Persuasion) checks made to interact with dwarves and duergar.\n\n**Toughness.** Your Constitution increases by 2, to a maximum of 20.\n\nIn addition, while attuned to the belt, you have a 50 percent chance each day at dawn of growing a full beard if you can grow one, or a thicker beard if you already have one.\n\nIf you aren’t a dwarf or duergar, you gain the following additional benefits while wearing the belt:\n\n**Darkvision.** You have Darkvision with a range of 60 feet.\n\n**Resilience.** You have Resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned condition.",
   "book": "srd",
   "bodyPlacements": [

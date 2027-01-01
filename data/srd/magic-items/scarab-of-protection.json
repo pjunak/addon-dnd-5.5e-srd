@@ -11,6 +11,7 @@
     "jewelry",
     "wondrous-item"
   ],
+  "characterMechanics": "complete",
   "characterEffects": [
     {
       "target": "armorClass",
@@ -23,6 +24,14 @@
       {
         "on": "save",
         "when": "against spells"
+      }
+    ],
+    "resources": [
+      {
+        "key": "charges",
+        "name": "Charges",
+        "fixed": 12,
+        "recharge": []
       }
     ]
   },

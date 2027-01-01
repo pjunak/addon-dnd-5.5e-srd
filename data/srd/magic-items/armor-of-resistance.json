@@ -17,6 +17,99 @@
       "heavy"
     ]
   },
+  "characterMechanics": "complete",
+  "variants": [
+    {
+      "id": "acid",
+      "name": "Acid",
+      "grants": {
+        "resistances": [
+          "acid"
+        ]
+      }
+    },
+    {
+      "id": "cold",
+      "name": "Cold",
+      "grants": {
+        "resistances": [
+          "cold"
+        ]
+      }
+    },
+    {
+      "id": "fire",
+      "name": "Fire",
+      "grants": {
+        "resistances": [
+          "fire"
+        ]
+      }
+    },
+    {
+      "id": "force",
+      "name": "Force",
+      "grants": {
+        "resistances": [
+          "force"
+        ]
+      }
+    },
+    {
+      "id": "lightning",
+      "name": "Lightning",
+      "grants": {
+        "resistances": [
+          "lightning"
+        ]
+      }
+    },
+    {
+      "id": "necrotic",
+      "name": "Necrotic",
+      "grants": {
+        "resistances": [
+          "necrotic"
+        ]
+      }
+    },
+    {
+      "id": "poison",
+      "name": "Poison",
+      "grants": {
+        "resistances": [
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "psychic",
+      "name": "Psychic",
+      "grants": {
+        "resistances": [
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "radiant",
+      "name": "Radiant",
+      "grants": {
+        "resistances": [
+          "radiant"
+        ]
+      }
+    },
+    {
+      "id": "thunder",
+      "name": "Thunder",
+      "grants": {
+        "resistances": [
+          "thunder"
+        ]
+      }
+    }
+  ],
   "text": "You have Resistance to one type of damage while you wear this armor. The DM chooses the type or determines it randomly by rolling on the following table.\n\n| 1d10 | Damage Type | 1d10 | Damage Type |\n| --- | --- | --- | --- |\n| 1 | Acid | 6 | Necrotic |\n| 2 | Cold | 7 | Poison |\n| 3 | Fire | 8 | Psychic |\n| 4 | Force | 9 | Radiant |\n| 5 | Lightning | 10 | Thunder |",
   "book": "srd",
   "bodyPlacements": [

@@ -39,9 +39,51 @@
       "quarterstaff"
     ]
   },
+  "characterMechanics": "complete",
   "grants": {
     "resistances": [
       "fire"
+    ],
+    "resources": [
+      {
+        "key": "charges",
+        "name": "Charges",
+        "fixed": 10,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": {
+              "roll": "1d6+4"
+            }
+          }
+        ]
+      }
+    ],
+    "spells": [
+      {
+        "ids": [
+          "burning-hands"
+        ],
+        "resource": "charges"
+      },
+      {
+        "ids": [
+          "wall-of-fire"
+        ],
+        "resource": {
+          "key": "charges",
+          "cost": 4
+        }
+      },
+      {
+        "ids": [
+          "fireball"
+        ],
+        "resource": {
+          "key": "charges",
+          "cost": 3
+        }
+      }
     ]
   },
   "text": "You have Resistance to Fire damage while you hold this staff.\n\n***Spells.*** The staff has 10 charges. While holding the staff, you can cast one of the spells on the following table from it, using your spell save DC. The table indicates how many charges you must expend to cast the spell.\n\n| Spell | Charge Cost |\n| --- | --- |\n| [[Burning Hands\\|spell]] | 1 |\n| [[Wall of Fire\\|spell]] | 4 |\n| [[Fireball\\|spell]] | 3 |\n\n***Regaining Charges.*** The staff regains 1d6 + 4 expended charges daily at dawn. If you expend the last charge, roll 1d20. On a 1, the staff crumbles into cinders and is destroyed.",

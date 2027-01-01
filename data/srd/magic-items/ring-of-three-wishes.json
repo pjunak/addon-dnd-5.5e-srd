@@ -9,6 +9,25 @@
   "tags": [
     "ring"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "resources": [
+      {
+        "key": "charges",
+        "name": "Charges",
+        "fixed": 3,
+        "recharge": []
+      }
+    ],
+    "spells": [
+      {
+        "ids": [
+          "wish"
+        ],
+        "resource": "charges"
+      }
+    ]
+  },
   "text": "While wearing this ring, you can expend 1 of its 3 charges to cast [[Wish|spell]] from it. The ring becomes nonmagical when you use the last charge.",
   "book": "srd",
   "bodyPlacements": [

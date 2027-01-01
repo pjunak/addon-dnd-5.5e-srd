@@ -11,6 +11,17 @@
     "wondrous-item",
     "head"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "spells": [
+      {
+        "ids": [
+          "disguise-self"
+        ],
+        "atWill": true
+      }
+    ]
+  },
   "text": "While wearing this hat, you can cast the [[Disguise Self|spell]] spell. The spell ends if the hat is removed.",
   "book": "srd",
   "bodyPlacements": [

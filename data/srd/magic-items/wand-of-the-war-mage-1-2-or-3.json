@@ -22,6 +22,7 @@
       3
     ]
   },
+  "characterMechanics": "complete",
   "text": "While holding this wand, you gain a bonus to spell attack rolls determined by the wand's rarity. In addition, you ignore Half Cover when making a spell attack roll.",
   "book": "srd"
 }

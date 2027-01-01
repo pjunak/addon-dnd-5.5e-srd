@@ -9,6 +9,7 @@
   "tags": [
     "ring"
   ],
+  "characterMechanics": "narrative",
   "text": "When you fall while wearing this ring, you descend 60 feet per round and take no damage from falling.",
   "book": "srd",
   "bodyPlacements": [

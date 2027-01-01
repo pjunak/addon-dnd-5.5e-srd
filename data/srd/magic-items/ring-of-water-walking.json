@@ -9,6 +9,7 @@
   "tags": [
     "ring"
   ],
+  "characterMechanics": "narrative",
   "text": "While wearing this ring, you cast [[Water Walk|spell]] from it, targeting only yourself.",
   "book": "srd",
   "bodyPlacements": [

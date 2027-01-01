@@ -294,7 +294,7 @@
       }
     },
     {
-      "$comment": "A magic item's grants use only the keys the Engine's item grants contract allows; the Engine checks their fields. Its baseItem follows the Engine's magic weapons and armor contract.",
+      "$comment": "A magic item's grants use only the keys the Engine's item grants contract allows; the Engine checks their fields. Its baseItem, variants and byWearer follow the Engine's contract too.",
       "if": {
         "required": [
           "kind"
@@ -308,28 +308,107 @@
       "then": {
         "properties": {
           "grants": {
-            "propertyNames": {
-              "enum": [
-                "advantages",
-                "castingAbility",
-                "resources",
-                "spells",
-                "activations",
-                "resistances",
-                "damageImmunities",
-                "conditionImmunities",
-                "languages",
-                "speeds",
-                "senses",
-                "senseBonuses",
-                "acBonuses",
-                "acFormulas",
-                "conditions"
-              ]
-            }
+            "$ref": "#/$defs/itemGrants"
           },
           "baseItem": {
             "$ref": "#/$defs/baseItem"
+          },
+          "variants": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 50,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "name"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 100,
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "pattern": "\\S"
+                },
+                "characterEffects": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 20
+                },
+                "grants": {
+                  "allOf": [
+                    {
+                      "$ref": "#/$defs/grants"
+                    },
+                    {
+                      "$ref": "#/$defs/itemGrants"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "byWearer": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 50,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "oneOf": [
+                {
+                  "required": [
+                    "species"
+                  ]
+                },
+                {
+                  "required": [
+                    "notSpecies"
+                  ]
+                }
+              ],
+              "properties": {
+                "species": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 20,
+                  "uniqueItems": true,
+                  "items": {
+                    "$ref": "#/$defs/stableId"
+                  }
+                },
+                "notSpecies": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 20,
+                  "uniqueItems": true,
+                  "items": {
+                    "$ref": "#/$defs/stableId"
+                  }
+                },
+                "characterEffects": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 20
+                },
+                "grants": {
+                  "allOf": [
+                    {
+                      "$ref": "#/$defs/grants"
+                    },
+                    {
+                      "$ref": "#/$defs/itemGrants"
+                    }
+                  ]
+                }
+              }
+            }
           }
         }
       }
@@ -1220,7 +1299,7 @@
       ]
     },
     "grants": {
-      "$comment": "Copied from github.com/pjunak/addon-dnd-engine@v0.0.0-20261228220003-fb6a42435837 contracts/grants.schema.json by tools/engine-grants.mts; do not edit.",
+      "$comment": "Copied from github.com/pjunak/addon-dnd-engine@v0.0.0-20270101022144-85b5b87c956f contracts/grants.schema.json by tools/engine-grants.mts; do not edit.",
       "$defs": {
         "ACBonusGrant": {
           "additionalProperties": false,
@@ -1344,6 +1423,9 @@
             },
             "name": {
               "type": "string"
+            },
+            "perWeapon": {
+              "type": "boolean"
             },
             "resource": {
               "oneOf": [
@@ -2316,6 +2398,19 @@
                               "abilityMod"
                             ],
                             "type": "object"
+                          },
+                          {
+                            "additionalProperties": false,
+                            "properties": {
+                              "roll": {
+                                "pattern": "^[1-9]\\d?d(?:3|4|6|8|10|12|20)(?:\\+[1-9]\\d?)?$",
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "roll"
+                            ],
+                            "type": "object"
                           }
                         ]
                       },
@@ -2428,6 +2523,9 @@
             "atWill": {
               "type": "boolean"
             },
+            "castAtLevel": {
+              "type": "integer"
+            },
             "castAtLevelByLevel": {
               "items": {
                 "$ref": "#/$defs/grants/$defs/CastAtLevelStep"
@@ -2502,6 +2600,9 @@
             "ritualOnly": {
               "type": "boolean"
             },
+            "saveDC": {
+              "type": "integer"
+            },
             "spellLevel": {
               "type": "integer"
             }
@@ -2544,6 +2645,19 @@
                             },
                             "required": [
                               "abilityMod"
+                            ],
+                            "type": "object"
+                          },
+                          {
+                            "additionalProperties": false,
+                            "properties": {
+                              "roll": {
+                                "pattern": "^[1-9]\\d?d(?:3|4|6|8|10|12|20)(?:\\+[1-9]\\d?)?$",
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "roll"
                             ],
                             "type": "object"
                           }
@@ -2957,6 +3071,27 @@
             "minItems": 1
           }
         }
+      }
+    },
+    "itemGrants": {
+      "propertyNames": {
+        "enum": [
+          "advantages",
+          "castingAbility",
+          "resources",
+          "spells",
+          "activations",
+          "resistances",
+          "damageImmunities",
+          "conditionImmunities",
+          "languages",
+          "speeds",
+          "senses",
+          "senseBonuses",
+          "acBonuses",
+          "acFormulas",
+          "conditions"
+        ]
       }
     }
   }

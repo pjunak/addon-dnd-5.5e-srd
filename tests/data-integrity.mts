@@ -427,6 +427,14 @@ function references(record: UncheckedJsonObject): Reference[] {
     case "magic-item":
       prerequisites(record.attunementPrerequisites, "attunementPrerequisites");
       add("monster", record.companionId, "companionId");
+      for (const [index, part] of [
+        ...(record.variants ?? []),
+        ...(record.byWearer ?? []),
+      ].entries()) {
+        each("species", part.species, `parts[${index}]`);
+        each("species", part.notSpecies, `parts[${index}]`);
+        grants(part.grants, `parts[${index}].grants`);
+      }
       break;
     case "rule":
       add("rule", record.factionId, "factionId");
@@ -1186,9 +1194,16 @@ void test("grants: the record schema applies the Engine's grants vocabulary at i
   const item = schema.allOf.find(
     (entry: UncheckedJsonObject) => entry.if.properties.kind.const === "magic-item",
   );
-  // The magic-item allowlist documented in data/SCHEMA.md.
+  // The magic-item allowlist documented in data/SCHEMA.md, for the item itself
+  // and for each of its kinds and wearer parts.
+  const limited = { $ref: "#/$defs/itemGrants" };
+  assert.deepEqual(item.then.properties.grants, limited);
+  for (const field of ["variants", "byWearer"])
+    assert.deepEqual(item.then.properties[field].items.properties.grants, {
+      allOf: [{ $ref: "#/$defs/grants" }, limited],
+    });
   assert.deepEqual(
-    new Set(item.then.properties.grants.propertyNames.enum),
+    new Set(schema.$defs.itemGrants.propertyNames.enum),
     new Set([
       "acBonuses",
       "acFormulas",
@@ -1220,6 +1235,28 @@ void test("grants: the record schema applies the Engine's grants vocabulary at i
     }
   }
   assert.deepEqual(unknown, []);
+});
+
+void test("magic items: spells an item casts at a higher level name that level", () => {
+  const levels = new Map(
+    ALL.filter(({ rec }) => rec.kind === "spell").map(({ rec }) => [String(rec.id), rec.level]),
+  );
+  const wrong: string[] = [];
+  for (const { rec, path } of ALL) {
+    if (rec.kind !== "magic-item") continue;
+    for (const part of [rec, ...(rec.variants ?? [])]) {
+      const seen = new Set<string>();
+      for (const spell of part.grants?.spells ?? [])
+        for (const id of spell.ids ?? []) {
+          const level = spell.castAtLevel ?? levels.get(id);
+          if (spell.castAtLevel !== undefined && level <= levels.get(id))
+            wrong.push(`${path}: ${id} at level ${level}`);
+          if (seen.has(`${id}@${level}`)) wrong.push(`${path}: ${id} twice`);
+          seen.add(`${id}@${level}`);
+        }
+    }
+  }
+  assert.deepEqual(wrong, []);
 });
 
 void test("builder: class-specific advancement levels are structured (K)", () => {

@@ -1,6 +1,6 @@
 {
   "name": "@ttrpg-codex/dnd-5-5e-srd",
-  "version": "5.4.0",
+  "version": "5.5.0",
   "private": true,
   "license": "MIT",
   "type": "module",

@@ -12,6 +12,33 @@
   "tags": [
     "wand"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "resources": [
+      {
+        "key": "charges",
+        "name": "Charges",
+        "fixed": 7,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": {
+              "roll": "1d6+1"
+            }
+          }
+        ]
+      }
+    ],
+    "spells": [
+      {
+        "ids": [
+          "polymorph"
+        ],
+        "resource": "charges",
+        "saveDC": 15
+      }
+    ]
+  },
   "text": "This wand has 7 charges. While holding it, you can expend 1 charge to cast [[Polymorph|spell]] (save DC 15) from it.\n\n***Regaining Charges.*** The wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand’s last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.",
   "book": "srd"
 }

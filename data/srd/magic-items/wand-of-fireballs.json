@@ -12,6 +12,55 @@
   "tags": [
     "wand"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "resources": [
+      {
+        "key": "charges",
+        "name": "Charges",
+        "fixed": 7,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": {
+              "roll": "1d6+1"
+            }
+          }
+        ]
+      }
+    ],
+    "spells": [
+      {
+        "ids": [
+          "fireball"
+        ],
+        "resource": "charges",
+        "saveDC": 15
+      },
+      {
+        "ids": [
+          "fireball"
+        ],
+        "resource": {
+          "key": "charges",
+          "cost": 2
+        },
+        "castAtLevel": 4,
+        "saveDC": 15
+      },
+      {
+        "ids": [
+          "fireball"
+        ],
+        "resource": {
+          "key": "charges",
+          "cost": 3
+        },
+        "castAtLevel": 5,
+        "saveDC": 15
+      }
+    ]
+  },
   "text": "This wand has 7 charges. While holding it, you can expend no more than 3 charges to cast [[Fireball|spell]] (save DC 15) from it. For 1 charge, you cast the level 3 version of the spell. You can increase the spell’s level by 1 for each additional charge you expend.\n\n***Regaining Charges.*** The wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand’s last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.",
   "book": "srd"
 }

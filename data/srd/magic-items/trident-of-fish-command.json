@@ -15,6 +15,33 @@
       "trident"
     ]
   },
+  "characterMechanics": "complete",
+  "grants": {
+    "resources": [
+      {
+        "key": "charges",
+        "name": "Charges",
+        "fixed": 3,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": {
+              "roll": "1d3"
+            }
+          }
+        ]
+      }
+    ],
+    "spells": [
+      {
+        "ids": [
+          "dominate-beast"
+        ],
+        "resource": "charges",
+        "saveDC": 15
+      }
+    ]
+  },
   "text": "This magic weapon has 3 charges, and it regains 1d3 expended charges daily at dawn. While you carry it, you can expend 1 charge to cast [[Dominate Beast|spell]] (save DC 15) from it on a Beast that has a Swim Speed.",
   "book": "srd"
 }

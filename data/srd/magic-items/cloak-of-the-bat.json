@@ -11,6 +11,7 @@
     "wondrous-item",
     "outerwear"
   ],
+  "characterMechanics": "complete",
   "grants": {
     "advantages": [
       {
@@ -34,6 +35,27 @@
             "value": 40
           }
         ]
+      }
+    ],
+    "resources": [
+      {
+        "key": "polymorph",
+        "name": "Polymorph",
+        "fixed": 1,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": "full"
+          }
+        ]
+      }
+    ],
+    "spells": [
+      {
+        "ids": [
+          "polymorph"
+        ],
+        "resource": "polymorph"
       }
     ]
   },

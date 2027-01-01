@@ -11,6 +11,30 @@
     "wondrous-item",
     "outerwear"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "resources": [
+      {
+        "key": "dimension-door",
+        "name": "Dimension Door",
+        "fixed": 1,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": "full"
+          }
+        ]
+      }
+    ],
+    "spells": [
+      {
+        "ids": [
+          "dimension-door"
+        ],
+        "resource": "dimension-door"
+      }
+    ]
+  },
   "text": "This cape smells faintly of brimstone. While wearing it, you can use it to cast [[Dimension Door|spell]] as a Magic action. This property can’t be used again until the next dawn.\n\nWhen you teleport with that spell, you leave behind a cloud of smoke. The space you left is Lightly Obscured by that smoke until the end of your next turn.",
   "book": "srd",
   "bodyPlacements": [

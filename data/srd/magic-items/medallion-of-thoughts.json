@@ -11,6 +11,33 @@
     "jewelry",
     "wondrous-item"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "resources": [
+      {
+        "key": "charges",
+        "name": "Charges",
+        "fixed": 5,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": {
+              "roll": "1d4"
+            }
+          }
+        ]
+      }
+    ],
+    "spells": [
+      {
+        "ids": [
+          "detect-thoughts"
+        ],
+        "resource": "charges",
+        "saveDC": 13
+      }
+    ]
+  },
   "text": "The medallion has 5 charges. While wearing it, you can expend 1 charge to cast [[Detect Thoughts|spell]] (save DC 13) from it. The medallion regains 1d4 expended charges daily at dawn.",
   "book": "srd",
   "bodyPlacements": [

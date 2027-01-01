@@ -9,6 +9,35 @@
   "tags": [
     "ring"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "resources": [
+      {
+        "key": "charges",
+        "name": "Charges",
+        "fixed": 3,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": {
+              "roll": "1d3"
+            }
+          }
+        ]
+      }
+    ],
+    "spells": [
+      {
+        "ids": [
+          "animal-friendship",
+          "fear",
+          "speak-with-animals"
+        ],
+        "resource": "charges",
+        "saveDC": 13
+      }
+    ]
+  },
   "text": "This ring has 3 charges, and it regains 1d3 expended charges daily at dawn. While wearing the ring, you can expend 1 charge to cast one of the following spells (save DC 13) from it:\n\n* [[Animal Friendship|spell]]\n* [[Fear|spell]] (affects Beasts only)\n* [[Speak with Animals|spell]]",
   "book": "srd",
   "bodyPlacements": [

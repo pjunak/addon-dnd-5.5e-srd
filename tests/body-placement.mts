@@ -32,7 +32,7 @@ void test("body placement declarations are bounded source facts with separate me
   assert.deepEqual(counts, { srd: 107 });
   assert.deepEqual(record("srd/magic-items/goggles-of-night.json").bodyPlacements, ["face"]);
   assert.equal(
-    record("srd/magic-items/eyes-of-minute-seeing.json").characterMechanics,
+    record("srd/magic-items/boots-of-speed.json").characterMechanics,
     undefined,
     "Placement cannot claim complete item mechanics",
   );

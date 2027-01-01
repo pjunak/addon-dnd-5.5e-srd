@@ -9,6 +9,38 @@
   "tags": [
     "wondrous-item"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "resources": [
+      {
+        "key": "charges",
+        "name": "Charges",
+        "fixed": 3,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": {
+              "roll": "1d3"
+            }
+          }
+        ]
+      }
+    ],
+    "activations": [
+      {
+        "id": "truesight",
+        "name": "Truesight",
+        "condition": "For 10 minutes, peering through the gem",
+        "modifiers": [
+          {
+            "target": "sense",
+            "key": "truesight",
+            "value": 120
+          }
+        ]
+      }
+    ]
+  },
   "text": "This gem has 3 charges. As a Magic action, you can expend 1 charge. For the next 10 minutes, you have Truesight out to 120 feet when you peer through the gem.",
   "book": "srd"
 }

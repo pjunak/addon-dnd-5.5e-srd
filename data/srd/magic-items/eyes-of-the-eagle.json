@@ -9,6 +9,7 @@
   "tags": [
     "wondrous-item"
   ],
+  "characterMechanics": "complete",
   "grants": {
     "advantages": [
       {

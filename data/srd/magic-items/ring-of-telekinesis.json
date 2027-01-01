@@ -9,6 +9,17 @@
   "tags": [
     "ring"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "spells": [
+      {
+        "ids": [
+          "telekinesis"
+        ],
+        "atWill": true
+      }
+    ]
+  },
   "text": "While wearing this ring, you can cast [[Telekinesis|spell]] from it.",
   "book": "srd",
   "bodyPlacements": [

@@ -35,17 +35,107 @@
     ],
     "bonus": 2
   },
+  "spellcastingFocus": {
+    "appliesTo": [
+      "spellAttack"
+    ]
+  },
+  "characterMechanics": "complete",
   "grants": {
     "advantages": [
       {
         "on": "save",
         "when": "against spells"
       }
-    ]
-  },
-  "spellcastingFocus": {
-    "appliesTo": [
-      "spellAttack"
+    ],
+    "resources": [
+      {
+        "key": "charges",
+        "name": "Charges",
+        "fixed": 50,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": {
+              "roll": "4d6+2"
+            }
+          }
+        ]
+      }
+    ],
+    "spells": [
+      {
+        "ids": [
+          "arcane-lock",
+          "detect-magic",
+          "enlarge-reduce",
+          "light",
+          "protection-from-evil-and-good"
+        ],
+        "atWill": true
+      },
+      {
+        "ids": [
+          "conjure-elemental",
+          "plane-shift"
+        ],
+        "resource": {
+          "key": "charges",
+          "cost": 7
+        }
+      },
+      {
+        "ids": [
+          "fireball",
+          "lightning-bolt"
+        ],
+        "resource": {
+          "key": "charges",
+          "cost": 7
+        },
+        "castAtLevel": 7
+      },
+      {
+        "ids": [
+          "dispel-magic"
+        ],
+        "resource": {
+          "key": "charges",
+          "cost": 3
+        }
+      },
+      {
+        "ids": [
+          "flaming-sphere",
+          "invisibility",
+          "knock",
+          "web"
+        ],
+        "resource": {
+          "key": "charges",
+          "cost": 2
+        }
+      },
+      {
+        "ids": [
+          "ice-storm",
+          "wall-of-fire"
+        ],
+        "resource": {
+          "key": "charges",
+          "cost": 4
+        }
+      },
+      {
+        "ids": [
+          "passwall",
+          "telekinesis"
+        ],
+        "resource": {
+          "key": "charges",
+          "cost": 5
+        }
+      }
     ]
   },
   "text": "This staff has 50 charges and can be wielded as a magic Quarterstaff that grants a +2 bonus to attack rolls and damage rolls made with it. While you hold it, you gain a +2 bonus to spell attack rolls.\n\n**Spell Absorption.** While holding the staff, you have Advantage on saving throws against spells. In addition, you can take a Reaction when another creature casts a spell that targets only you. If you do, the staff absorbs the magic of the spell, canceling its effect and gaining a number of charges equal to the absorbed spell's level. However, if doing so brings the staff's total number of charges above 50, the staff explodes as if you activated its Retributive Strike (see below).\n\n**Spells.** While holding the staff, you can cast one of the spells on the following table from it, using your spell save DC. The table indicates how many charges you must expend to cast the spell.\n\n| Spell | Charge Cost |\n| --- | --- |\n| *Arcane Lock* | 0 |\n| *Conjure Elemental* | 7 |\n| *Detect Magic* | 0 |\n| *Dispel Magic* | 3 |\n| *Enlarge/Reduce* | 0 |\n| *Fireball* (level 7 version) | 7 |\n| *Flaming Sphere* | 2 |\n| *Ice Storm* | 4 |\n| *Invisibility* | 2 |\n| *Knock* | 2 |\n| *Light* | 0 |\n| *Lightning Bolt* (level 7 version) | 7 |\n| *Passwall* | 5 |\n| *Plane Shift* | 7 |\n| *Protection from Evil and Good* | 0 |\n| *Telekinesis* | 5 |\n| *Wall of Fire* | 4 |\n| *Web* | 2 |\n\n**Regaining Charges.** The staff regains 4d6 + 2 expended charges daily at dawn. If you expend the last charge, roll 1d20. On a 20, the staff regains 1d12 + 1 charges.\n\n**Retributive Strike.** You can take a Magic action to break the staff over your knee or against a solid surface. The staff is destroyed and releases its magic in an explosion that fills a 30-foot Emanation originating from itself. You have a 50 percent chance to instantly travel to a random plane of existence, avoiding the explosion. If you fail to avoid the effect, you take Force damage equal to 16 times the number of charges in the staff. Each other creature in the area makes a DC 17 Dexterity saving throw. On a failed save, a creature takes Force damage equal to 6 times the number of charges in the staff. On a successful save, a creature takes half as much damage.",

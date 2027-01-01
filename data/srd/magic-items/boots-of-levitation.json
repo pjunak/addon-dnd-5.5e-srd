@@ -10,6 +10,17 @@
     "boots",
     "wondrous-item"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "spells": [
+      {
+        "ids": [
+          "levitate"
+        ],
+        "atWill": true
+      }
+    ]
+  },
   "text": "While you wear these boots, you can cast [[Levitate|spell]] on yourself.",
   "book": "srd",
   "bodyPlacements": [

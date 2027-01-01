@@ -10,6 +10,7 @@
     "boots",
     "wondrous-item"
   ],
+  "characterMechanics": "complete",
   "grants": {
     "activations": [
       {
@@ -20,6 +21,21 @@
           {
             "target": "flySpeed",
             "value": 30
+          }
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "key": "charges",
+        "name": "Charges",
+        "fixed": 4,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": {
+              "roll": "1d4"
+            }
           }
         ]
       }

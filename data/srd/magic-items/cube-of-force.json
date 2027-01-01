@@ -9,6 +9,65 @@
   "tags": [
     "wondrous-item"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "resources": [
+      {
+        "key": "charges",
+        "name": "Charges",
+        "fixed": 10,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": {
+              "roll": "1d6"
+            }
+          }
+        ]
+      }
+    ],
+    "spells": [
+      {
+        "ids": [
+          "mage-armor",
+          "shield"
+        ],
+        "resource": "charges",
+        "saveDC": 17
+      },
+      {
+        "ids": [
+          "tiny-hut"
+        ],
+        "resource": {
+          "key": "charges",
+          "cost": 3
+        },
+        "saveDC": 17
+      },
+      {
+        "ids": [
+          "private-sanctum",
+          "resilient-sphere"
+        ],
+        "resource": {
+          "key": "charges",
+          "cost": 4
+        },
+        "saveDC": 17
+      },
+      {
+        "ids": [
+          "wall-of-force"
+        ],
+        "resource": {
+          "key": "charges",
+          "cost": 5
+        },
+        "saveDC": 17
+      }
+    ]
+  },
   "text": "This cube is about an inch across. Each face has a distinct marking on it. You can press one of those faces, expend the number of charges required for it, and thereby cast the spell associated with it (save DC 17), as shown in the Cube of Force Faces table.\n\nThe cube starts with 10 charges, and it regains 1d6 expended charges daily at dawn.\n\n**Cube of Force Faces**\n\n| Spell | Charge Cost |\n| --- | --- |\n| Mage Armor | 1 |\n| Shield | 1 |\n| Tiny Hut | 3 |\n| Private Sanctum | 4 |\n| Resilient Sphere | 4 |\n| Wall of Force | 5 |",
   "book": "srd"
 }

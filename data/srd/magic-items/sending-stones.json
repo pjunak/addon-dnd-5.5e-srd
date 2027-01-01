@@ -9,6 +9,30 @@
   "tags": [
     "wondrous-item"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "resources": [
+      {
+        "key": "sending",
+        "name": "Sending",
+        "fixed": 1,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": "full"
+          }
+        ]
+      }
+    ],
+    "spells": [
+      {
+        "ids": [
+          "sending"
+        ],
+        "resource": "sending"
+      }
+    ]
+  },
   "text": "*Sending Stones* come in pairs, with each stone carved to match the other so the pairing is easily recognized. While you touch one stone, you can cast [[Sending|spell]] from it. The target is the bearer of the other stone. If no creature bears the other stone, you know that fact as soon as you use the stone, and you don’t cast the spell.\n\nOnce *Sending* is cast using either stone, the stones can’t be used again until the next dawn. If one of the stones in a pair is destroyed, the other one becomes nonmagical.",
   "book": "srd"
 }

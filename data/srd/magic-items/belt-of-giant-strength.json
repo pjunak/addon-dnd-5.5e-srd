@@ -11,6 +11,81 @@
     "wondrous-item",
     "waist"
   ],
+  "characterMechanics": "complete",
+  "variants": [
+    {
+      "id": "hill",
+      "name": "Hill Giant",
+      "characterEffects": [
+        {
+          "target": "abilityScore",
+          "key": "STR",
+          "mode": "minimum",
+          "value": 21
+        }
+      ]
+    },
+    {
+      "id": "frost",
+      "name": "Frost Giant",
+      "characterEffects": [
+        {
+          "target": "abilityScore",
+          "key": "STR",
+          "mode": "minimum",
+          "value": 23
+        }
+      ]
+    },
+    {
+      "id": "stone",
+      "name": "Stone Giant",
+      "characterEffects": [
+        {
+          "target": "abilityScore",
+          "key": "STR",
+          "mode": "minimum",
+          "value": 23
+        }
+      ]
+    },
+    {
+      "id": "fire",
+      "name": "Fire Giant",
+      "characterEffects": [
+        {
+          "target": "abilityScore",
+          "key": "STR",
+          "mode": "minimum",
+          "value": 25
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud Giant",
+      "characterEffects": [
+        {
+          "target": "abilityScore",
+          "key": "STR",
+          "mode": "minimum",
+          "value": 27
+        }
+      ]
+    },
+    {
+      "id": "storm",
+      "name": "Storm Giant",
+      "characterEffects": [
+        {
+          "target": "abilityScore",
+          "key": "STR",
+          "mode": "minimum",
+          "value": 29
+        }
+      ]
+    }
+  ],
   "text": "While wearing this belt, your Strength changes to a score granted by the belt. The type of giant determines the score (see the table below). The item has no effect on you if your Strength without the belt is equal to or greater than the belt's score.\n\n| Belt | Str. | Rarity |\n| --- | --- | --- |\n| Belt of Giant Strength (hill) | 21 | Rare |\n| Belt of Giant Strength (frost or stone) | 23 | Very Rare |\n| Belt of Giant Strength (fire) | 25 | Very Rare |\n| Belt of Giant Strength (cloud) | 27 | Legendary |\n| Belt of Giant Strength (storm) | 29 | Legendary |",
   "book": "srd",
   "bodyPlacements": [

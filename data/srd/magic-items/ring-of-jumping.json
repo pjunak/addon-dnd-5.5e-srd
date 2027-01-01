@@ -9,6 +9,17 @@
   "tags": [
     "ring"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "spells": [
+      {
+        "ids": [
+          "jump"
+        ],
+        "atWill": true
+      }
+    ]
+  },
   "text": "While wearing this ring, you can cast [[Jump|spell]] from it, but can target only yourself when you do so.",
   "book": "srd",
   "bodyPlacements": [

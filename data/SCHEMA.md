@@ -15,14 +15,14 @@ The complete `constants.character` profile declares `maximumLevel`,
 recorded dice and duplicate attunement. The D&D 2024 profile is
 `rulesetVersion` 4, the first version the Engine accepts.
 
-Magic items may declare `characterEffects: [{target, key?, mode, value}]`. The
+Magic items may declare `characterEffects: [{target, key?, mode, value, limit?}]`. The
 engine's [typed effects contract](../../addon-dnd-engine/contract/README.md)
 owns the vocabulary. `characterMechanics` says how much of the item the record
 expresses: `"complete"` for everything that changes the sheet's numbers, and
 `"narrative"` for an item that changes none and declares no effects. Without
 it, the declared part applies and the sheet tells the player that the rest is
 in the item's text. Declare what the item always does while it is in effect;
-leave anything conditional, chosen per copy or rolled to the text.
+leave anything conditional or rolled to the text.
 
 A magic item may also declare `grants` for what fixed numbers cannot
 express. The grants reuse the feature vocabulary, limited to an allowlist the
@@ -31,10 +31,13 @@ owns; any other field or key makes the item's source need correction:
 
 - `advantages`: `on`, `mode`, `abilities`, `skills`, `when`.
 - `castingAbility`: `{fixed}` or `{id, choose}`.
-- `resources`: `key`, `name`, `fixed` (1–100), `recharge` (`short` or `long`).
+- `resources`: `key`, `name`, `fixed` (1–100), `recharge` (`short`, `long` or
+  a list of `{on, amount}`, where `on` may be `dawn` and `amount` a roll such as
+  `{"roll": "1d6+1"}`; an empty list never recharges).
 - `spells`: `ids`, or `id` + `choose` + a numeric `spellLevel`/`maxSpellLevel`
   + `from`. A leveled spell needs `resource` (one of the item's own keys, or
-  `{key, cost}`) or `atWill`; cantrips need neither. No `free`,
+  `{key, cost}`) or `atWill`; cantrips need neither. `ids` may add the item's
+  own `castAtLevel` and `saveDC`. No `free`,
   `alwaysPrepared`, `classId`, `maxSpellLevel: "class"` or `levelReplacements`.
 - `activations`: `id`, `name`, `condition`, `modifiers` targeting `advantage`,
   `sense`, `senseBonus`, `flySpeed` (and the other speeds), `resistance`,
@@ -58,6 +61,30 @@ belong to its inventory instance, and its spells never use spell slots:
   "castingAbility": { "id": "casting", "choose": ["INT", "WIS", "CHA"] },
   "conditions": [{ "id": "fate-touched", "name": "Fate-Touched", "summary": "…" }]
 }
+```
+
+Charges are one resource with a spell entry per level the item casts it at:
+
+```jsonc
+"grants": {
+  "resources": [{ "key": "charges", "name": "Charges", "fixed": 7,
+    "recharge": [{ "on": "dawn", "amount": { "roll": "1d6+1" } }] }],
+  "spells": [
+    { "ids": ["fireball"], "resource": "charges", "saveDC": 15 },
+    { "ids": ["fireball"], "resource": { "key": "charges", "cost": 2 }, "castAtLevel": 4, "saveDC": 15 }
+  ]
+}
+```
+
+An item that comes in several kinds lists them in `variants`, and the owner
+picks the one their copy is; `byWearer` holds what only some species gain. Both
+take `characterEffects` and `grants`, which join the item's own
+([contract](../../addon-dnd-engine/contract/README.md#kinds-of-one-item-and-its-wearer)):
+
+```jsonc
+"variants": [{ "id": "hill", "name": "Hill Giant", "characterEffects": [
+  { "target": "abilityScore", "key": "STR", "mode": "minimum", "value": 21 }] }, …],
+"byWearer": [{ "notSpecies": ["dwarf"], "grants": { "senses": { "darkvision": 60 } } }]
 ```
 
 A magic item may declare `baseItem`, the weapon or armor it is; the Engine's

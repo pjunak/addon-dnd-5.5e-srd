@@ -9,6 +9,7 @@
   "tags": [
     "rod"
   ],
+  "characterMechanics": "complete",
   "grants": {
     "advantages": [
       {
@@ -22,6 +23,30 @@
         "skills": [
           "perception"
         ]
+      }
+    ],
+    "resources": [
+      {
+        "key": "aura",
+        "name": "Protective Aura",
+        "fixed": 1,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": "full"
+          }
+        ]
+      }
+    ],
+    "spells": [
+      {
+        "ids": [
+          "detect-evil-and-good",
+          "detect-magic",
+          "detect-poison-and-disease",
+          "see-invisibility"
+        ],
+        "atWill": true
       }
     ]
   },

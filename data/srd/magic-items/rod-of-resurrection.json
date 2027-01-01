@@ -9,6 +9,39 @@
   "tags": [
     "rod"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "resources": [
+      {
+        "key": "charges",
+        "name": "Charges",
+        "fixed": 5,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": 1
+          }
+        ]
+      }
+    ],
+    "spells": [
+      {
+        "ids": [
+          "heal"
+        ],
+        "resource": "charges"
+      },
+      {
+        "ids": [
+          "resurrection"
+        ],
+        "resource": {
+          "key": "charges",
+          "cost": 5
+        }
+      }
+    ]
+  },
   "text": "The rod has 5 charges. While you hold it, you can cast one of the following spells from it: [[Heal|spell]] (expends 1 charge) or [[Resurrection|spell]] (expends 5 charges).\n\nThe rod regains 1 expended charge daily at dawn. If you expend the last charge, roll 1d20. On a 1, the rod disappears in a harmless burst of radiance.",
   "book": "srd"
 }

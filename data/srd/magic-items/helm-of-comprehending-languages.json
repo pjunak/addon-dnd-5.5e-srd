@@ -11,6 +11,17 @@
     "wondrous-item",
     "head"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "spells": [
+      {
+        "ids": [
+          "comprehend-languages"
+        ],
+        "atWill": true
+      }
+    ]
+  },
   "text": "While wearing this helm, you can cast [[Comprehend Languages|spell]] from it.",
   "book": "srd",
   "bodyPlacements": [

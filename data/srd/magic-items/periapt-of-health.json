@@ -11,11 +11,25 @@
     "jewelry",
     "wondrous-item"
   ],
+  "characterMechanics": "complete",
   "grants": {
     "advantages": [
       {
         "on": "save",
         "when": "to avoid or end the Poisoned condition"
+      }
+    ],
+    "resources": [
+      {
+        "key": "heal",
+        "name": "Heal 2d4 + 2",
+        "fixed": 1,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": "full"
+          }
+        ]
       }
     ]
   },

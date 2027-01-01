@@ -10,6 +10,7 @@
     "boots",
     "wondrous-item"
   ],
+  "characterMechanics": "complete",
   "grants": {
     "resistances": [
       "cold"

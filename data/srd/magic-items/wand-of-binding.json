@@ -9,6 +9,46 @@
   "tags": [
     "wand"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "resources": [
+      {
+        "key": "charges",
+        "name": "Charges",
+        "fixed": 7,
+        "recharge": [
+          {
+            "on": "dawn",
+            "amount": {
+              "roll": "1d6+1"
+            }
+          }
+        ]
+      }
+    ],
+    "spells": [
+      {
+        "ids": [
+          "hold-person"
+        ],
+        "resource": {
+          "key": "charges",
+          "cost": 2
+        },
+        "saveDC": 17
+      },
+      {
+        "ids": [
+          "hold-monster"
+        ],
+        "resource": {
+          "key": "charges",
+          "cost": 5
+        },
+        "saveDC": 17
+      }
+    ]
+  },
   "text": "This wand has 7 charges.\n\n***Spells.*** While holding the wand, you can cast one of the spells (save DC 17) on the following table from it. The table indicates how many charges you must expend to cast the spell.\n\n| Spell | Charge Cost |\n| --- | --- |\n| [[Hold Monster\\|spell]] | 5 |\n| [[Hold Person\\|spell]] | 2 |\n\n***Regaining Charges.*** The wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand’s last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.",
   "book": "srd"
 }
