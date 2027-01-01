@@ -4,6 +4,7 @@ import { renderMarkdown, type RecordLink } from "./markdown.js";
 import {
   compareRecords,
   creatureGroup,
+  grantsFeature,
   normalizeSearch,
   scalarText,
   sourcesOf,
@@ -29,14 +30,7 @@ export function featureSections(
   const lines = withoutRepeatedTitle(record.text ?? "", record.name).split("\n"),
     body: string[] = [];
   const features = records
-    .filter(
-      (f) =>
-        f.kind === "feature" &&
-        !f.category &&
-        (record.kind === "class"
-          ? f.classId === record.id && !f.subclassId
-          : f.subclassId === record.id),
-    )
+    .filter((f) => grantsFeature(record, f))
     .map((f) => ({ level: Number(f.level) || 0, name: f.name, id: f.id, text: f.text ?? "" }));
   for (let i = 0; i < lines.length;) {
     const match = /^###\s+Level\s+(\d+):\s*(.+?)\s*$/iu.exec(lines[i]!);

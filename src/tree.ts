@@ -4,6 +4,7 @@ import { createCompendiumIcon, kindIconName, type CompendiumIconName } from "./i
 import {
   compareRecords,
   compareStrength,
+  grantsFeature,
   recordLookup,
   scalarText,
   sourcesOf,
@@ -70,13 +71,7 @@ export function libraryTree(
   };
   const ownedFeatures = (record: RuleRecord): readonly RuleRecord[] =>
     records
-      .filter(
-        (r) =>
-          r.kind === "feature" &&
-          (record.kind === "class"
-            ? !r.category && r.classId === record.id && !r.subclassId
-            : r.subclassId === record.id),
-      )
+      .filter((r) => grantsFeature(record, r))
       .slice()
       .sort((a, b) => Number(a.level) - Number(b.level) || compareRecords(a, b));
   const branch = (kind: string, pool: readonly RuleRecord[], prefix: string): LibraryNode => {
@@ -178,6 +173,23 @@ export function libraryTree(
             .filter((node) => node.count),
         };
       });
+  const owners = new Map(
+    records
+      .filter((r) => r.kind === "class" || r.kind === "subclass")
+      .map((r) => [`${r.kind}:${r.id}`, r]),
+  );
+  const listedByOwner = (feature: RuleRecord): boolean => {
+    const owner = owners.get(
+      feature.subclassId
+        ? `subclass:${scalarText(feature.subclassId)}`
+        : `class:${scalarText(feature.classId)}`,
+    );
+    return (
+      owner !== undefined &&
+      grantsFeature(owner, feature) &&
+      owners.has(`class:${scalarText(feature.classId)}`)
+    );
+  };
   const classIds = new Set(records.filter((r) => r.kind === "class").map((r) => r.id));
   return domains.map((domain) => {
     const children = domain.kinds
@@ -186,7 +198,7 @@ export function libraryTree(
           kind === "subclass"
             ? records.filter((r) => !classIds.has(String(r.classId)))
             : kind === "feature"
-              ? records.filter((r) => r.category || !classIds.has(String(r.classId)))
+              ? records.filter((r) => !listedByOwner(r))
               : records;
         const node = branch(kind, pool, `domain:${domain.id}`);
         return kind === "feature" || kind === "subclass"

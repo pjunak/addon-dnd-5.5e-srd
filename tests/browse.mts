@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { readFile } from "node:fs/promises";
 import type { RuleRecord } from "../src/records.ts";
+import type { LibraryNode } from "../src/tree.ts";
 import {
   compiledBrowse,
   compiledDetails,
@@ -82,6 +83,36 @@ void test("a creature's stat blocks sit together in the tree, weakest first", ()
       ["Lone Sprite", undefined],
     ],
   );
+});
+void test("each feature is listed once: under the class or subclass that grants it, or with the others", () => {
+  const feature = (id: string, fields: Partial<RuleRecord>): RuleRecord => ({
+    kind: "feature",
+    id,
+    name: id,
+    ...fields,
+  });
+  const pool: RuleRecord[] = [
+    { kind: "class", id: "warden", name: "Warden" },
+    { kind: "subclass", id: "stone", name: "Stone", classId: "warden" },
+    feature("guard", { classId: "warden", level: 1 }),
+    feature("stoneskin", { classId: "warden", subclassId: "stone", level: 3 }),
+    // Options to choose, and features whose class or subclass is not here.
+    feature("quake", { classId: "warden", subclassId: "stone", level: 3, category: "tremor" }),
+    feature("lost", { classId: "warden", subclassId: "missing", level: 3 }),
+    feature("foreign", { classId: "missing", subclassId: "stone", level: 3 }),
+    feature("unplaced", { classId: "warden" }),
+  ];
+  const listed = (node: LibraryNode): readonly string[] => [
+    ...(node.kind === "feature" && node.recordId ? [node.recordId] : []),
+    ...(node.children ?? []).flatMap(listed),
+  ];
+  const trees = libraryTree(pool, translator(catalogI18n("en")), "domains");
+  const under = (kind: string) =>
+    trees.flatMap((domain) =>
+      (domain.children ?? []).filter((node) => node.id.endsWith(`:${kind}`)).flatMap(listed),
+    );
+  assert.deepEqual(under("class").toSorted(), ["guard", "stoneskin"]);
+  assert.deepEqual(under("feature").toSorted(), ["foreign", "lost", "quake", "unplaced"]);
 });
 void test("deep search intersects all terms and sorts exact names before prose hits", () => {
   assert.deepEqual(

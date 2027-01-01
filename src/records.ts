@@ -34,6 +34,20 @@ export function recordLookup(records: readonly RuleRecord[]): RecordLookup {
 }
 
 /** Folds case, accents and typographic apostrophes, so "Thieves' Tools" finds "Thieves\u2019 Tools". */
+/**
+ * The features a class or subclass grants by level, the same ones the Rules
+ * Engine gives a character. An entry with a category is an option to choose.
+ */
+export function grantsFeature(owner: RuleRecord, feature: RuleRecord): boolean {
+  return (
+    feature.kind === "feature" &&
+    !feature.category &&
+    feature.level != null &&
+    (owner.kind === "class"
+      ? feature.classId === owner.id && !feature.subclassId
+      : feature.classId === owner.classId && feature.subclassId === owner.id)
+  );
+}
 export function normalizeSearch(value: string): string {
   return value
     .normalize("NFKD")
