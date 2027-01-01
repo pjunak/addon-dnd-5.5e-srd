@@ -1,3 +1,4 @@
+export type RecordLink = (kind: string, id: string) => string;
 export function el<K extends keyof HTMLElementTagNameMap>(
   tag: K,
   className = "",
@@ -17,6 +18,23 @@ export function button(text: string, action: () => void, className = ""): HTMLBu
 export function link(text: string, href: string, className = ""): HTMLAnchorElement {
   const node = el("a", className, text);
   node.href = href;
+  return node;
+}
+/**
+ * Rules text through the host's Markdown renderer. `resolve` finds the record a
+ * `[[Name|hint]]` means, old and English names included.
+ */
+export function prose(
+  source: string,
+  resolve: (label: string, hint: string) => { kind: string; id: string } | undefined,
+): HTMLElement {
+  const node = document.createElement("codex-addon-markdown") as HTMLElement & {
+    source: string;
+    resolve: typeof resolve;
+  };
+  node.className = "comp-prose";
+  node.source = source;
+  node.resolve = resolve;
   return node;
 }
 /**

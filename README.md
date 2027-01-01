@@ -31,7 +31,7 @@ semantics remain in this package.
 | Search, facets, sorting and typed links | `src/records.ts` and `src/browse.ts` |
 | Campaign wiki links, host search and preview cards | `src/references.ts`, `src/preview.ts` |
 | Library tree, result lists and reading view | `src/tree.ts`, `src/list.ts`, `src/details.ts` |
-| DOM Markdown and UI message catalogs | `src/markdown.ts`, `src/i18n.ts`, `locales/` |
+| UI message catalogs | `src/i18n.ts`, `locales/` |
 | Other sources and what they add to open entries | `src/sources.ts`, `src/supplements.ts` |
 | Record translation overlays | `src/overlays.ts`, `data/i18n/` |
 | Route UI and lifecycle | `src/element.ts` and `src/index.ts` |
@@ -69,16 +69,16 @@ library link focuses the new reading heading. Organizing or expanding the tree
 retains the reading DOM and position; a new record reveals its path. Resizing
 to desktop restores the full sidebar without leaving focus in hidden content.
 
-Markdown tables keep words intact at enlarged text sizes; wide tables scroll
-inside their keyboard-focusable container without widening the page.
 Record details render Markdown, tables, source links, related records, monster
 stat blocks, and class/subclass features in level order. The interface texts,
 including the manifest's names and labels, live in `message-catalog.v1` files
 (`locales/en.json`, `locales/cs.json`) that the host serves and translates
 through `ui.i18n`. Record names and text follow the same interface language
 when a `data/i18n/` overlay translates them, field by field over the unchanged
-English records ([`data/SCHEMA.md`](data/SCHEMA.md) → `i18n`). The Markdown
-parser is bundled in `web/`; there are no browser CDN dependencies.
+English records ([`data/SCHEMA.md`](data/SCHEMA.md) → `i18n`). Prose is
+drawn by the host (`ui.markdown`) and links to records of every source. A right
+click or long press on an entry opens its menu (`src/record-menu.ts`): a new tab,
+its link, or its `[[Name|kind:id]]` link for notes.
 
 The host-owned route query carries navigation state. For example,
 `/addons/dnd-5-5e-srd/compendium?kind=spell&id=shield` distinguishes the

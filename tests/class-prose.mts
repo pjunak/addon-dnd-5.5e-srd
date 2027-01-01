@@ -4,7 +4,7 @@ import { test } from "node:test";
 import { Marked, type Tokens } from "marked";
 import { parseJsonFixture } from "./fixture-types.ts";
 
-const markdown = new Marked({ gfm: true, breaks: true });
+const markdown = new Marked({ gfm: true, breaks: false });
 const labels = [
   "Primary Ability",
   "Hit Point Die",

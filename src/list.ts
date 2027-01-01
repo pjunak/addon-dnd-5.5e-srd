@@ -11,11 +11,10 @@ import {
   valuesFor,
   type Selection,
 } from "./browse.js";
-import { button, el, link, ruleLink } from "./dom.js";
+import { button, el, link, ruleLink, type RecordLink } from "./dom.js";
 import { recordSummary } from "./details.js";
 import { createCompendiumIcon, kindIconName } from "./icons.js";
 import type { Translate } from "./i18n.js";
-import type { RecordLink } from "./markdown.js";
 import {
   matchesSearch,
   searchTerms,

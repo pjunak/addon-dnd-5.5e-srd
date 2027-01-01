@@ -96,52 +96,16 @@
   font-family: var(--font-title);
   color: var(--text-muted);
 }
-.dnd-compendium .md-view {
-  font: var(--text-base)/1.6 var(--font-body);
+.dnd-compendium .comp-prose {
   overflow-wrap: anywhere;
 }
-.dnd-compendium .md-view h2 {
-  font-size: var(--text-xl);
-  margin: 1.1em 0 0.5em;
-  line-height: 1.25;
-}
-.dnd-compendium .md-view h3 {
-  font-size: var(--text-lg);
-  margin: 1.1em 0 0.5em;
-  line-height: 1.25;
-}
-.dnd-compendium .md-view p {
-  margin: var(--space-2) 0 0.75em;
-}
-.dnd-compendium .md-view p:first-child {
-  margin-top: 0;
-}
-.dnd-compendium .md-view p:last-child {
-  margin-bottom: 0;
-}
 /* Description and history: page-only prose shown before the rules. */
-.dnd-compendium .md-view.comp-lore {
+.dnd-compendium .comp-lore {
   color: var(--text-light);
   font-style: italic;
   margin-bottom: var(--space-6);
   padding-bottom: var(--space-4);
   border-bottom: 1px solid var(--border-subtle);
-}
-.dnd-compendium .md-view blockquote {
-  border-left: 3px solid var(--accent-gold);
-  margin: var(--space-4) 0;
-  padding: var(--space-2) var(--space-4);
-  background: var(--bg-raised);
-}
-.dnd-compendium .md-view pre {
-  overflow: auto;
-  padding: var(--space-3);
-  background: var(--bg-raised);
-}
-.dnd-compendium .comp-table-scroll {
-  max-width: 100%;
-  overflow: auto;
-  margin: var(--space-4) 0;
 }
 .dnd-compendium table {
   width: 100%;

@@ -43,6 +43,13 @@ const hint = (record: RuleRecord): { hint?: string } =>
   wikiKinds.includes(record.kind) && /^[^[\]|\p{Cc}]+$/u.test(record.id)
     ? { hint: `${record.kind}:${record.id}` }
     : {};
+/** The link a note uses for this record, when its name can stand in one. */
+export function referenceLink(record: RuleRecord): string | undefined {
+  const target = hint(record).hint;
+  return target !== undefined && /^[^[\]|\n]{1,200}$/u.test(record.name)
+    ? `[[${record.name}|${target}]]`
+    : undefined;
+}
 const target = (kind: string, id: string): Target => ({
   route: "compendium.route",
   query: [...(kind ? [["kind", kind] as const] : []), ...(id ? [["id", id] as const] : [])],

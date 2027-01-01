@@ -7,7 +7,7 @@ import {
   compiledBrowse,
   compiledDetails,
   compiledI18n,
-  compiledMarkdown,
+  compiledReferences,
   compiledTree,
 } from "./compiled-modules.ts";
 import { catalogI18n, catalogMessages, readCatalog } from "./catalog-i18n.ts";
@@ -24,7 +24,7 @@ const {
 } = compiledBrowse;
 const { featureSections, metadataValue } = compiledDetails;
 const { translator } = compiledI18n;
-const { resolveWiki, safeLink } = compiledMarkdown;
+const { referenceLink, resolveWiki } = compiledReferences;
 const { libraryTree } = compiledTree;
 const records: RuleRecord[] = [
   {
@@ -227,15 +227,9 @@ void test("class reading composes owned and generic features in level order", ()
   assert.match(result.body, /## Progression/);
   assert.doesNotMatch(result.body, /Choose a feat/);
 });
-void test("Markdown links stay on safe targets and never guess ambiguous wiki names", () => {
-  assert.equal(
-    safeLink("/addons/dnd-5-5e-srd/compendium?kind=spell&id=shield"),
-    "/addons/dnd-5-5e-srd/compendium?kind=spell&id=shield",
-  );
-  assert.equal(safeLink("https://example.test/rules"), "https://example.test/rules");
-  assert.equal(safeLink("javascript:alert(1)"), undefined);
-  assert.equal(safeLink("#/compendium/spell:shield"), undefined);
-  assert.equal(safeLink("//elsewhere.test/addons/x"), undefined);
+void test("rules links never guess ambiguous names, and a copied link names its record", () => {
+  assert.equal(referenceLink(records[0]!), "[[Shield|spell:shield]]");
+  assert.equal(referenceLink({ ...records[0]!, name: "Cone [Area of Effect]" }), undefined);
   assert.equal(resolveWiki(records, "Shield"), undefined);
   assert.equal(resolveWiki(records, "Shield", "spell"), records[0]);
 });

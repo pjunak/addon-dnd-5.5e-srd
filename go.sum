@@ -18,8 +18,8 @@ github.com/mattn/go-runewidth v0.0.21 h1:jJKAZiQH+2mIinzCJIaIG9Be1+0NR+5sz/lYEEj
 github.com/mattn/go-runewidth v0.0.21/go.mod h1:XBkDxAl56ILZc9knddidhrOlY5R/pDhgLpndooCuJAs=
 github.com/mattn/go-shellwords v1.0.12 h1:M2zGm7EW6UQJvDeQxo4T51eKPurbeFbe8WtebGE2xrk=
 github.com/mattn/go-shellwords v1.0.12/go.mod h1:EZzvwXDESEeg03EKmM+RmDnNOPKG4lLtQsUlTZDWQ8Y=
-github.com/pjunak/ttrpg-codex v0.0.0-20270101013710-525e0d4fdbe1 h1:Uc+28hm8PVwHdCnYcvsxVelVRTlZlMg7hCUg0xYqtPw=
-github.com/pjunak/ttrpg-codex v0.0.0-20270101013710-525e0d4fdbe1/go.mod h1:fkTT69KjMCPkB1481YcAoOtVHVMMo3XspJxzgTpiHqo=
+github.com/pjunak/ttrpg-codex v0.0.0-20270101020055-11c62dd9a161 h1:IwZFi4Xr83ygkWCMjPZe00hqpC3WrZLVpEKlQNrUhFQ=
+github.com/pjunak/ttrpg-codex v0.0.0-20270101020055-11c62dd9a161/go.mod h1:fkTT69KjMCPkB1481YcAoOtVHVMMo3XspJxzgTpiHqo=
 github.com/rhysd/actionlint v1.7.12 h1:vQ4GeJN86C0QH+gTUQcs8McmK62OLT3kmakPMtEWYnY=
 github.com/rhysd/actionlint v1.7.12/go.mod h1:krOUhujIsJusovkaYzQ/VNH8PFexjNKqU0q5XI/4w+g=
 github.com/robfig/cron/v3 v3.0.1 h1:WdRxkvbJztn8LMz/QEvLN5sBU+xKpSqwwUO1Pjr4qDs=

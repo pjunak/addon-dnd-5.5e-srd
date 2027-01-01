@@ -9,6 +9,8 @@ export async function activate(context: AddonContext): Promise<Disposable> {
   context.capabilities.require("ui.contributions");
   context.capabilities.require("ui.controls.v1");
   context.capabilities.require("ui.i18n");
+  context.capabilities.require("ui.markdown");
+  context.capabilities.require("ui.menu.v1");
   context.signal.throwIfAborted();
 
   const repository = new ContentRepository({

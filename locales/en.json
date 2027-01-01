@@ -18,6 +18,9 @@
       "misc.loading": "Loading…",
       "misc.loadError": "The compendium content failed to load. Check that the Codex server is running, then try again.",
       "misc.retry": "Retry",
+      "menu.newTab": "Open in a new tab",
+      "menu.copyLink": "Copy link",
+      "menu.copyReference": "Copy a link for notes",
       "nav.breadcrumb": "Breadcrumb",
       "misc.unavailable": "Compendium is unavailable."
     },

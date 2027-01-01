@@ -6,6 +6,7 @@ import { renderDetail } from "./details.js";
 import { translator, type I18n, type Translate } from "./i18n.js";
 import { libraryTree, renderTree, type LibraryNode } from "./tree.js";
 import { renderBrowse, type BrowseView } from "./list.js";
+import { recordMenu } from "./record-menu.js";
 import type { AddonContext, ContributionContext } from "./sdk.js";
 
 interface Runtime {
@@ -37,6 +38,7 @@ export function defineCompendiumElement(generation: string): string {
     #controls: ReturnType<AddonContext["ui"]["enhance"]> | undefined;
     #ui: AddonContext["ui"] | undefined;
     #signal!: AbortSignal;
+    #connection: AbortController | undefined;
     #context: ContributionContext | undefined;
     #selection = emptySelection();
     #locale = "en";
@@ -151,6 +153,19 @@ export function defineCompendiumElement(generation: string): string {
       this.classList.add("dnd-compendium");
       this.#ui = runtime.ui;
       this.#controls = runtime.ui.enhance(this);
+      this.#connection = new AbortController();
+      runtime.ui.provideMenu(
+        this,
+        (target) => {
+          const localized = this.#repository.localized(this.#language);
+          return recordMenu(target, {
+            lookup: (kind, id) => localized.get(kind, id),
+            t: this.#t,
+            base: this.#base.replace(/bestiary$/u, "compendium"),
+          });
+        },
+        { signal: this.#connection.signal },
+      );
       this.#unsubscribe = this.#repository.subscribe(() => this.#render());
       this.#signal.addEventListener("abort", this.#abort);
       this.#mobile.addEventListener("change", this.#resize);
@@ -159,6 +174,7 @@ export function defineCompendiumElement(generation: string): string {
         void this.#repository.load();
     }
     disconnectedCallback(): void {
+      this.#connection?.abort();
       this.#controls?.dispose();
       this.#controls = undefined;
       this.#unsubscribe?.();

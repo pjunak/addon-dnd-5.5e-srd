@@ -89,7 +89,11 @@ void test("compiled entry binds both routes and cleans up without loading conten
       capabilities: {
         has: (capability: string) => capability === "ui.contributions",
         require: (capability: string) =>
-          assert.ok(["ui.contributions", "ui.controls.v1", "ui.i18n"].includes(capability)),
+          assert.ok(
+            ["ui.contributions", "ui.controls.v1", "ui.i18n", "ui.markdown", "ui.menu.v1"].includes(
+              capability,
+            ),
+          ),
       },
       content: {
         catalog: async () => {

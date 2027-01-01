@@ -9,6 +9,7 @@ export type {
   ContentRecord,
   ContentSetDescription,
   Disposable,
+  Menu,
 } from "./codex/browser-sdk.js";
 
 /** `addon-route-context.v1`, given to route and wiki elements. */

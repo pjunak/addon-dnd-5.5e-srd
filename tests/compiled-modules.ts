@@ -4,7 +4,6 @@ export * as compiledBrowse from "#web/browse";
 export * as compiledContentRepository from "#web/content-repository";
 export * as compiledDetails from "#web/details";
 export * as compiledI18n from "#web/i18n";
-export * as compiledMarkdown from "#web/markdown";
 export * as compiledOverlays from "#web/overlays";
 export * as compiledPreview from "#web/preview";
 export * as compiledRecords from "#web/records";

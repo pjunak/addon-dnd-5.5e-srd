@@ -1,5 +1,5 @@
 import { domains, kinds, optionLabel, type Selection } from "./browse.js";
-import { button, el, link } from "./dom.js";
+import { button, el, link, type RecordLink } from "./dom.js";
 import { createCompendiumIcon, kindIconName, type CompendiumIconName } from "./icons.js";
 import {
   compareRecords,
@@ -10,7 +10,6 @@ import {
   sourcesOf,
   type RuleRecord,
 } from "./records.js";
-import type { RecordLink } from "./markdown.js";
 import type { Translate } from "./i18n.js";
 
 export interface LibraryNode {

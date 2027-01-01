@@ -29,6 +29,9 @@
       "misc.loading": "Načítání…",
       "misc.loadError": "Obsah kompendia se nepodařilo načíst. Zkontrolujte připojení k serveru a zkuste to znovu.",
       "misc.retry": "Zkusit znovu",
+      "menu.newTab": "Otevřít na nové kartě",
+      "menu.copyLink": "Zkopírovat odkaz",
+      "menu.copyReference": "Zkopírovat odkaz do poznámek",
       "nav.breadcrumb": "Navigace",
       "misc.unavailable": "Kompendium není dostupné."
     },

@@ -1,6 +1,6 @@
 import { valueLabelPrefix } from "./browse.js";
-import { el, link, ruleLink } from "./dom.js";
-import { renderMarkdown, type RecordLink } from "./markdown.js";
+import { el, link, prose, ruleLink, type RecordLink } from "./dom.js";
+import { resolveWiki } from "./references.js";
 import {
   compareRecords,
   creatureGroup,
@@ -309,6 +309,8 @@ export function renderDetail(
   t: Translate,
   recordLink: RecordLink,
 ): HTMLElement {
+  const text = (source: string): HTMLElement =>
+    prose(source, (label, hint) => resolveWiki(records, label, hint));
   const root = el("article", "codex-reading-flow"),
     heading = el("div", "page-header"),
     title = el("h1", "", record.name);
@@ -457,25 +459,25 @@ export function renderDetail(
     if (Array.isArray(record.traits))
       for (const trait of record.traits) {
         if (trait && typeof trait === "object" && typeof trait.name === "string")
-          fact(trait.name, renderMarkdown(String(trait.text ?? ""), records));
+          fact(trait.name, text(String(trait.text ?? "")));
       }
   }
   if (facts.childNodes.length) root.append(facts);
   if (typeof record.lore === "string" && record.lore.trim()) {
-    const lore = renderMarkdown(record.lore, records);
+    const lore = text(record.lore);
     lore.classList.add("comp-lore");
     root.append(lore);
   }
   if (["class", "subclass"].includes(record.kind)) {
     const { body, features } = featureSections(record, records);
-    root.append(renderMarkdown(body, records));
+    root.append(text(body));
     if (features.length) root.append(el("h2", "", t("label.features")));
     for (const feature of features) {
       const h = el("h3", "", feature.level ? `${t("label.levelN", { n: feature.level })}: ` : "");
       h.append(feature.id ? ruleLink(feature.name, "feature", feature.id) : feature.name);
-      root.append(h, renderMarkdown(withoutRepeatedTitle(feature.text, feature.name), records));
+      root.append(h, text(withoutRepeatedTitle(feature.text, feature.name)));
     }
-  } else root.append(renderMarkdown(withoutRepeatedTitle(record.text ?? "", record.name), records));
+  } else root.append(text(withoutRepeatedTitle(record.text ?? "", record.name)));
   const relatedField = (
     {
       spell: "school",
