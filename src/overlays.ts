@@ -3,7 +3,7 @@ import type { RuleRecord } from "./records.js";
 /** The content kind of record translation overlays (data/SCHEMA.md → i18n). */
 export const overlayKind = "i18n";
 /** The record fields an overlay may translate. */
-const overlayFields = ["name", "text", "lore"] as const;
+const overlayFields = ["name", "text", "lore", "excerpt"] as const;
 export type OverlayField = (typeof overlayFields)[number];
 
 /** One language's validated overlay: `"<kind>:<id>.<field>"` → translated text. */
@@ -12,7 +12,8 @@ export interface Overlay {
   readonly entries: ReadonlyMap<string, string>;
 }
 
-const localePattern = /^[a-z]{2,3}(?:-[A-Za-z0-9]{1,8})*$/u;
+/** A language tag, then optionally a part name: a large translation is several records. */
+const idOfOverlay = /^([a-z]{2,3}(?:-[A-Za-z0-9]{1,8})*)(?:\.[a-z0-9]+(?:-[a-z0-9]+)*)?$/u;
 const kindPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/u;
 const idPattern = /^[A-Za-z0-9]+(?:[-_.][A-Za-z0-9]+)*$/u;
 
@@ -48,9 +49,10 @@ export function parseOverlayKey(
 export function parseOverlay(value: unknown): Overlay {
   if (!isObject(value) || value["kind"] !== overlayKind)
     throw new TypeError("An overlay must be an i18n record");
-  const locale = value["id"];
-  if (typeof locale !== "string" || !localePattern.test(locale))
-    throw new TypeError("An overlay's id must be a BCP 47 language tag");
+  const id = value["id"],
+    locale = typeof id === "string" ? idOfOverlay.exec(id)?.[1] : undefined;
+  if (locale === undefined)
+    throw new TypeError("An overlay's id must be a BCP 47 language tag, optionally with a part");
   const name = value["name"];
   if (typeof name !== "string" || !name.trim())
     throw new TypeError(`Overlay ${locale} needs a name`);

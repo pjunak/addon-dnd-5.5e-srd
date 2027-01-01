@@ -6,7 +6,7 @@ import type { ContentRecord } from "../src/sdk.ts";
 import {
   compiledBrowse,
   compiledContentRepository,
-  compiledMarkdown,
+  compiledReferences,
   compiledOverlays,
 } from "./compiled-modules.ts";
 import { parseJsonFixture } from "./fixture-types.ts";
@@ -14,7 +14,7 @@ import { parseJsonFixture } from "./fixture-types.ts";
 const { ContentRepository } = compiledContentRepository;
 const { baseRecord, localizeRecords, overlayChain, parseOverlay, parseOverlayKey } =
   compiledOverlays;
-const { resolveWiki } = compiledMarkdown;
+const { resolveWiki } = compiledReferences;
 const { emptySelection, selectedRecords } = compiledBrowse;
 
 // A tiny fixture; real translations ship separately.
@@ -93,12 +93,17 @@ void test("the record schema accepts exactly the keys the loader accepts", () =>
   );
   const keys = new RegExp(schema.$defs.i18n.properties.entries.propertyNames.pattern, "u");
   const locale = new RegExp(schema.$defs.i18n.properties.id.pattern, "u");
-  for (const key of ["spell:shield.name", "rule:a.b.text", "magic-item:bag-of-holding.text"])
+  for (const key of [
+    "spell:shield.name",
+    "rule:a.b.text",
+    "magic-item:bag-of-holding.text",
+    "feat:alert.excerpt",
+  ])
     assert.ok(keys.test(key) && parseOverlayKey(key), key);
   for (const key of ["shield.name", "spell:shield.cost", "Spell:shield.name", "spell:.name"])
     assert.ok(!keys.test(key) && !parseOverlayKey(key), key);
-  for (const tag of ["cs", "pt-BR", "zh-Hant-TW"]) assert.ok(locale.test(tag), tag);
-  for (const tag of ["CS", "c", "cs_CZ", "cs-"]) assert.ok(!locale.test(tag), tag);
+  for (const tag of ["cs", "pt-BR", "zh-Hant-TW", "cs.spells"]) assert.ok(locale.test(tag), tag);
+  for (const tag of ["CS", "c", "cs_CZ", "cs-", "cs.", "cs.a.b"]) assert.ok(!locale.test(tag), tag);
   assert.ok(
     schema.allOf.some(
       (rule: { if?: { properties?: { kind?: { const?: string } } } }) =>
@@ -141,6 +146,19 @@ void test("translations apply per kind and fall back field by field to English",
   );
   assert.equal(localizeRecords(english, overlayChain("de", overlays)), english);
   assert.equal(localizeRecords(english, overlayChain("en", overlays)), english);
+});
+
+void test("a language split into parts reads as one translation", async () => {
+  const repository = repositoryOf([
+    ...english,
+    { ...czech, id: "cs.spells", entries: { "spell:shield.name": "Štít" } },
+    { ...czech, id: "cs.armor", entries: { "armor:shield.name": "Pavéza" } },
+  ]);
+  await repository.load();
+  const cs = repository.localized("cs");
+  assert.deepEqual([...repository.overlays.keys()], ["cs"]);
+  assert.equal(cs.get("spell", "shield")?.name, "Štít");
+  assert.equal(cs.get("armor", "shield")?.name, "Pavéza");
 });
 
 void test("repository keeps overlays out of browse records and serves each language", async () => {

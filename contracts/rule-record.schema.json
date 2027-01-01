@@ -248,7 +248,7 @@
   "additionalProperties": true,
   "allOf": [
     {
-      "$comment": "A record translation overlay (data/SCHEMA.md, i18n): one language's translated name/text fields keyed by kind-qualified record identity. Consumers apply it field by field over the English records.",
+      "$comment": "A record translation overlay (data/SCHEMA.md, i18n): one language's translated name, text, lore and excerpt fields keyed by kind-qualified record identity. Consumers apply it field by field over the English records.",
       "if": {
         "required": [
           "kind"
@@ -344,14 +344,14 @@
       "properties": {
         "id": {
           "type": "string",
-          "maxLength": 35,
-          "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{1,8})*$"
+          "maxLength": 80,
+          "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{1,8})*(?:\\.[a-z0-9]+(?:-[a-z0-9]+)*)?$"
         },
         "entries": {
           "type": "object",
           "propertyNames": {
             "maxLength": 320,
-            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*:[A-Za-z0-9]+(?:[-_.][A-Za-z0-9]+)*\\.(?:name|text|lore)$"
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*:[A-Za-z0-9]+(?:[-_.][A-Za-z0-9]+)*\\.(?:name|text|lore|excerpt)$"
           },
           "additionalProperties": {
             "type": "string",

@@ -987,19 +987,19 @@ A provider that cannot be read, or that repeats an entry another source has, is
 left out as a whole and named on the page.
 
 ### `i18n` (data/i18n/) — record translation overlays, NOT browse content
-One record per language ships in the `rules` content set like every record
-and, like every record, needs a `name`. It has no `book`, so source selection
+A language has one or more records, which ship in the `rules` content set like every
+record and, like every record, need a `name`. It has no `book`, so source selection
 never hides it. The `entries` map may be partial; fields absent from it fall
 back to the English base record.
 ```jsonc
-{ "id": "cs", "kind": "i18n", "name": "Čeština", // id = the BCP 47 language tag
+{ "id": "cs", "kind": "i18n", "name": "Čeština", // id = the BCP 47 language tag, or a part: "cs.spells"
   "entries": {                          // record-field overlays
     "spell:shield.name": "Štít",        // "<kind>:<id>.<field>"
     "class:wizard.name": "Kouzelník",
-    "class:wizard.text": "…" } }        // fields: name | text | lore
+    "class:wizard.text": "…" } }        // fields: name | text | lore | excerpt
 ```
 **Entry keys.** Keys are **kind-qualified**: `"<kind>:<id>.<field>"`
-(fields `name` | `text` | `lore`). Ids are unique only *within* a kind and several ids
+(fields `name` | `text` | `lore` | `excerpt`). Ids are unique only *within* a kind and several ids
 exist in two kinds (`armor:shield` vs `spell:shield`, `class:druid` vs
 `monster:druid`, …), so the kind is always part of the key. Record IDs may
 contain dots, so the field is the text after the last dot. Keys never target
@@ -1009,14 +1009,15 @@ index (a disabled book, another provider's record) is ignored.
 **Validation.** `contracts/rule-record.schema.json` checks the language tag,
 key grammar and non-empty string values when the host inspects the package;
 `tests/data-integrity.mts` checks that every key names an existing record
-field with an English value. One overlay is one content record, so the host's
-2 MiB record limit bounds a language's overlay.
+field with an English value. One overlay is one content record of at most 2 MiB, so a
+full translation is split into parts (`cs.spells`, `cs.monsters`); their entries are
+read as one. Another data add-on that provides `dnd5e.rules-data` can ship them too.
 
 **Applying an overlay** (the browser does this; service consumers do the same):
 
-1. Pick the overlays for the reader's language tag: the exact tag, then each
+1. Merge each language's parts, then pick the overlays for the reader's language tag: the exact tag, then each
    shorter base tag (`pt-BR`, then `pt`). English needs no overlay.
-2. For each record and each field (`name`, `text`, `lore`) the record has as a string,
+2. For each record and each field (`name`, `text`, `lore`, `excerpt`) the record has as a string,
    use the first overlay in that order whose `entries` has
    `"<kind>:<id>.<field>"`; otherwise keep the English value.
 3. Never change `id`, `kind` or any other field. Identity, saved choices and
@@ -1036,14 +1037,13 @@ translated fields asks for them explicitly, from the same provider as the
 records it translates:
 
 ```jsonc
-{ "setId": "rules", "kind": "i18n", "limit": 200 }  // query: every language
-{ "setId": "rules", "kind": "i18n", "id": "cs" }    // get: one language (NOT_FOUND if absent)
+{ "setId": "rules", "kind": "i18n", "limit": 200 }  // query: every language and part
 ```
 
 and applies the steps above. A missing overlay, or a missing entry, means
 English. The add-on's UI catalogs are separate: `locales/<locale>.json` holds
 interface messages that the host serves through `ui.i18n`. Overlays carry
-record content only, and a language pack can carry the same file unchanged.
+record content only.
 
 ### Prescribed origin feat choices
 
