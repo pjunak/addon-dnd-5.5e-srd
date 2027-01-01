@@ -45,7 +45,7 @@ data/books/            sourcebook identity records
 data/i18n/             optional record-field translation overlays
 data/srd/<kind>/       committed per-record content
 sources/srd-5.2.1/     the official text, kept unchanged for the text check
-tools/package.ts       package staging, checksums, and ZIP output
+go.mod                 the host version that checks and packs this add-on
 tools/srd-text.mts     fails when rules text is not SRD text
 tests/                 data, provider, lifecycle, and browse contracts
 ```
@@ -113,14 +113,13 @@ rejects it.
 
 ## Working loop
 
-Use Node 26.
+Use Node 26 and Go.
 
 ```text
 npm run check:fast     # source and SRD text guards, types, Oxlint, Prettier
 npm run check          # build plus all data, provider and browse tests
-npm run package        # dist/dnd-5-5e-srd-<version>.zip
+npm run package        # dist/dnd-5-5e-srd-<version>.zip, inspected as the host would
 npm run sync:engine-grants  # after bumping the Engine pin in tools/engine-grants.mts
-go run github.com/pjunak/ttrpg-codex/cmd/codex-addon-inspect@<HOST_INSPECTOR version in .github/workflows/test.yml> dist/dnd-5-5e-srd-<version>.zip
 ```
 
 `npm run check:dependencies` audits the lockfile (needs network). `web/` and

@@ -12,7 +12,7 @@
   },
   "scripts": {
     "build": "node tools/clean-web.ts && tsc -p tsconfig.json && node tools/copy-style.ts",
-    "package": "npm run build && node tools/package.ts",
+    "package": "npm run build && go tool codex-addon-pack NOTICE.md LICENSE contracts data locales web",
     "test": "node --test tests/*.mts",
     "typecheck:source": "tsc -p tsconfig.json --noEmit",
     "typecheck:node": "tsc -p tsconfig.node.json",
@@ -34,9 +34,7 @@
     "node": ">=26"
   },
   "devDependencies": {
-    "@types/archiver": "^8.0.0",
     "@types/node": "26.6.4",
-    "archiver": "^8.0.0",
     "oxlint": "1.87.0",
     "oxlint-tsgolint": "7.0.2003",
     "prettier": "3.9.9",

@@ -14,10 +14,6 @@ concurrency:
   group: tests-${{ github.ref }}
   cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
-env:
-  # Host version whose package inspector checks the release archive.
-  HOST_INSPECTOR: github.com/pjunak/ttrpg-codex/cmd/codex-addon-inspect@v0.0.0-20261205185656-cc08600f240a
-
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -30,13 +26,13 @@ jobs:
           cache: npm
       - uses: actions/setup-go@v7
         with:
-          go-version: stable
-          cache: false
+          go-version-file: go.mod
+          cache-dependency-path: go.sum
       - run: npm ci
       - run: npm run check:dependencies
       - name: Lint workflows
         run: >-
-          go run github.com/rhysd/actionlint/cmd/actionlint@v1.7.12
+          go tool actionlint
           -ignore 'unexpected key "queue" for "concurrency" section'
       - run: npm run check
       - run: npm run package
@@ -50,8 +46,6 @@ jobs:
           archive="$(jq -er '"dist/\(.id)-\(.version).zip"' addon.json)"
           test -f "$archive"
           printf 'archive=%s\n' "$archive" >> "$GITHUB_OUTPUT"
-      - name: Inspect release package with the host inspector
-        run: go run "$HOST_INSPECTOR" "${{ steps.package.outputs.archive }}"
       - uses: actions/upload-artifact@v7
         with:
           name: reviewed-package

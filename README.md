@@ -36,7 +36,7 @@ semantics remain in this package.
 | Record translation overlays | `src/overlays.ts`, `data/i18n/` |
 | Route UI and lifecycle | `src/element.ts` and `src/index.ts` |
 | Consumer access | Brokered `dnd5e.rules-data` v3 content service |
-| Package construction | `tools/package.ts` |
+| Package construction | The host's `codex-addon-pack`, pinned in `go.mod` |
 
 The browser shows the rules of every active source in one list: its own content
 set through the generation-scoped `context.content` API, and every other
@@ -151,17 +151,9 @@ SHA-256 inventory before creating the archive. File order, timestamps and modes
 are fixed so identical content produces the same ZIP hash. `web/`, `dist/` and dependencies remain untracked;
 builds must leave tracked source unchanged.
 
-Validate the resulting archive with the host's inspector (no host checkout
-needed), at the version CI pins as `HOST_INSPECTOR` in
-`.github/workflows/test.yml`:
-
-```text
-go run github.com/pjunak/ttrpg-codex/cmd/codex-addon-inspect@<version> dist/dnd-5-5e-srd-<version>.zip
-```
-
-The inspector compiles the manifest, content schema, and service schemas;
-verifies every checksum; validates every content record; and reports exact
-kind counts. Installed-package tests use a disposable host and the reviewed archive;
+Packing ends with the host's inspection, which compiles the manifest, content
+schema and service schemas, verifies every checksum and validates every content
+record. It needs Go, but no host checkout. Installed-package tests use a disposable host and the reviewed archive;
 deployment to a campaign is a separate operation.
 
 ## Tests
