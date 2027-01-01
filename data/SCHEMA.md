@@ -37,9 +37,13 @@ owns; any other field or key makes the item's source need correction:
   `{key, cost}`) or `atWill`; cantrips need neither. No `free`,
   `alwaysPrepared`, `classId`, `maxSpellLevel: "class"` or `levelReplacements`.
 - `activations`: `id`, `name`, `condition`, `modifiers` targeting `advantage`,
-  `sense`, `senseBonus`, `resistance`, `conditionImmunity` or
-  `damageImmunity`. No `extends`, `while`, `exclusiveGroup` or `resource`.
-- `resistances`, `damageImmunities`, `conditionImmunities`.
+  `sense`, `senseBonus`, `flySpeed` (and the other speeds), `resistance`,
+  `conditionImmunity` or `damageImmunity`. No `extends`, `while`, `exclusiveGroup` or `resource`.
+- `resistances`, `damageImmunities`, `conditionImmunities`, `languages`.
+- `speeds`: `fly`, `swim`, `climb`, `burrow`, in feet or `"speed"`.
+- `senses` and `senseBonuses` in feet.
+- `acBonuses`: `add`, `requires`; `acFormulas`: `id`, `name`, `base`,
+  `addAbilities`, `requires` (an Armor Class without armor).
 - `conditions`: `{id, name, summary}`, a condition the item grants; its level
   on the sheet is the number of active items granting it.
 
@@ -71,6 +75,19 @@ each for every base type and bonus, as the SRD prints them:
 ```jsonc
 "characterMechanics": "complete",
 "baseItem": { "kind": "weapon", "categories": ["simple", "martial"], "bonus": [1, 2, 3] }
+```
+
+A weapon's `changes` are what it has instead of its base (`damageType`,
+`addProperties`, `thrownRange`), and `extraDamage` lists what its hits add:
+`damage` (dice or a number), `damageType` (the weapon's when left out) and
+`when`, the condition in a few words:
+
+```jsonc
+"baseItem": {
+  "kind": "weapon", "ids": ["longsword"], "bonus": 2,
+  "changes": { "damageType": "radiant", "addProperties": ["finesse"] },
+  "extraDamage": [{ "damage": "1d8", "damageType": "radiant", "when": "against Undead" }]
+}
 ```
 
 Magic ammunition stays prose: the Engine has no ammunition attacks.

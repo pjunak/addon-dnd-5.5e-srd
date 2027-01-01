@@ -30,6 +30,7 @@
     "body",
     "wondrous-item"
   ],
+  "characterMechanics": "complete",
   "characterEffects": [
     {
       "target": "spellAttack",
@@ -47,6 +48,19 @@
       {
         "on": "save",
         "when": "against spells and other magical effects"
+      }
+    ],
+    "acFormulas": [
+      {
+        "id": "robe",
+        "name": "Robe of the Archmagi",
+        "base": 15,
+        "addAbilities": [
+          "DEX"
+        ],
+        "requires": {
+          "noArmor": true
+        }
       }
     ]
   },

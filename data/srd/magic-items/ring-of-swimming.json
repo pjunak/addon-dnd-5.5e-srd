@@ -9,6 +9,12 @@
   "tags": [
     "ring"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "speeds": {
+      "swim": 40
+    }
+  },
   "text": "You have a Swim Speed of 40 feet while wearing this ring.",
   "book": "srd",
   "bodyPlacements": [

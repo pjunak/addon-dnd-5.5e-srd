@@ -318,6 +318,12 @@
                 "resistances",
                 "damageImmunities",
                 "conditionImmunities",
+                "languages",
+                "speeds",
+                "senses",
+                "senseBonuses",
+                "acBonuses",
+                "acFormulas",
                 "conditions"
               ]
             }
@@ -944,7 +950,7 @@
       "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
     },
     "baseItem": {
-      "$comment": "The weapon or armor a magic item is: fixed base record ids, or filters over every record of its kind, and a bonus (a list lets the owner pick). Matches the Engine's magic weapons and armor contract.",
+      "$comment": "The weapon or armor a magic item is: fixed base record ids, or filters over every record of its kind, a bonus (a list lets the owner pick), and what a weapon has instead of its base and adds to its hits. Matches the Engine's magic weapons and armor contract.",
       "type": "object",
       "additionalProperties": false,
       "required": [
@@ -1041,6 +1047,79 @@
               }
             }
           ]
+        },
+        "changes": {
+          "type": "object",
+          "additionalProperties": false,
+          "minProperties": 1,
+          "properties": {
+            "damageType": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100,
+              "pattern": "\\S"
+            },
+            "addProperties": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 20,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "\\S"
+              }
+            },
+            "thrownRange": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "normal",
+                "long"
+              ],
+              "properties": {
+                "normal": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "long": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              }
+            }
+          }
+        },
+        "extraDamage": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 10,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "damage"
+            ],
+            "properties": {
+              "damage": {
+                "type": "string",
+                "pattern": "^[1-9][0-9]?(?:d(?:4|6|8|10|12))?$"
+              },
+              "damageType": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "\\S"
+              },
+              "when": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "pattern": "\\S"
+              }
+            }
+          }
         }
       },
       "allOf": [
@@ -1122,6 +1201,16 @@
                 {
                   "required": [
                     "properties"
+                  ]
+                },
+                {
+                  "required": [
+                    "changes"
+                  ]
+                },
+                {
+                  "required": [
+                    "extraDamage"
                   ]
                 }
               ]

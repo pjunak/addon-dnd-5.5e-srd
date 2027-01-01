@@ -20,7 +20,14 @@
       "simple",
       "martial"
     ],
-    "bonus": 3
+    "bonus": 3,
+    "extraDamage": [
+      {
+        "damage": "2d10",
+        "damageType": "radiant",
+        "when": "against Fiends and Undead"
+      }
+    ]
   },
   "grants": {
     "advantages": [

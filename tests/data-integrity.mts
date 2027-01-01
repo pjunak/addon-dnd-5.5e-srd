@@ -1169,14 +1169,20 @@ void test("grants: the record schema applies the Engine's grants vocabulary at i
   assert.deepEqual(
     new Set(item.then.properties.grants.propertyNames.enum),
     new Set([
+      "acBonuses",
+      "acFormulas",
       "activations",
       "advantages",
       "castingAbility",
       "conditionImmunities",
       "conditions",
       "damageImmunities",
+      "languages",
       "resistances",
       "resources",
+      "senseBonuses",
+      "senses",
+      "speeds",
       "spells",
     ]),
   );

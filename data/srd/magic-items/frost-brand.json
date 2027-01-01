@@ -10,6 +10,7 @@
     "sword",
     "weapon"
   ],
+  "characterMechanics": "complete",
   "baseItem": {
     "kind": "weapon",
     "ids": [
@@ -19,6 +20,12 @@
       "rapier",
       "scimitar",
       "shortsword"
+    ],
+    "extraDamage": [
+      {
+        "damage": "1d6",
+        "damageType": "cold"
+      }
     ]
   },
   "grants": {

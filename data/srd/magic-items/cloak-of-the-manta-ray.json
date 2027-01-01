@@ -11,6 +11,12 @@
     "wondrous-item",
     "outerwear"
   ],
+  "characterMechanics": "complete",
+  "grants": {
+    "speeds": {
+      "swim": 60
+    }
+  },
   "text": "While wearing this cloak, you can breathe underwater, and you have a Swim Speed of 60 feet.",
   "book": "srd",
   "bodyPlacements": [

@@ -13,6 +13,18 @@
     "kind": "weapon",
     "ids": [
       "greatclub"
+    ],
+    "extraDamage": [
+      {
+        "damage": "1d8",
+        "damageType": "thunder",
+        "when": "against creatures"
+      },
+      {
+        "damage": "3d8",
+        "damageType": "thunder",
+        "when": "against objects nobody wears or carries"
+      }
     ]
   },
   "characterEffects": [
