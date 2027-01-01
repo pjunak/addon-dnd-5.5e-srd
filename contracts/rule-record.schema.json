@@ -1299,7 +1299,7 @@
       ]
     },
     "grants": {
-      "$comment": "Copied from github.com/pjunak/addon-dnd-engine@v0.0.0-20270101022144-85b5b87c956f contracts/grants.schema.json by tools/engine-grants.mts; do not edit.",
+      "$comment": "Copied from github.com/pjunak/addon-dnd-engine@v0.0.0-20270101030542-21076408ddd8 contracts/grants.schema.json by tools/engine-grants.mts; do not edit.",
       "$defs": {
         "ACBonusGrant": {
           "additionalProperties": false,
