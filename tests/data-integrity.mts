@@ -110,7 +110,7 @@ void test("data: i18n overlays translate name/text of records that exist", () =>
   const byIdentity = new Map(ALL.map(({ rec }) => [`${rec.kind}:${rec.id}`, rec]));
   const bad: string[] = [];
   for (const { rec, path } of ALL.filter((r) => r.rec.kind === "i18n")) {
-    if (!/^[a-z]{2,3}(?:-[A-Za-z0-9]{1,8})*$/.test(String(rec.id)))
+    if (!/^[a-z]{2,3}(?:-[A-Za-z0-9]{1,8})*(?:\.[a-z0-9]+(?:-[a-z0-9]+)*)?$/.test(String(rec.id)))
       bad.push(`${path}: id is not a language tag`);
     if (!path.startsWith("i18n/")) bad.push(`${path}: overlays live in data/i18n/`);
     const entries: unknown = rec.entries;
@@ -122,12 +122,33 @@ void test("data: i18n overlays translate name/text of records that exist", () =>
       const dot = key.lastIndexOf("."),
         target = byIdentity.get(key.slice(0, dot)),
         field = key.slice(dot + 1);
-      if (!target || target.kind === "i18n" || !["name", "text", "lore"].includes(field))
+      if (!target || target.kind === "i18n" || !["name", "text", "lore", "excerpt"].includes(field))
         bad.push(`${path}: ${key} names no record field`);
       else if (typeof target[field] !== "string") bad.push(`${path}: ${key} has no English base`);
       if (typeof value !== "string" || !value.trim()) bad.push(`${path}: ${key} is empty`);
     }
   }
+  assert.deepEqual(bad, []);
+});
+
+void test("data: a line break inside prose is deliberate", () => {
+  // Markdown joins single line breaks, so a new paragraph needs a blank line
+  // and a break within one needs two trailing spaces.
+  const block = /^\s*(?:[-*+]\s|\d+[.)]\s|[|#>]|```|---)/u;
+  const bad: string[] = [];
+  const check = (path: string, text: string): void => {
+    const lines = text.split("\n");
+    let fenced = false;
+    for (const [index, line] of lines.entries()) {
+      if (line.startsWith("```")) fenced = !fenced;
+      const next = lines[index + 1] ?? "";
+      if (fenced || !line.trim() || !next.trim() || /^\s*[|#>]/u.test(line) || block.test(next))
+        continue;
+      if (!line.endsWith("  ")) bad.push(`${path}: ${line.slice(-40)} ⏎ ${next.slice(0, 40)}`);
+    }
+  };
+  for (const { rec, path } of ALL)
+    for (const text of [rec.text, rec.lore]) if (typeof text === "string") check(path, text);
   assert.deepEqual(bad, []);
 });
 
