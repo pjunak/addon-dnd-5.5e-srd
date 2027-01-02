@@ -1,0 +1,12 @@
+{
+  "id": "bolts",
+  "kind": "gear",
+  "name": "Bolts",
+  "edition": "2024",
+  "cost": "1 GP for 20",
+  "weight": "1½ lb. for 20",
+  "weightLb": 0.075,
+  "ammunitionType": "Bolt",
+  "text": "Ammunition is required by a weapon that has the Ammunition property.",
+  "book": "srd"
+}

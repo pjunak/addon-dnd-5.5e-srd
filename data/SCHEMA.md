@@ -87,9 +87,9 @@ take `characterEffects` and `grants`, which join the item's own
 "byWearer": [{ "notSpecies": ["dwarf"], "grants": { "senses": { "darkvision": 60 } } }]
 ```
 
-A magic item may declare `baseItem`, the weapon or armor it is; the Engine's
+A magic item may declare `baseItem`, the weapon, armor or ammunition it is; the Engine's
 [magic weapons and armor contract](../../addon-dnd-engine/contract/README.md#magic-weapons-and-armor)
-owns the shape and its rules. `kind` is `weapon` or `armor`. The base records
+owns the shape and its rules. `kind` is `weapon`, `armor` or `ammunition`. The base records
 are either `ids` or every record of that kind matching all of `categories`,
 `ranges` and `properties` (weapons), `armorTypes` (armor, including `shield`)
 and `except`. `bonus` is a number from 1 to 10, or a list the owner picks from
@@ -117,7 +117,10 @@ A weapon's `changes` are what it has instead of its base (`damageType`,
 }
 ```
 
-Magic ammunition stays prose: the Engine has no ammunition attacks.
+Magic ammunition has `"kind": "ammunition"` with `ids` or `except`, `bonus` and
+`extraDamage`. Its base records are the gear records with an `ammunitionType`;
+the sheet lists it, like plain ammunition, under each weapon that names that
+type.
 
 `spellcasting.levelReplacements` is the number of known/prepared spell
 replacements available per class level after first level. Its absence grants
@@ -741,7 +744,7 @@ owns validation, saved guidance and custom-item authority.
   "versatileDamage": "1d10",               // when 'versatile'
   "thrownRange": null,                     // { "normal": 20, "long": 60 } when 'thrown'
   "rangeNormalLong": null,                 // { "normal": 150, "long": 600 } for ranged weapons
-  "ammunitionType": "Arrow",               // display only, when 'ammunition': Arrow | Bolt | Bullet | Needle …
+  "ammunitionType": "Arrow",               // with 'ammunition': the ammunitionType of the gear it shoots
   "mastery": "Sap",                        // Cleave,Graze,Nick,Push,Sap,Slow,Topple,Vex
   "text": ""                               // only rules the fields cannot hold (Lance)
 }
@@ -940,7 +943,10 @@ Equipment of any kind (gear, tools, armor, weapons, mounts, magic items) may
 carry the numeric `weightLb` the Engine adds up for carrying; it agrees with
 the display `weight` (`0` for "—" and for items the source lists without a
 weight). A missing `weightLb` means the weight is unknown (variant tables such
-as ammunition and focuses), not zero. A `container` declares what an item
+as focuses), not zero. Ammunition is one record per type with its
+`ammunitionType` (`Arrow`, `Bolt`, `Firearm Bullet`, `Sling Bullet`, `Needle`);
+it is sold by the number, so `weight` reads "1 lb. for 20" and `weightLb` is one
+piece's. A `container` declares what an item
 holds: `capacityLb` (positive) and/or `weightless: true` when its contents do
 not count toward the carrier (Bag of Holding). Volume-only containers (Barrel,
 Chest) declare no capacity.

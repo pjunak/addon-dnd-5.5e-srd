@@ -818,9 +818,9 @@ void test("prose: Markdown tables keep one row per line and every cell (I3)", ()
 });
 
 void test("prose: every cost is a sane display string (I2)", () => {
-  // Grammar of every real record today: "<number> <coin>" (commas/decimals ok)
+  // Grammar: "<number> <coin>" (commas/decimals ok), "… for 20" when sold by the number,
   // or the literal "Varies" (Gaming Set / Musical Instrument variant tables).
-  const COST = /^\d[\d,]*(\.\d+)? (CP|SP|EP|GP|PP)$/i;
+  const COST = /^\d[\d,]*(\.\d+)? (CP|SP|EP|GP|PP)( for \d+)?$/i;
   const bad = [];
   for (const { rec, path } of ALL) {
     if (!("cost" in rec)) continue;
@@ -1823,8 +1823,12 @@ test("spell casting times use one spelling and carry ritual casting in `ritual`"
 void test("equipment: numeric weights agree with the display weight", () => {
   const pounds = (display: string): number => {
     if (display === "—") return 0;
-    const match = /^(\d+(?:,\d{3})*|1\/2|1\/4) lb\.$/.exec(display);
+    // Ammunition is weighed by the amount it is sold in; weightLb is one piece's.
+    const many = /^(.+) for (\d+)$/.exec(display);
+    if (many) return pounds(many[1]!) / Number(many[2]);
+    const match = /^(\d+(?:,\d{3})*|1\/2|1\/4|1½) lb\.$/.exec(display);
     assert.ok(match, `unparsed weight ${display}`);
+    if (match[1] === "1½") return 1.5;
     return match[1] === "1/2"
       ? 0.5
       : match[1] === "1/4"
@@ -1859,6 +1863,7 @@ void test("magic gear: every baseItem names records of its kind", () => {
   );
   assert.deepEqual(item.then.properties.baseItem, { $ref: "#/$defs/baseItem" });
   const lists = (value: unknown): string[] => (Array.isArray(value) ? value : []);
+  const recordKind = (kind: string): string => (kind === "ammunition" ? "gear" : kind);
   const declared: Record<string, string[]> = {};
   for (const { rec, path } of ALL) {
     const base = rec.baseItem;
@@ -1867,7 +1872,8 @@ void test("magic gear: every baseItem names records of its kind", () => {
     if (base.bonus !== undefined)
       assert.notEqual(rec.characterMechanics, "narrative", `${path}: a bonus is mechanical`);
     const matches = ALL.map((entry) => entry.rec).filter((candidate) => {
-      if (candidate.kind !== base.kind) return false;
+      if (base.kind === "ammunition" && !candidate.ammunitionType) return false;
+      if (candidate.kind !== recordKind(base.kind)) return false;
       const armorType = String(candidate.armorType ?? "");
       if (base.kind === "armor" && !["light", "medium", "heavy", "shield"].includes(armorType))
         return false;
@@ -1882,19 +1888,33 @@ void test("magic gear: every baseItem names records of its kind", () => {
     });
     for (const id of [...lists(base.ids), ...lists(base.except)])
       assert.ok(
-        ALL.some(({ rec: other }) => other.kind === base.kind && other.id === id),
+        ALL.some(({ rec: other }) => other.kind === recordKind(base.kind) && other.id === id),
         `${path}: ${base.kind} ${id} does not exist`,
       );
     assert.ok(matches.length > 0, `${path}: no ${base.kind} matches its baseItem`);
     declared[rec.id] = matches.map((match) => String(match.id)).sort(compareText);
   }
-  // Every magic weapon, armor and staff but ammunition has a base.
+  // Every magic weapon, armor, ammunition and staff has a base.
   for (const { rec, path } of ALL) {
     const itemType = String(rec.itemType ?? "");
-    if (rec.kind !== "magic-item" || itemType === "Weapon (Any Ammunition)") continue;
+    if (rec.kind !== "magic-item") continue;
     if (/^(?:Weapon|Armor) \(|^Staff$/.test(itemType))
       assert.ok(declared[String(rec.id)], `${path}: ${itemType} needs a baseItem`);
   }
+  // Every weapon that needs ammunition names a type that some gear is.
+  const types = new Set(
+    ALL.filter(({ rec }) => rec.kind === "gear").map(({ rec }) => rec.ammunitionType),
+  );
+  for (const { rec, path } of ALL)
+    if (rec.kind === "weapon" && lists(rec.properties).includes("ammunition"))
+      assert.ok(rec.ammunitionType && types.has(rec.ammunitionType), `${path}: ammunitionType`);
+  assert.deepEqual(declared["ammunition-1-2-or-3"], [
+    "arrows",
+    "bolts",
+    "bullets-firearm",
+    "bullets-sling",
+    "needles",
+  ]);
   assert.deepEqual(declared["elven-chain"], ["chain-mail", "chain-shirt"]);
   assert.deepEqual(declared["staff-of-power"], ["quarterstaff"]);
   assert.ok(!declared["mithral-armor"]!.includes("hide-armor"));

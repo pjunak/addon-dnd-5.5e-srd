@@ -1,0 +1,12 @@
+{
+  "id": "arrows",
+  "kind": "gear",
+  "name": "Arrows",
+  "edition": "2024",
+  "cost": "1 GP for 20",
+  "weight": "1 lb. for 20",
+  "weightLb": 0.05,
+  "ammunitionType": "Arrow",
+  "text": "Ammunition is required by a weapon that has the Ammunition property.",
+  "book": "srd"
+}

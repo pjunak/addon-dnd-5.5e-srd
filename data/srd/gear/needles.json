@@ -1,0 +1,12 @@
+{
+  "id": "needles",
+  "kind": "gear",
+  "name": "Needles",
+  "edition": "2024",
+  "cost": "1 GP for 50",
+  "weight": "1 lb. for 50",
+  "weightLb": 0.02,
+  "ammunitionType": "Needle",
+  "text": "Ammunition is required by a weapon that has the Ammunition property.",
+  "book": "srd"
+}

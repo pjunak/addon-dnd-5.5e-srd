@@ -1,0 +1,12 @@
+{
+  "id": "bullets-firearm",
+  "kind": "gear",
+  "name": "Bullets, Firearm",
+  "edition": "2024",
+  "cost": "3 GP for 10",
+  "weight": "2 lb. for 10",
+  "weightLb": 0.2,
+  "ammunitionType": "Firearm Bullet",
+  "text": "Ammunition is required by a weapon that has the Ammunition property.",
+  "book": "srd"
+}

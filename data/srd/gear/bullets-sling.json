@@ -1,0 +1,12 @@
+{
+  "id": "bullets-sling",
+  "kind": "gear",
+  "name": "Bullets, Sling",
+  "edition": "2024",
+  "cost": "4 CP for 20",
+  "weight": "1½ lb. for 20",
+  "weightLb": 0.075,
+  "ammunitionType": "Sling Bullet",
+  "text": "Ammunition is required by a weapon that has the Ammunition property.",
+  "book": "srd"
+}

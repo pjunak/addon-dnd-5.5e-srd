@@ -1029,7 +1029,7 @@
       "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
     },
     "baseItem": {
-      "$comment": "The weapon or armor a magic item is: fixed base record ids, or filters over every record of its kind, a bonus (a list lets the owner pick), and what a weapon has instead of its base and adds to its hits. Matches the Engine's magic weapons and armor contract.",
+      "$comment": "The weapon, armor or ammunition a magic item is: fixed base record ids, or filters over every record of its kind, a bonus (a list lets the owner pick), and what a weapon has instead of its base and adds to its hits. Matches the Engine's magic weapons and armor contract.",
       "type": "object",
       "additionalProperties": false,
       "required": [
@@ -1039,7 +1039,8 @@
         "kind": {
           "enum": [
             "weapon",
-            "armor"
+            "armor",
+            "ammunition"
           ]
         },
         "ids": {
@@ -1290,6 +1291,46 @@
                 {
                   "required": [
                     "extraDamage"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "ammunition"
+              }
+            }
+          },
+          "then": {
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "categories"
+                  ]
+                },
+                {
+                  "required": [
+                    "ranges"
+                  ]
+                },
+                {
+                  "required": [
+                    "properties"
+                  ]
+                },
+                {
+                  "required": [
+                    "armorTypes"
+                  ]
+                },
+                {
+                  "required": [
+                    "changes"
                   ]
                 }
               ]
